@@ -1,0 +1,6 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Knock-out, no histone against 5 ug",41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,C5,1.130872,41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,I5,1.130872,0,1,yes
+"Knock-out, no histone against 5 ug",41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,D5,1.154362,41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,J5,1.154362,0,1,yes
+"Knock-out, no histone against 5 ug",41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,E5,1.077181,41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,K5,1.077181,0,1,yes
+"5 ug, wild type against knock-out",41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,I4,1.080789,41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,L5,1.080789,0,1,yes
+"5 ug, wild type against knock-out",41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,J4,1.013641,41467_2022_28172_MOESM3_ESM.xlsx,Figure 5b,M5,1.013641,0,1,yes

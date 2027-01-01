@@ -1,0 +1,61 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J3,0.037022,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P3,0.036696,0.000326,1.008883802,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K3,0.037305,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q3,0.036976,0.000329,1.008897663,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L3,0.036739,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R3,0.036416,0.000323,1.008869728,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M3,0.038617,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S3,0.038277,0.00034,1.008882619,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N3,0.03464,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T3,0.034335,0.000305,1.008883064,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O3,0.034458,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U3,0.034155,0.000303,1.008871322,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J4,67.8931,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P4,67.29504,0.59806,1.008887133,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K4,78.28225,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q4,77.59268,0.68957,1.00888705,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L4,78.72206,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R4,78.0286,0.69346,1.008887254,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M4,79.94998,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S4,79.24571,0.70427,1.008887169,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N4,74.41031,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T4,73.75484,0.65547,1.008887146,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O4,72.10724,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U4,71.47206,0.63518,1.008887109,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J5,84.04669,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P5,83.30634,0.74035,1.008887079,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K5,90.38918,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q5,89.59295,0.79623,1.008887195,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L5,87.91157,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R5,87.13717,0.7744,1.008887137,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M5,89.0622,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S5,88.27766,0.78454,1.008887186,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N5,86.13741,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T5,85.37863,0.75878,1.008887236,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O5,82.47429,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U5,81.74779,0.7265,1.00888709,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J6,84.13552,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P6,83.39438,0.74114,1.00888717,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K6,88.61852,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q6,87.83789,0.78063,1.008887167,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L6,89.19172,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R6,88.40604,0.78568,1.008887176,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M6,90.6732,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S6,89.87447,0.79873,1.008887173,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N6,86.68248,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T6,85.91891,0.76357,1.008887101,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O6,84.82393,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U6,84.07673,0.7472,1.00888712,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J7,85.92506,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P7,85.16816,0.7569,1.008887124,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K7,90.46205,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q7,89.66518,0.79687,1.008887173,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L7,86.73026,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R7,85.96627,0.76399,1.00888709,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M7,87.52643,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S7,86.75543,0.771,1.008887052,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N7,85.71773,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T7,84.96265,0.75508,1.008887199,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O7,85.07949,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U7,84.33004,0.74945,1.008887106,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J8,83.4977,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P8,82.76218,0.73552,1.008887151,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K8,90.01217,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q8,89.21927,0.7929,1.008887094,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L8,87.03784,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R8,86.27114,0.7667,1.008887097,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M8,88.3003,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S8,87.52248,0.77782,1.008887088,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N8,82.8265,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T8,82.0969,0.7296,1.008887059,yes
+"Same dose, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O8,82.94205,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U8,82.21143,0.73062,1.008887085,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J13,93.29869,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P9,92.47683,0.82186,1.008887199,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K13,101.2132,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q9,100.3216,0.8916,1.008887418,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L13,100.0717,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R9,99.19023,0.88147,1.008886662,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M13,98.82085,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S9,97.95035,0.8705,1.008887156,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N13,100.1488,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T9,99.26662,0.88218,1.008886975,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O13,96.6063,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U9,95.75531,0.85099,1.008887131,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J14,95.38706,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P10,94.54681,0.84025,1.008887132,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K14,100.4919,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q10,99.60667,0.88523,1.008887256,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L14,104.9525,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R10,104.028,0.9245,1.00888703,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M14,103.1981,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S10,102.289,0.9091,1.008887564,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N14,99.65804,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T10,98.78017,0.87787,1.008887108,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O14,97.93598,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U10,97.07327,0.86271,1.008887204,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J15,92.40843,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P11,91.59441,0.81402,1.008887224,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K15,100.8119,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q11,99.92382,0.88808,1.008887571,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L15,101.5165,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R11,100.6223,0.8942,1.008886698,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M15,98.74116,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S11,97.87136,0.8698,1.008887176,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N15,100.4693,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T11,99.5843,0.885,1.008886943,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O15,99.73477,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U11,98.85622,0.87855,1.008887149,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,J16,94.79093,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,P12,93.95593,0.835,1.008887145,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,K16,101.8983,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,Q12,101.0007,0.8976,1.008887067,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,L16,102.7818,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,R12,101.8764,0.9054,1.00888724,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,M16,100.0756,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,S12,99.19407,0.88153,1.008886922,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,N16,102.4962,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,T12,101.5933,0.9029,1.008887397,yes
+"Four dose steps apart, ratio 1.00889",41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,O16,97.95711,41586_2021_4246_MOESM12_ESM.xlsx,Extended Figure 2d,U12,97.09422,0.86289,1.008887141,yes

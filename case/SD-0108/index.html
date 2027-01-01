@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SD-0108: The &quot;aspect ratio&quot; readings of mitochondria are the &quot;size&quot; readings in 851 of 928 rows</title><meta name="description" content="Spatial mapping of mitochondrial networks and bioenergetics in lung cancer. repeated or arithmetically related readings listed for different samples, conditions or measurements"><link rel="icon" href="data:,"><link rel="stylesheet" href="../../style.css"></head>
+<body><header><div><b><a href="../../">Source Data Check</a></b><nav aria-label="Main"><a href="../../cases/">Cases</a><a href="../../check/">Check a case yourself</a><a href="../../corrections/">Corrections and replies</a></nav></div></header>
+<main>
+<p class="small mute"><a href="../../cases/">All cases</a> / SD-0108</p>
+<h1>The &quot;aspect ratio&quot; readings of mitochondria are the &quot;size&quot; readings in 851 of 928 rows</h1>
+<p>Han M et al. Spatial mapping of mitochondrial networks and bioenergetics in lung cancer. <i>Nature</i> (2023). <a href="https://doi.org/10.1038/s41586-023-05793-3">doi:10.1038/s41586-023-05793-3</a><br><span class="small mute">Cited 159 times (Europe PMC, 27 to 29 December 2026). Panels: Extended Data Fig. 7f and 7g.</span></p>
+<div class="box"><p><b>A slip in preparing the file is possible, and the original records would settle it.</b> The file cannot show which copy is the original or how the repeat arose, and it says nothing about any person.</p><dl class="small"><dt>Journal</dt><dd>The journal has not been notified yet.</dd><dt>Status</dt><dd>1 January 2027: Open. The journal has not been notified. The authors have not been contacted. No reply has been posted.</dd><dt>Evidence</dt><dd>Two separate AI readings, rechecked by script. This case concerns a secondary, supporting or side result.</dd></dl></div>
+<h2>What the file shows</h2><p>Two properties of mitochondria are listed for four human tumour lines: size and aspect ratio. In 851 of 928 rows the two are the same number. Counted in any row, 925 of the 928 sizes are in the aspect-ratio list of the same cell line. Of 971 listed aspect ratios, 251 are below 1, which is not possible if the ratio is long side over short side, as usual.</p>
+<div class="scroll"><table><thead><tr><th>Comparison</th><th>Cells</th><th class="num">Count</th></tr></thead><tbody>
+<tr><td>Column A, aspect ratio against size</td><td>sheet &ldquo;ED Fig 7f&rdquo;, <code>A5:A300</code><br>with sheet &ldquo;ED fig 7g&rdquo;, <code>A5:A300</code></td><td class="num">225 of 239</td></tr>
+<tr><td>Column B, aspect ratio against size</td><td>sheet &ldquo;ED Fig 7f&rdquo;, <code>B5:B300</code><br>with sheet &ldquo;ED fig 7g&rdquo;, <code>B5:B300</code></td><td class="num">221 of 236</td></tr>
+<tr><td>Column C, aspect ratio against size</td><td>sheet &ldquo;ED Fig 7f&rdquo;, <code>C5:C300</code><br>with sheet &ldquo;ED fig 7g&rdquo;, <code>C5:C300</code></td><td class="num">211 of 233</td></tr>
+<tr><td>Column D, aspect ratio against size</td><td>sheet &ldquo;ED Fig 7f&rdquo;, <code>D5:D300</code><br>with sheet &ldquo;ED fig 7g&rdquo;, <code>D5:D300</code></td><td class="num">194 of 220</td></tr>
+<tr><td>Aspect ratios below 1</td><td>sheet &ldquo;ED Fig 7f&rdquo;, <code>A5:D300</code></td><td class="num">251 of 971</td></tr>
+<tr><td>Column A, sizes found in the aspect-ratio list, any row</td><td>sheet &ldquo;ED fig 7g&rdquo;, <code>A5:A300</code><br>with sheet &ldquo;ED Fig 7f&rdquo;, <code>A5:A300</code></td><td class="num">239 of 239</td></tr>
+<tr><td>Column B, sizes found in the aspect-ratio list, any row</td><td>sheet &ldquo;ED fig 7g&rdquo;, <code>B5:B300</code><br>with sheet &ldquo;ED Fig 7f&rdquo;, <code>B5:B300</code></td><td class="num">235 of 236</td></tr>
+<tr><td>Column C, sizes found in the aspect-ratio list, any row</td><td>sheet &ldquo;ED fig 7g&rdquo;, <code>C5:C300</code><br>with sheet &ldquo;ED Fig 7f&rdquo;, <code>C5:C300</code></td><td class="num">231 of 233</td></tr>
+<tr><td>Column D, sizes found in the aspect-ratio list, any row</td><td>sheet &ldquo;ED fig 7g&rdquo;, <code>D5:D300</code><br>with sheet &ldquo;ED Fig 7f&rdquo;, <code>D5:D300</code></td><td class="num">220 of 220</td></tr>
+</tbody></table></div>
+<h2>Check it in two minutes</h2><p>Enter =SUMPRODUCT(--(&#x27;ED Fig 7f&#x27;!A5:A243=&#x27;ED fig 7g&#x27;!A5:A243)). It gives 225. In &quot;ED Fig 7f&quot;, =COUNTIF(A5:D254,&quot;&lt;1&quot;) gives 251.</p>
+<ul><li><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC10033418.1/41586_2023_5793_MOESM22_ESM.xlsx">41586_2023_5793_MOESM22_ESM.xlsx</a><br><span class="small mute">SHA-256 <code>4d7aa8721129b829f956109e9219c560e120a2d295f8915e4a456b6b71f1562a</code></span></li></ul><p class="small">These are the journal's source-data files as kept by PubMed Central. All compared cells: <a href="../../evidence/SD-0108.csv">SD-0108.csv</a>. Or run <code>python verify.py SD-0108</code> (<a href="../../check/">how</a>).</p>
+<h2>How the article uses these values</h2><p>The two charts have the same shapes in all four lines.</p>
+<p class="small">We did not recompute a P value for this case.</p>
+<p>A side to supporting point: the claim rests mainly on imaging of tumours.</p>
+<h2>Ordinary explanations considered</h2><p>One object measured for two properties does not give equal numbers.</p><p><b>Still possible:</b> The size column pasted into the aspect-ratio table. If that happened, the published chart would not show aspect ratios.</p>
+<h2>Corrections and other listings</h2><p>No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).</p>
+<p>No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.</p><p class="small">PubPeer was not checked by us.</p>
+<p>If you know the explanation, please write to <a href="mailto:bhavjain7@gmail.com?subject=SD-0108">bhavjain7@gmail.com</a>. With your permission, the reply will be posted here.</p>
+<p class="small"><a href="../SD-0120/">Previous: SD-0120</a>  <a href="../SD-0017/">Next: SD-0017</a></p>
+</main>
+<footer><div>Bhav Jain, independent researcher, <a href="https://orcid.org/0009-0003-1785-642X">ORCID 0009-0003-1785-642X</a>. Contact, corrections and replies: <a href="mailto:bhavjain7@gmail.com">bhavjain7@gmail.com</a>.<br>
+A repeat in a file says nothing about any person. Data as of 2027-01-01.</div></footer></body></html>

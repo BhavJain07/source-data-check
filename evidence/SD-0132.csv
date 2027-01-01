@@ -1,0 +1,6 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Day 9, anti-CD4 against control and anti-CD8",41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,L3,99.238,41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,E3,99.238,0,1,yes
+"Day 9, anti-CD4 against control and anti-CD8",41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,M3,161.604,41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,F3,161.604,0,1,yes
+"Day 9, anti-CD4 against control and anti-CD8",41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,N3,100.602,41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,G3,100.602,0,1,yes
+"Day 9, anti-CD4 against control and anti-CD8",41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,O3,117.74,41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,H3,117.74,0,1,yes
+"Day 9, anti-CD4 against control and anti-CD8",41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,P3,116.6135,41467_2022_34676_MOESM4_ESM.xlsx,Fig 3M,I3,116.6135,0,1,yes

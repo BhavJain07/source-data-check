@@ -1,0 +1,37 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O5,0.0012,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X5,0.0012,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P5,0.000892,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y5,0.000892,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q5,0.00183,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z5,0.00183,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O6,0.1191,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X6,0.1191,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P6,0.1387,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y6,0.1387,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q6,0.1056,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z6,0.1056,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O7,0.1898,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X7,0.1898,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P7,0.1739,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y7,0.1839,-0.01,0.945622621,no
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q7,0.1824,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z7,0.1724,0.01,1.05800464,no
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O8,0.1436,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X8,0.1436,0,1,yes
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P8,0.15021,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y8,0.14021,0.01,1.071321589,no
+Equal readings,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q8,0.15767,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z8,0.16767,-0.01,0.9403590386,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O5,0.0012,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X5,0.0012,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P5,0.000892,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y5,0.000892,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q5,0.00183,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z5,0.00183,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O6,0.1191,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X6,0.1191,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P6,0.1387,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y6,0.1387,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q6,0.1056,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z6,0.1056,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O7,0.1898,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X7,0.1898,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P7,0.1739,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y7,0.1839,-0.01,0.945622621,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q7,0.1824,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z7,0.1724,0.01,1.05800464,yes
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O8,0.1436,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X8,0.1436,0,1,no
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P8,0.15021,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y8,0.14021,0.01,1.071321589,yes
+Higher by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q8,0.15767,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z8,0.16767,-0.01,0.9403590386,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O5,0.0012,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X5,0.0012,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P5,0.000892,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y5,0.000892,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q5,0.00183,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z5,0.00183,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O6,0.1191,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X6,0.1191,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P6,0.1387,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y6,0.1387,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q6,0.1056,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z6,0.1056,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O7,0.1898,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X7,0.1898,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P7,0.1739,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y7,0.1839,-0.01,0.945622621,yes
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q7,0.1824,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z7,0.1724,0.01,1.05800464,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,O8,0.1436,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,X8,0.1436,0,1,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,P8,0.15021,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Y8,0.14021,0.01,1.071321589,no
+Lower by exactly 0.01,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Q8,0.15767,41586_2023_6726_MOESM31_ESM.xlsx,Extended_Data_8e,Z8,0.16767,-0.01,0.9403590386,yes

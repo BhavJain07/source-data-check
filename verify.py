@@ -3737,6 +3737,1498 @@ CASES = json.loads(r'''{
 ]
 }
 ]
+},
+"SD-0002": {
+"doi": "10.1038/s41586-018-0784-9",
+"files": {
+"f1": {
+"name": "NIHMS1511524-supplement-Sup_Table_7.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6519963.1/NIHMS1511524-supplement-Sup_Table_7.xlsx",
+"sha256": "aecb5052baa4ec2c956873318e94454673d2c87be198dad8fe7ea312c8e6d023"
+}
+},
+"checks": [
+{
+"label": "Il-6, female fat divided by male fat = 1.03776",
+"rel": "ratio",
+"a": [
+"f1",
+"female adipose",
+"L8:L15,L17:L22,L26:L37,L39:L50"
+],
+"b": [
+"f1",
+"male adipose",
+"L10:L17,L19:L24,L28:L39,L41:L52"
+],
+"k": 1.0377615,
+"rtol": 1e-06,
+"expect": [
+27,
+38
+]
+},
+{
+"label": "Mmp3, female fat divided by male fat = 1.40469",
+"rel": "ratio",
+"a": [
+"f1",
+"female adipose",
+"N8:N15,N17:N22,N26:N37,N39:N50"
+],
+"b": [
+"f1",
+"male adipose",
+"N10:N17,N19:N24,N28:N39,N41:N52"
+],
+"k": 1.4046854,
+"rtol": 1e-06,
+"expect": [
+29,
+38
+]
+},
+{
+"label": "p16, male muscle divided by male intestine = 1.15269",
+"rel": "ratio",
+"a": [
+"f1",
+"male muscle",
+"E28:E39,E41:E52"
+],
+"b": [
+"f1",
+"male intestine",
+"D26:D37,D39:D50"
+],
+"k": 1.1526928645,
+"rtol": 1e-06,
+"expect": [
+23,
+24
+]
+},
+{
+"label": "p16, female fat divided by female intestine = 1.98137",
+"rel": "ratio",
+"a": [
+"f1",
+"female adipose",
+"D8:D15,D17:D22,D26:D37,D39:D50"
+],
+"b": [
+"f1",
+"female intestine",
+"D8:D15,D17:D22,D27:D38,D40:D51"
+],
+"k": 1.98137,
+"rtol": 2e-05,
+"expect": [
+21,
+38
+]
+},
+{
+"label": "Oas1, female fat divided by female intestine = 0.75763",
+"rel": "ratio",
+"a": [
+"f1",
+"female adipose",
+"J8:J15,J17:J22,J26:J37,J39:J50"
+],
+"b": [
+"f1",
+"female intestine",
+"J8:J15,J17:J22,J27:J38,J40:J51"
+],
+"k": 0.75763,
+"rtol": 2e-05,
+"expect": [
+16,
+38
+]
+}
+]
+},
+"SD-0118": {
+"doi": "10.1038/s41467-021-26066-5",
+"files": {
+"f1": {
+"name": "41467_2021_26066_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8501050.1/41467_2021_26066_MOESM4_ESM.xlsx",
+"sha256": "8b64c68133db2f988ec21461ac91fb8a94fd999e930f7e35e05b21dbe0d664eb"
+}
+},
+"checks": [
+{
+"label": "TNF-alpha against IFN-gamma, fibril group",
+"rel": "eq",
+"a": [
+"f1",
+"Figure 7f",
+"C6:C10"
+],
+"b": [
+"f1",
+"Figure 7f",
+"K6:K10"
+],
+"expect": [
+5,
+5
+]
+}
+]
+},
+"SD-0041": {
+"doi": "10.7554/elife.58688",
+"files": {
+"f1": {
+"name": "elife-58688-fig7-figsupp1-data1.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8203293.1/elife-58688-fig7-figsupp1-data1.xlsx",
+"sha256": "1161f18aa96e3f1d31d7ee620d077bf10574ee13d10f7ed5165db8dae347c72f"
+}
+},
+"checks": [
+{
+"label": "Control against anti-PD-1, equal readings",
+"rel": "eq",
+"a": [
+"f1",
+"Fig 7-fig sup 1A",
+"H3:K6"
+],
+"b": [
+"f1",
+"Fig 7-fig sup 1A",
+"V3:Y6"
+],
+"expect": [
+13,
+16
+]
+},
+{
+"label": "Control minus anti-PD-1: 3, 4 and 2",
+"rel": "diff",
+"a": [
+"f1",
+"Fig 7-fig sup 1A",
+"K5,K6,I6"
+],
+"b": [
+"f1",
+"Fig 7-fig sup 1A",
+"Y5,Y6,W6"
+],
+"d": [
+3,
+4,
+2
+],
+"tol": 1e-05,
+"expect": [
+3,
+3
+]
+},
+{
+"label": "Second pair of groups",
+"rel": "eq",
+"a": [
+"f1",
+"Fig 7-fig sup 1A",
+"O3:T6"
+],
+"b": [
+"f1",
+"Fig 7-fig sup 1A",
+"Z3:AE6"
+],
+"expect": [
+24,
+24
+]
+},
+{
+"label": "Control, day 17 against day 13 of a neighbouring column",
+"rel": "eq",
+"a": [
+"f1",
+"Fig 7-fig sup 1A",
+"B7,D7,E7,J7,K7"
+],
+"b": [
+"f1",
+"Fig 7-fig sup 1A",
+"C6,C6,F6,I6,J6"
+],
+"expect": [
+5,
+5
+]
+}
+]
+},
+"SD-0015": {
+"doi": "10.1038/s41586-022-05374-w",
+"files": {
+"f1": {
+"name": "41586_2022_5374_MOESM14_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9646485.1/41586_2022_5374_MOESM14_ESM.xlsx",
+"sha256": "5b6670735e5d5d16ef257e67de51d1a40667d5159b528baa9e0957d99628818c"
+},
+"f2": {
+"name": "41586_2022_5374_MOESM6_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9646485.1/41586_2022_5374_MOESM6_ESM.xlsx",
+"sha256": "73e71c363974561517c536789c6e0b3d95b15dbf8662a651d081df186659fd9f"
+}
+},
+"checks": [
+{
+"label": "One curve, vehicle against anti-PD-L1",
+"rel": "eq",
+"a": [
+"f1",
+"SF6I ",
+"S3:S20"
+],
+"b": [
+"f1",
+"SF6J",
+"W3:W20"
+],
+"expect": [
+18,
+18
+]
+},
+{
+"label": "Fig. 3c, controls, two early days",
+"rel": "eq",
+"a": [
+"f2",
+"Fig 3C",
+"B8:E9"
+],
+"b": [
+"f2",
+"Fig 3C",
+"N8:Q9"
+],
+"expect": [
+8,
+8
+]
+},
+{
+"label": "Fig. 3c, ablated mice, two days apart",
+"rel": "eq",
+"a": [
+"f2",
+"Fig 3C",
+"AG9:AL10"
+],
+"b": [
+"f2",
+"Fig 3C",
+"AM7:AR8"
+],
+"expect": [
+11,
+12
+]
+}
+]
+},
+"SD-0110": {
+"doi": "10.1038/s41467-020-17503-y",
+"files": {
+"f1": {
+"name": "41467_2020_17503_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7428008.1/41467_2020_17503_MOESM4_ESM.xlsx",
+"sha256": "f7c094667cdc31ddb7984f85c9d490117049e22fd0b83ca66e86f439a2838c64"
+}
+},
+"checks": [
+{
+"label": "JQ1 readings found among the ARV-825 readings, any order",
+"rel": "in",
+"a": [
+"f1",
+"Suppl Fig 1B",
+"C5:C45"
+],
+"b": [
+"f1",
+"Suppl Fig 1G",
+"C5:C48"
+],
+"expect": [
+41,
+41
+]
+}
+]
+},
+"SD-0119": {
+"doi": "10.1038/s41467-020-14930-9",
+"files": {
+"f1": {
+"name": "41467_2020_14930_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7039897.1/41467_2020_14930_MOESM4_ESM.xlsx",
+"sha256": "33b62f3da5655adff8622fda8bf8fc2e25f71c12f51896f90b8f49c866ab6a24"
+}
+},
+"checks": [
+{
+"label": "With nerve cells, week 4, against without, week 8",
+"rel": "eq",
+"a": [
+"f1",
+"Fig 6",
+"H16:H21"
+],
+"b": [
+"f1",
+"Fig 6",
+"I7:I12"
+],
+"expect": [
+6,
+6
+]
+}
+]
+},
+"SD-0120": {
+"doi": "10.1038/s41590-024-01999-3",
+"files": {
+"f1": {
+"name": "41590_2024_1999_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11588660.1/41590_2024_1999_MOESM4_ESM.xlsx",
+"sha256": "f03c209f86a2890360542882f7a36c875b4fd513a8cdb546e57f2ec5a07c0af1"
+}
+},
+"checks": [
+{
+"label": "Two populations of the last four knock-out mice",
+"rel": "eq",
+"a": [
+"f1",
+"Panel J",
+"T3:W3"
+],
+"b": [
+"f1",
+"Panel J",
+"T4:W4"
+],
+"expect": [
+4,
+4
+]
+}
+]
+},
+"SD-0108": {
+"doi": "10.1038/s41586-023-05793-3",
+"files": {
+"f1": {
+"name": "41586_2023_5793_MOESM22_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10033418.1/41586_2023_5793_MOESM22_ESM.xlsx",
+"sha256": "4d7aa8721129b829f956109e9219c560e120a2d295f8915e4a456b6b71f1562a"
+}
+},
+"checks": [
+{
+"label": "Column A, aspect ratio against size",
+"rel": "eq",
+"a": [
+"f1",
+"ED Fig 7f",
+"A5:A300"
+],
+"b": [
+"f1",
+"ED fig 7g",
+"A5:A300"
+],
+"expect": [
+225,
+239
+]
+},
+{
+"label": "Column B, aspect ratio against size",
+"rel": "eq",
+"a": [
+"f1",
+"ED Fig 7f",
+"B5:B300"
+],
+"b": [
+"f1",
+"ED fig 7g",
+"B5:B300"
+],
+"expect": [
+221,
+236
+]
+},
+{
+"label": "Column C, aspect ratio against size",
+"rel": "eq",
+"a": [
+"f1",
+"ED Fig 7f",
+"C5:C300"
+],
+"b": [
+"f1",
+"ED fig 7g",
+"C5:C300"
+],
+"expect": [
+211,
+233
+]
+},
+{
+"label": "Column D, aspect ratio against size",
+"rel": "eq",
+"a": [
+"f1",
+"ED Fig 7f",
+"D5:D300"
+],
+"b": [
+"f1",
+"ED fig 7g",
+"D5:D300"
+],
+"expect": [
+194,
+220
+]
+},
+{
+"label": "Aspect ratios below 1",
+"rel": "below",
+"a": [
+"f1",
+"ED Fig 7f",
+"A5:D300"
+],
+"x": 1,
+"expect": [
+251,
+971
+]
+},
+{
+"label": "Column A, sizes found in the aspect-ratio list, any row",
+"rel": "in",
+"a": [
+"f1",
+"ED fig 7g",
+"A5:A300"
+],
+"b": [
+"f1",
+"ED Fig 7f",
+"A5:A300"
+],
+"expect": [
+239,
+239
+]
+},
+{
+"label": "Column B, sizes found in the aspect-ratio list, any row",
+"rel": "in",
+"a": [
+"f1",
+"ED fig 7g",
+"B5:B300"
+],
+"b": [
+"f1",
+"ED Fig 7f",
+"B5:B300"
+],
+"expect": [
+235,
+236
+]
+},
+{
+"label": "Column C, sizes found in the aspect-ratio list, any row",
+"rel": "in",
+"a": [
+"f1",
+"ED fig 7g",
+"C5:C300"
+],
+"b": [
+"f1",
+"ED Fig 7f",
+"C5:C300"
+],
+"expect": [
+231,
+233
+]
+},
+{
+"label": "Column D, sizes found in the aspect-ratio list, any row",
+"rel": "in",
+"a": [
+"f1",
+"ED fig 7g",
+"D5:D300"
+],
+"b": [
+"f1",
+"ED Fig 7f",
+"D5:D300"
+],
+"expect": [
+220,
+220
+]
+}
+]
+},
+"SD-0017": {
+"doi": "10.1038/s41586-023-06199-x",
+"files": {
+"f1": {
+"name": "41586_2023_6199_MOESM11_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10307640.1/41586_2023_6199_MOESM11_ESM.xlsx",
+"sha256": "516b53db7d57f1f2a266cd22ff795239e3f24b65341bda3639bfe27866dc653e"
+}
+},
+"checks": [
+{
+"label": "Outside against inside",
+"rel": "eq",
+"a": [
+"f1",
+"Fig.2e",
+"F42:F96"
+],
+"b": [
+"f1",
+"Fig.2e",
+"G21:G75"
+],
+"expect": [
+55,
+55
+]
+}
+]
+},
+"SD-0121": {
+"doi": "10.1038/s41467-022-28172-4",
+"files": {
+"f1": {
+"name": "41467_2022_28172_MOESM3_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8792063.1/41467_2022_28172_MOESM3_ESM.xlsx",
+"sha256": "b56497882716e633bdd554afc4110427371a8397b7f3efa5ffc12990b349cba4"
+}
+},
+"checks": [
+{
+"label": "Knock-out, no histone against 5 ug",
+"rel": "eq",
+"a": [
+"f1",
+"Figure 5b",
+"C5:E5"
+],
+"b": [
+"f1",
+"Figure 5b",
+"I5:K5"
+],
+"expect": [
+3,
+3
+]
+},
+{
+"label": "5 ug, wild type against knock-out",
+"rel": "eq",
+"a": [
+"f1",
+"Figure 5b",
+"I4:J4"
+],
+"b": [
+"f1",
+"Figure 5b",
+"L5:M5"
+],
+"expect": [
+2,
+2
+]
+}
+]
+},
+"SD-0013": {
+"doi": "10.1038/s41467-020-16074-2",
+"files": {
+"f1": {
+"name": "41467_2020_16074_MOESM6_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7195480.1/41467_2020_16074_MOESM6_ESM.xlsx",
+"sha256": "f9a028c84b4cc5e8f04d6bdd02b5f13c71a6df71f9de0b88b6e73addc0aca709"
+}
+},
+"checks": [
+{
+"label": "Cells 76 to 94 without cyclosporin against cells 33 to 51 with it",
+"rel": "eq",
+"a": [
+"f1",
+"Supplem Fig 8",
+"AA133:AE151"
+],
+"b": [
+"f1",
+"Supplem Fig 8",
+"AA201:AE219"
+],
+"expect": [
+95,
+95
+]
+}
+]
+},
+"SD-0021": {
+"doi": "10.1038/s41586-021-04246-z",
+"files": {
+"f1": {
+"name": "41586_2021_4246_MOESM12_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8770127.1/41586_2021_4246_MOESM12_ESM.xlsx",
+"sha256": "3d3df63f3ec117eea25ad61e91ae0cd501432e57c32bf7e72d0bbe9b598a4e09"
+}
+},
+"checks": [
+{
+"label": "Same dose, ratio 1.00889",
+"rel": "ratio",
+"a": [
+"f1",
+"Extended Figure 2d",
+"J3:O8"
+],
+"b": [
+"f1",
+"Extended Figure 2d",
+"P3:U8"
+],
+"k": 1.0088872,
+"rtol": 0.0001,
+"expect": [
+36,
+36
+]
+},
+{
+"label": "Four dose steps apart, ratio 1.00889",
+"rel": "ratio",
+"a": [
+"f1",
+"Extended Figure 2d",
+"J13:O16"
+],
+"b": [
+"f1",
+"Extended Figure 2d",
+"P9:U12"
+],
+"k": 1.0088872,
+"rtol": 0.0001,
+"expect": [
+24,
+24
+]
+}
+]
+},
+"SD-0061": {
+"doi": "10.1038/s41467-020-20723-x",
+"files": {
+"f1": {
+"name": "41467_2020_20723_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7815730.1/41467_2020_20723_MOESM4_ESM.xlsx",
+"sha256": "98aba2b2a82ed56aa7ec47a8ce62a058eebc24889a696b76586df26eafc79599"
+}
+},
+"checks": [
+{
+"label": "Two groups on day 0",
+"rel": "eq",
+"a": [
+"f1",
+"Figure 5",
+"D31:J31"
+],
+"b": [
+"f1",
+"Figure 5",
+"B45:H45"
+],
+"expect": [
+7,
+7
+]
+},
+{
+"label": "Day-4 readings of row 18 found among all day-0 readings",
+"rel": "pool",
+"a": [
+"f1",
+"Figure 5",
+"B18:K18"
+],
+"b": [
+"f1",
+"Figure 5",
+"B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+],
+"expect": [
+10,
+10
+]
+},
+{
+"label": "Day-4 readings of row 25 found among all day-0 readings",
+"rel": "pool",
+"a": [
+"f1",
+"Figure 5",
+"B25:K25"
+],
+"b": [
+"f1",
+"Figure 5",
+"B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+],
+"expect": [
+0,
+10
+]
+},
+{
+"label": "Day-4 readings of row 32 found among all day-0 readings",
+"rel": "pool",
+"a": [
+"f1",
+"Figure 5",
+"B32:K32"
+],
+"b": [
+"f1",
+"Figure 5",
+"B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+],
+"expect": [
+0,
+10
+]
+},
+{
+"label": "Day-4 readings of row 39 found among all day-0 readings",
+"rel": "pool",
+"a": [
+"f1",
+"Figure 5",
+"B39:K39"
+],
+"b": [
+"f1",
+"Figure 5",
+"B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+],
+"expect": [
+10,
+10
+]
+},
+{
+"label": "Day-4 readings of row 46 found among all day-0 readings",
+"rel": "pool",
+"a": [
+"f1",
+"Figure 5",
+"B46:K46"
+],
+"b": [
+"f1",
+"Figure 5",
+"B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+],
+"expect": [
+0,
+10
+]
+},
+{
+"label": "Day-4 readings of row 53 found among all day-0 readings",
+"rel": "pool",
+"a": [
+"f1",
+"Figure 5",
+"B53:K53"
+],
+"b": [
+"f1",
+"Figure 5",
+"B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+],
+"expect": [
+0,
+10
+]
+},
+{
+"label": "Day-4 readings of row 60 found among all day-0 readings",
+"rel": "pool",
+"a": [
+"f1",
+"Figure 5",
+"B60:K60"
+],
+"b": [
+"f1",
+"Figure 5",
+"B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+],
+"expect": [
+10,
+10
+]
+}
+]
+},
+"SD-0009": {
+"doi": "10.1038/s41467-020-16043-9",
+"files": {
+"f1": {
+"name": "41467_2020_16043_MOESM2_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7200749.1/41467_2020_16043_MOESM2_ESM.xlsx",
+"sha256": "a5a4e0f73ee5cd7c8248a9cbfa35521260d06a985d2e77d8f75a38a829ec6b7e"
+}
+},
+"checks": [
+{
+"label": "Row 20, wild type against knock-out",
+"rel": "eq",
+"a": [
+"f1",
+"Sheet14",
+"K20:O20"
+],
+"b": [
+"f1",
+"Sheet14",
+"AB20:AF20"
+],
+"expect": [
+5,
+5
+]
+},
+{
+"label": "Row 21, wild type against knock-out",
+"rel": "eq",
+"a": [
+"f1",
+"Sheet14",
+"K21:O21"
+],
+"b": [
+"f1",
+"Sheet14",
+"AB21:AF21"
+],
+"expect": [
+5,
+5
+]
+},
+{
+"label": "Row 22, wild type against knock-out",
+"rel": "eq",
+"a": [
+"f1",
+"Sheet14",
+"G22:K22"
+],
+"b": [
+"f1",
+"Sheet14",
+"W22:AA22"
+],
+"expect": [
+5,
+5
+]
+}
+]
+},
+"SD-0042": {
+"doi": "10.1038/s41467-021-27452-9",
+"files": {
+"f1": {
+"name": "41467_2021_27452_MOESM5_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8683481.1/41467_2021_27452_MOESM5_ESM.xlsx",
+"sha256": "a1633b83f08e6d290aa08e899f419dab87b6705e89e7a2f1e7fec9507ee753a8"
+}
+},
+"checks": [
+{
+"label": "Fig. 4g divided by Fig. 4f = 0.926588",
+"rel": "ratio",
+"a": [
+"f1",
+"Fig 4g",
+"B3:M3"
+],
+"b": [
+"f1",
+"Fig 4f",
+"B4:M4"
+],
+"k": 0.926588,
+"rtol": 1e-06,
+"expect": [
+12,
+12
+]
+},
+{
+"label": "LCN2, control readings, Fig. 4g divided by Fig. 4f = 0.99792",
+"rel": "ratio",
+"a": [
+"f1",
+"Fig 4g",
+"B2:D2"
+],
+"b": [
+"f1",
+"Fig 4f",
+"B3:D3"
+],
+"k": 0.99792,
+"rtol": 1e-05,
+"expect": [
+3,
+3
+]
+}
+]
+},
+"SD-0273": {
+"doi": "10.1038/s42255-024-00997-x",
+"files": {
+"f1": {
+"name": "42255_2024_997_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963276.1/42255_2024_997_MOESM4_ESM.xlsx",
+"sha256": "437cafe5b8eb597e34b8465b17a51b3fa3c51843297cd84bc6afd0fa04051b8c"
+},
+"f2": {
+"name": "42255_2024_997_MOESM8_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963276.1/42255_2024_997_MOESM8_ESM.xlsx",
+"sha256": "3772982925c0223deaaec395383a0cdb18fa2f79696f4378737f0aa954ddb5df"
+}
+},
+"checks": [
+{
+"label": "Fig. 3e, control and trigonelline, ratio 1.1654 to four decimals",
+"rel": "ratio",
+"a": [
+"f1",
+"Figure 3",
+"D59:E64"
+],
+"b": [
+"f1",
+"Figure 3",
+"B59:C64"
+],
+"k": 1.165405,
+"rtol": 5e-05,
+"expect": [
+12,
+12
+]
+},
+{
+"label": "Extended Data Fig. 3c, NR, ratio 1.1654",
+"rel": "ratio",
+"a": [
+"f2",
+"Extended data Figure 3",
+"E50:E55"
+],
+"b": [
+"f2",
+"Extended data Figure 3",
+"C50:C55"
+],
+"k": 1.165405,
+"rtol": 5e-06,
+"expect": [
+6,
+6
+]
+}
+]
+},
+"SD-0112": {
+"doi": "10.1038/s41467-023-44412-7",
+"files": {
+"f1": {
+"name": "41467_2023_44412_MOESM5_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10761718.1/41467_2023_44412_MOESM5_ESM.xlsx",
+"sha256": "36f6f0bc55063313ca30ab5796fd99e36005748d3b260ceacc7802d0dc924e70"
+}
+},
+"checks": [
+{
+"label": "DGAT1 against DGAT2, first serum",
+"rel": "eq",
+"a": [
+"f1",
+"Supplementary Fig. 5",
+"B14:C16"
+],
+"b": [
+"f1",
+"Supplementary Fig. 5",
+"J14:K16"
+],
+"expect": [
+6,
+6
+]
+},
+{
+"label": "DGAT1 against DGAT2, second serum",
+"rel": "eq",
+"a": [
+"f1",
+"Supplementary Fig. 5",
+"E14:F16"
+],
+"b": [
+"f1",
+"Supplementary Fig. 5",
+"M14:N16"
+],
+"expect": [
+6,
+6
+]
+}
+]
+},
+"SD-0115": {
+"doi": "10.1038/s41586-023-06726-w",
+"files": {
+"f1": {
+"name": "41586_2023_6726_MOESM31_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10686833.1/41586_2023_6726_MOESM31_ESM.xlsx",
+"sha256": "97c12bb65e15358dc0c13deee8eb2e42d4f92339da1d1713ebbb9b8a3ee62697"
+}
+},
+"checks": [
+{
+"label": "Equal readings",
+"rel": "eq",
+"a": [
+"f1",
+"Extended_Data_8e",
+"O5:Q8"
+],
+"b": [
+"f1",
+"Extended_Data_8e",
+"X5:Z8"
+],
+"expect": [
+8,
+12
+]
+},
+{
+"label": "Higher by exactly 0.01",
+"rel": "diff",
+"a": [
+"f1",
+"Extended_Data_8e",
+"O5:Q8"
+],
+"b": [
+"f1",
+"Extended_Data_8e",
+"X5:Z8"
+],
+"d": 0.01,
+"tol": 1e-07,
+"expect": [
+2,
+12
+]
+},
+{
+"label": "Lower by exactly 0.01",
+"rel": "diff",
+"a": [
+"f1",
+"Extended_Data_8e",
+"O5:Q8"
+],
+"b": [
+"f1",
+"Extended_Data_8e",
+"X5:Z8"
+],
+"d": -0.01,
+"tol": 1e-07,
+"expect": [
+2,
+12
+]
+}
+]
+},
+"SD-0117": {
+"doi": "10.1038/s41467-021-23086-z",
+"files": {
+"f1": {
+"name": "41467_2021_23086_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8119713.1/41467_2021_23086_MOESM4_ESM.xlsx",
+"sha256": "5d73517e76163981ce1bcbd82175cec93fc1554d65048e75fb18bdc25c24f003"
+}
+},
+"checks": [
+{
+"label": "Control against 2 Gy, five rows",
+"rel": "eq",
+"a": [
+"f1",
+"Fig 1, S1",
+"G4:G8"
+],
+"b": [
+"f1",
+"Fig 1, S1",
+"H4:H8"
+],
+"expect": [
+5,
+5
+]
+}
+]
+},
+"SD-0126": {
+"doi": "10.1038/s41586-023-05991-z",
+"files": {
+"f1": {
+"name": "41586_2023_5991_MOESM10_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10307626.1/41586_2023_5991_MOESM10_ESM.xlsx",
+"sha256": "9a2f26a0c3f7b676821e0d00c313ebb3b4a10f0452b65e26592433c466a575e9"
+}
+},
+"checks": [
+{
+"label": "Second experiment, wild type against knock-out",
+"rel": "eq",
+"a": [
+"f1",
+"ED Fig 1d",
+"Q11:S11"
+],
+"b": [
+"f1",
+"ED Fig 1d",
+"Q12:S12"
+],
+"expect": [
+3,
+3
+]
+}
+]
+},
+"SD-0125": {
+"doi": "10.1038/s41586-023-06990-w",
+"files": {
+"f1": {
+"name": "41586_2023_6990_MOESM7_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10881385.1/41586_2023_6990_MOESM7_ESM.xlsx",
+"sha256": "1f643e12c813b4de61af14b3b9d1057161f2aad70cbf62553d66cee2b38b2369"
+}
+},
+"checks": [
+{
+"label": "Vehicle",
+"rel": "eq",
+"a": [
+"f1",
+"Extended Data Figure 8b",
+"A3:A8"
+],
+"b": [
+"f1",
+"Extended Data Figure 9b",
+"A3:A8"
+],
+"expect": [
+6,
+6
+]
+},
+{
+"label": "Four treated groups, two of them exchanged",
+"rel": "eq",
+"a": [
+"f1",
+"Extended Data Figure 8b",
+"B3:B5,C3:C5,D3:D5,E3:E5"
+],
+"b": [
+"f1",
+"Extended Data Figure 9b",
+"B3:B5,D3:D5,C3:C5,E3:E5"
+],
+"expect": [
+12,
+12
+]
+}
+]
+},
+"SD-0277": {
+"doi": "10.1038/s41467-020-18626-y",
+"files": {
+"f1": {
+"name": "41467_2020_18626_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7527506.1/41467_2020_18626_MOESM4_ESM.xlsx",
+"sha256": "b4bd2edbf5c39a75e7fe8e2624782b8e6ef921bb85e2c88835403ecd0c386d50"
+}
+},
+"checks": [
+{
+"label": "Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",
+"rel": "diff",
+"a": [
+"f1",
+"Fig. 6c",
+"O9:O18"
+],
+"b": [
+"f1",
+"Fig. 6c",
+"G28:G37"
+],
+"d": [
+0,
+0,
+0,
+0,
+0,
+100,
+0,
+0,
+0,
+50
+],
+"tol": 1e-06,
+"expect": [
+10,
+10
+]
+}
+]
+},
+"SD-0130": {
+"doi": "10.1038/s43018-022-00456-0",
+"files": {
+"f1": {
+"name": "43018_2022_456_MOESM14_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9701141.1/43018_2022_456_MOESM14_ESM.xlsx",
+"sha256": "723d398974859eb324dd14c6e7a8f522d03a8c3b515593ef0c800145f2ab53bb"
+}
+},
+"checks": [
+{
+"label": "Left against right, day 24",
+"rel": "eq",
+"a": [
+"f1",
+"Extended Fig 4e",
+"B3:B9"
+],
+"b": [
+"f1",
+"Extended Fig 4e",
+"C3:C9"
+],
+"expect": [
+6,
+7
+]
+}
+]
+},
+"SD-0132": {
+"doi": "10.1038/s41467-022-34676-w",
+"files": {
+"f1": {
+"name": "41467_2022_34676_MOESM4_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9668826.1/41467_2022_34676_MOESM4_ESM.xlsx",
+"sha256": "81a1584416e79aabcea5b834b167640dc30cf8067427a477bc2ccfcca07af679"
+}
+},
+"checks": [
+{
+"label": "Day 9, anti-CD4 against control and anti-CD8",
+"rel": "eq",
+"a": [
+"f1",
+"Fig 3M",
+"L3:P3"
+],
+"b": [
+"f1",
+"Fig 3M",
+"E3:I3"
+],
+"expect": [
+5,
+5
+]
+}
+]
+},
+"SD-0128": {
+"doi": "10.1038/s41586-020-2712-z",
+"files": {
+"f1": {
+"name": "41586_2020_2712_MOESM23_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7480005.1/41586_2020_2712_MOESM23_ESM.xlsx",
+"sha256": "d9a64a15d76d0be60c05de37b5ef19bf667a8348b042d4dd4b599309e57da715"
+}
+},
+"checks": [
+{
+"label": "Without against with control endothelial cells",
+"rel": "eq",
+"a": [
+"f1",
+"Ext. Fig. 8g",
+"K13:K16"
+],
+"b": [
+"f1",
+"Ext. Fig. 8g",
+"L13:L16"
+],
+"expect": [
+4,
+4
+]
+}
+]
+},
+"SD-0063": {
+"doi": "10.1038/s41586-022-05385-7",
+"files": {
+"f1": {
+"name": "41586_2022_5385_MOESM16_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9668750.1/41586_2022_5385_MOESM16_ESM.xlsx",
+"sha256": "b4043502fda84960b29f7aaf1c632afa8ce743b224c3292b972215a00ee8ba87"
+}
+},
+"checks": [
+{
+"label": "Stimulation on against off, 19 steps, two scores",
+"rel": "eq",
+"a": [
+"f1",
+"ExtDataFigure15d",
+"C91:D109"
+],
+"b": [
+"f1",
+"ExtDataFigure15d",
+"C251:D269"
+],
+"expect": [
+38,
+38
+]
+}
+]
+},
+"SD-0019": {
+"doi": "10.1038/s41467-019-12888-x",
+"files": {
+"f1": {
+"name": "41467_2019_12888_MOESM3_ESM.xlsx",
+"url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6803708.1/41467_2019_12888_MOESM3_ESM.xlsx",
+"sha256": "2c9663bfe15e6d94fd398fd9faad0475559db5c694582f8359147bbb126e1d6a"
+}
+},
+"checks": [
+{
+"label": "Four control mice against four gemcitabine mice, three days",
+"rel": "eq",
+"a": [
+"f1",
+"FIGURE 4",
+"C27:F29"
+],
+"b": [
+"f1",
+"FIGURE 4",
+"I27:L29"
+],
+"tol": 0.0101,
+"expect": [
+12,
+12
+]
+},
+{
+"label": "Combined-treatment readings found among the controls, three days",
+"rel": "in",
+"a": [
+"f1",
+"FIGURE 4",
+"W27:AD29"
+],
+"b": [
+"f1",
+"FIGURE 4",
+"C27:F29"
+],
+"expect": [
+0,
+24
+]
+}
+]
 }
 }''')
 

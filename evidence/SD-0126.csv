@@ -1,0 +1,4 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Second experiment, wild type against knock-out",41586_2023_5991_MOESM10_ESM.xlsx,ED Fig 1d,Q11,2175.56,41586_2023_5991_MOESM10_ESM.xlsx,ED Fig 1d,Q12,2175.56,0,1,yes
+"Second experiment, wild type against knock-out",41586_2023_5991_MOESM10_ESM.xlsx,ED Fig 1d,R11,2354.885,41586_2023_5991_MOESM10_ESM.xlsx,ED Fig 1d,R12,2354.885,0,1,yes
+"Second experiment, wild type against knock-out",41586_2023_5991_MOESM10_ESM.xlsx,ED Fig 1d,S11,2239.83,41586_2023_5991_MOESM10_ESM.xlsx,ED Fig 1d,S12,2239.83,0,1,yes

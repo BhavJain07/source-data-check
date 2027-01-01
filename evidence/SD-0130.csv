@@ -1,0 +1,8 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Left against right, day 24",43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,B3,2618.184,43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,C3,2708.5745,-90.3905,0.9666280178,no
+"Left against right, day 24",43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,B4,1333.08,43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,C4,1333.08,0,1,yes
+"Left against right, day 24",43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,B5,1451.313,43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,C5,1451.313,0,1,yes
+"Left against right, day 24",43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,B6,2218.5115,43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,C6,2218.5115,0,1,yes
+"Left against right, day 24",43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,B7,1687.276,43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,C7,1687.276,0,1,yes
+"Left against right, day 24",43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,B8,1922.0,43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,C8,1922.0,0,1,yes
+"Left against right, day 24",43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,B9,1411.2,43018_2022_456_MOESM14_ESM.xlsx,Extended Fig 4e,C9,1411.2,0,1,yes

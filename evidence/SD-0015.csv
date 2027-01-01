@@ -1,0 +1,39 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S3,0.0,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W3,0.0,0,,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S4,0.0,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W4,0.0,0,,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S5,0.0,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W5,0.0,0,,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S6,17.59,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W6,17.59,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S7,32.0,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W7,32.0,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S8,36.85,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W8,36.85,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S9,40.88,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W9,40.88,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S10,33.69,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W10,33.69,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S11,158.4,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W11,158.4,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S12,408.73,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W12,408.73,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S13,503.14,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W13,503.14,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S14,455.63,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W14,455.63,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S15,541.5,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W15,541.5,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S16,509.28,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W16,509.28,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S17,724.89,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W17,724.89,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S18,795.71,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W18,795.71,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S19,928.26,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W19,928.26,0,1,yes
+"One curve, vehicle against anti-PD-L1",41586_2022_5374_MOESM14_ESM.xlsx,SF6I ,S20,1227.93,41586_2022_5374_MOESM14_ESM.xlsx,SF6J,W20,1227.93,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,B8,2.0,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,N8,2.0,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,C8,6.25,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,O8,6.25,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,D8,6.0,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,P8,6.0,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,E8,3.0,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,Q8,3.0,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,B9,51.84,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,N9,51.84,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,C9,19.22,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,O9,19.22,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,D9,24.75,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,P9,24.75,0,1,yes
+"Fig. 3c, controls, two early days",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,E9,53.75,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,Q9,53.75,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AG9,13.95,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AM7,13.95,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AH9,17.424,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AN7,17.424,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AI9,7.8125,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AO7,7.8125,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AJ9,5.808,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AP7,5.808,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AK9,19.074,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AQ7,19.074,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AL9,21.66,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AR7,21.66,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AG10,25.27,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AM8,25.27,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AH10,47.61,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AN8,47.61,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AI10,45.494,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AO8,45.494,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AJ10,90.75,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AP8,36.0,54.75,2.520833333,no
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AK10,45.494,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AQ8,45.494,0,1,yes
+"Fig. 3c, ablated mice, two days apart",41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AL10,23.976,41586_2022_5374_MOESM6_ESM.xlsx,Fig 3C,AR8,23.976,0,1,yes

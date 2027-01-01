@@ -1,0 +1,16 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Row 20, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,K20,3610.788,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AB20,3610.788,0,1,yes
+"Row 20, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,L20,2202.711,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AC20,2202.711,0,1,yes
+"Row 20, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,M20,1547.752,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AD20,1547.752,0,1,yes
+"Row 20, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,N20,1214.884,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AE20,1214.884,0,1,yes
+"Row 20, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,O20,945.965,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AF20,945.965,0,1,yes
+"Row 21, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,K21,4563.288,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AB21,4563.288,0,1,yes
+"Row 21, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,L21,3610.788,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AC21,3610.788,0,1,yes
+"Row 21, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,M21,2719.31,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AD21,2719.31,0,1,yes
+"Row 21, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,N21,3309.381,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AE21,3309.381,0,1,yes
+"Row 21, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,O21,2170.037,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AF21,2170.037,0,1,yes
+"Row 22, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,G22,4259.871,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,W22,4259.871,0,1,yes
+"Row 22, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,H22,5165.419,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,X22,5165.419,0,1,yes
+"Row 22, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,I22,6088.432,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,Y22,6088.432,0,1,yes
+"Row 22, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,J22,5636.841,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,Z22,5636.841,0,1,yes
+"Row 22, wild type against knock-out",41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,K22,3482.858,41467_2020_16043_MOESM2_ESM.xlsx,Sheet14,AA22,3482.858,0,1,yes

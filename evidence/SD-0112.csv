@@ -1,0 +1,13 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"DGAT1 against DGAT2, first serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,B14,0.676823528,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,J14,0.676823528,0,1,yes
+"DGAT1 against DGAT2, first serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,C14,2.460024936,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,K14,2.460024936,0,1,yes
+"DGAT1 against DGAT2, first serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,B15,1.090575276,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,J15,1.090575276,0,1,yes
+"DGAT1 against DGAT2, first serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,C15,2.368302194,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,K15,2.368302194,0,1,yes
+"DGAT1 against DGAT2, first serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,B16,1.232601197,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,J16,1.232601197,0,1,yes
+"DGAT1 against DGAT2, first serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,C16,2.44220208,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,K16,2.44220208,0,1,yes
+"DGAT1 against DGAT2, second serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,E14,0.345844,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,M14,0.345844,0,1,yes
+"DGAT1 against DGAT2, second serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,F14,0.761928,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,N14,0.761928,0,1,yes
+"DGAT1 against DGAT2, second serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,E15,0.455375,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,M15,0.455375,0,1,yes
+"DGAT1 against DGAT2, second serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,F15,0.727347,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,N15,0.727347,0,1,yes
+"DGAT1 against DGAT2, second serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,E16,0.761271,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,M16,0.761271,0,1,yes
+"DGAT1 against DGAT2, second serum",41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,F16,0.51714,41467_2023_44412_MOESM5_ESM.xlsx,Supplementary Fig. 5,N16,0.51714,0,1,yes

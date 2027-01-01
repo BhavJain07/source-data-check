@@ -1,0 +1,49 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,H3,2.359494,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,V3,2.359494,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,I3,2.608696,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,W3,2.608696,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,J3,6.318538,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,X3,6.318538,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,K3,0.6828125,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Y3,0.6828125,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,H4,4.405063,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,V4,4.405063,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,I4,6.586957,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,W4,6.586957,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,J4,6.736292,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,X4,6.736292,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,K4,1.648438,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Y4,1.648438,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,H5,4.43038,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,V5,4.43038,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,I5,5.630435,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,W5,5.630435,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,J5,7.430809,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,X5,7.430809,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,K5,5.995312,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Y5,2.995312,3,2.001565112,no
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,H6,5.4,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,V6,5.4,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,I6,9.73913,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,W6,7.73913,2,1.258426981,no
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,J6,8.694517,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,X6,8.694517,0,1,yes
+"Control against anti-PD-1, equal readings",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,K6,7.421875,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Y6,3.421875,4,2.168949772,no
+"Control minus anti-PD-1: 3, 4 and 2",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,K5,5.995312,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Y5,2.995312,3,2.001565112,yes
+"Control minus anti-PD-1: 3, 4 and 2",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,K6,7.421875,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Y6,3.421875,4,2.168949772,yes
+"Control minus anti-PD-1: 3, 4 and 2",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,I6,9.73913,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,W6,7.73913,2,1.258426981,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,O3,2.452991,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Z3,2.452991,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,P3,0.4806667,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AA3,0.4806667,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Q3,0.9795082,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AB3,0.9795082,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,R3,2.8327,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AC3,2.8327,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,S3,1.755635,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AD3,1.755635,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,T3,1.302632,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AE3,1.302632,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,O4,1.846154,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Z4,1.846154,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,P4,1.453333,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AA4,1.453333,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Q4,3.046448,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AB4,3.046448,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,R4,2.661597,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AC4,2.661597,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,S4,1.447212,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AD4,1.447212,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,T4,1.111842,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AE4,1.111842,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,O5,0.0,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Z5,0.0,0,,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,P5,1.433333,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AA5,1.433333,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Q5,2.213115,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AB5,2.213115,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,R5,2.8327,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AC5,2.8327,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,S5,0.0,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AD5,0.0,0,,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,T5,1.026316,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AE5,1.026316,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,O6,0.0,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Z6,0.0,0,,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,P6,1.18,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AA6,1.18,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,Q6,1.026316,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AB6,1.026316,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,R6,3.39924,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AC6,3.39924,0,1,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,S6,0.0,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AD6,0.0,0,,yes
+Second pair of groups,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,T6,1.026316,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,AE6,1.026316,0,1,yes
+"Control, day 17 against day 13 of a neighbouring column",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,B7,5.8,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,C6,5.8,0,1,yes
+"Control, day 17 against day 13 of a neighbouring column",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,D7,5.8,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,C6,5.8,0,1,yes
+"Control, day 17 against day 13 of a neighbouring column",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,E7,5.040431,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,F6,5.040431,0,1,yes
+"Control, day 17 against day 13 of a neighbouring column",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,J7,9.73913,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,I6,9.73913,0,1,yes
+"Control, day 17 against day 13 of a neighbouring column",elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,K7,8.694517,elife-58688-fig7-figsupp1-data1.xlsx,Fig 7-fig sup 1A,J6,8.694517,0,1,yes

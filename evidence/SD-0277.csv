@@ -1,0 +1,11 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O9,149.52,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G28,149.52,0,1,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O10,0.0,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G29,0.0,0,,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O11,0.0,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G30,0.0,0,,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O12,18.15,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G31,18.15,0,1,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O13,97.53,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G32,97.53,0,1,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O14,264.16,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G33,164.16,100,1.609161793,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O15,412.69,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G34,412.69,0,1,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O16,611.98,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G35,611.98,0,1,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O17,913.47,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G36,913.47,0,1,yes
+"Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,O18,1202.98,41467_2020_18626_MOESM4_ESM.xlsx,Fig. 6c,G37,1152.98,50,1.043365887,yes

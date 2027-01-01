@@ -15,14 +15,14 @@
    },
    "published": {
     "label": "The cases in this file only",
-    "cases": 22,
-    "main_conclusion": 22,
-    "secondary_or_side": 0,
+    "cases": 49,
+    "main_conclusion": 23,
+    "secondary_or_side": 26,
     "journal_notified": 21,
-    "listed_same": 1,
+    "listed_same": 4,
     "listed_part": 3,
-    "listed_other": 7,
-    "listed_none": 11
+    "listed_other": 12,
+    "listed_none": 30
    }
   }
  },
@@ -5245,6 +5245,3016 @@
    "updates": [],
    "status_date": "2026-12-29",
    "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0002",
+   "status": "open",
+   "part": 1,
+   "grade": "bears on a main conclusion",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "For two genes, most female fat-tissue readings are the male readings times one constant",
+   "doi": "10.1038/s41586-018-0784-9",
+   "title": "L1 drives IFN in senescent cells and promotes age-associated inflammation",
+   "journal": "Nature",
+   "year": 2019,
+   "first_author_citation": "De Cecco M et al.",
+   "citation": "De Cecco M et al. L1 drives IFN in senescent cells and promotes age-associated inflammation. Nature (2019). doi:10.1038/s41586-018-0784-9",
+   "pmcid": "PMC6519963",
+   "citations": 1206,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "NIHMS1511524-supplement-Sup_Table_7.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6519963.1/NIHMS1511524-supplement-Sup_Table_7.xlsx",
+     "sha256": "aecb5052baa4ec2c956873318e94454673d2c87be198dad8fe7ea312c8e6d023"
+    }
+   },
+   "panels": "Fig. 4c, Extended Data Fig. 9a and 9b, and Supplementary Table 7",
+   "shows": [
+    "Gene expression is listed for several tissues of male and female mice. For Il-6, 27 of 38 female fat readings are male fat readings times one constant; for Mmp3, 29 of 38 are. Between male muscle and male intestine, 23 of the 24 p16 readings at 26 months match in the same way. Other pairs of tissues in the table repeat too: between female fat and female intestine, 21 of 38 p16 readings and 16 of 38 Oas1 readings match."
+   ],
+   "checks": [
+    {
+     "label": "Il-6, female fat divided by male fat = 1.03776",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "female adipose",
+      "L8:L15,L17:L22,L26:L37,L39:L50"
+     ],
+     "b": [
+      "f1",
+      "male adipose",
+      "L10:L17,L19:L24,L28:L39,L41:L52"
+     ],
+     "k": 1.0377615,
+     "rtol": 1e-06,
+     "expect": [
+      27,
+      38
+     ]
+    },
+    {
+     "label": "Mmp3, female fat divided by male fat = 1.40469",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "female adipose",
+      "N8:N15,N17:N22,N26:N37,N39:N50"
+     ],
+     "b": [
+      "f1",
+      "male adipose",
+      "N10:N17,N19:N24,N28:N39,N41:N52"
+     ],
+     "k": 1.4046854,
+     "rtol": 1e-06,
+     "expect": [
+      29,
+      38
+     ]
+    },
+    {
+     "label": "p16, male muscle divided by male intestine = 1.15269",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "male muscle",
+      "E28:E39,E41:E52"
+     ],
+     "b": [
+      "f1",
+      "male intestine",
+      "D26:D37,D39:D50"
+     ],
+     "k": 1.1526928645,
+     "rtol": 1e-06,
+     "expect": [
+      23,
+      24
+     ]
+    },
+    {
+     "label": "p16, female fat divided by female intestine = 1.98137",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "female adipose",
+      "D8:D15,D17:D22,D26:D37,D39:D50"
+     ],
+     "b": [
+      "f1",
+      "female intestine",
+      "D8:D15,D17:D22,D27:D38,D40:D51"
+     ],
+     "k": 1.98137,
+     "rtol": 2e-05,
+     "expect": [
+      21,
+      38
+     ]
+    },
+    {
+     "label": "Oas1, female fat divided by female intestine = 0.75763",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "female adipose",
+      "J8:J15,J17:J22,J26:J37,J39:J50"
+     ],
+     "b": [
+      "f1",
+      "female intestine",
+      "J8:J15,J17:J22,J27:J38,J40:J51"
+     ],
+     "k": 0.75763,
+     "rtol": 2e-05,
+     "expect": [
+      16,
+      38
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"female adipose\" enter =L26/'male adipose'!L28 and fill down to row 33: every row gives 1.03776. Then =N17/'male adipose'!N19 down to row 21: every row gives 1.40469.",
+   "use_in_article": "Extended Data Fig. 9a and 9b plot the fat-tissue readings, one point per animal, except those of the young mice given 3TC, and Fig. 4c also plots Il-6 in female fat tissue. Muscle and intestine are only in the table.",
+   "p_values": null,
+   "bearing": "Bears on a main conclusion, that 3TC lowers age-associated inflammation: Il-6 in female fat is one of the three panels of Fig. 4c. We found no such match for the other two panels, p16 and Ifn-alpha in male fat, and the article measures other genes and tissues too.",
+   "ordinary_explanations": "Dividing each table by its own mean explains a constant, but only if both tables began with the same raw readings. The sexes differ, so they are not the same animals.",
+   "still_possible": "One set of raw readings entered under two names. The file cannot show which tissue they belong to.",
+   "corrections": {
+    "status": "corrected, not for this",
+    "text": "An author correction (2019) replaced data points and source-data files for other panels, including duplicated entries for Fig. 2h. It does not list Fig. 4c, Extended Data Fig. 9 or Supplementary Table 7. The table on the publisher's site is still the one we used.",
+    "dois": [
+     "10.1038/s41586-019-1350-9"
+    ]
+   },
+   "listed_elsewhere": {
+    "status": "same",
+    "meaning": "the same repeat is listed elsewhere",
+    "text": "Also listed by Science Audit for the same male and female fat-tissue readings, and for other repeats in the same table.",
+    "links": [
+     {
+      "site": "Science Audit",
+      "url": "https://scienceaudit.ai/paper/audit-l1-3tc-4c"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0002.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0118",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "One cytokine has the five readings of another cytokine",
+   "doi": "10.1038/s41467-021-26066-5",
+   "title": "Modeling alpha-synuclein pathology in a human brain-chip to assess blood-brain barrier disruption",
+   "journal": "Nature Communications",
+   "year": 2021,
+   "first_author_citation": "Pediaditakis I et al.",
+   "citation": "Pediaditakis I et al. Modeling alpha-synuclein pathology in a human brain-chip to assess blood-brain barrier disruption. Nature Communications (2021). doi:10.1038/s41467-021-26066-5",
+   "pmcid": "PMC8501050",
+   "citations": 190,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2021_26066_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8501050.1/41467_2021_26066_MOESM4_ESM.xlsx",
+     "sha256": "8b64c68133db2f988ec21461ac91fb8a94fd999e930f7e35e05b21dbe0d664eb"
+    }
+   },
+   "panels": "Fig. 7f",
+   "shows": [
+    "Three cytokines are listed (TNF-alpha, IL-6 and IFN-gamma), with five readings each in the group given alpha-synuclein fibrils. The five IFN-gamma readings are the five TNF-alpha readings in the same order (1.33, 1.486, 1.557, 1.593, 1.408). The other groups do not repeat, and IL-6 differs."
+   ],
+   "checks": [
+    {
+     "label": "TNF-alpha against IFN-gamma, fibril group",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Figure 7f",
+      "C6:C10"
+     ],
+     "b": [
+      "f1",
+      "Figure 7f",
+      "K6:K10"
+     ],
+     "expect": [
+      5,
+      5
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Figure 7f\" enter =SUMPRODUCT(--(C6:C10=K6:K10)). It gives 5.",
+   "use_in_article": "Both bars are plotted.",
+   "p_values": {
+    "printed": "< 0.0001 for both IFN-gamma comparisons",
+    "recomputed_from_sheet": "< 0.0001",
+    "without_repeats": "",
+    "test": "One-way ANOVA with Tukey's test on the three IFN-gamma groups. The legend names a two-way ANOVA with Tukey's test.",
+    "note": "All five readings of the group repeat, so no value without them can be given."
+   },
+   "bearing": "A secondary conclusion: fibrils raise IFN-gamma on the vessel side and trehalose lowers it.",
+   "ordinary_explanations": "The chips are probably the same, but readings of two proteins would not be expected to agree to three decimals five times. This is a treated group, not a shared control.",
+   "still_possible": "One column pasted under the wrong name.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0118.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0041",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Stiffness readings of antibody-treated mice are those of control mice, three of them lower by 2, 3 and 4",
+   "doi": "10.7554/elife.58688",
+   "title": "Tumor stiffening reversion through collagen crosslinking inhibition improves T cell migration and anti-PD-1 treatment",
+   "journal": "eLife",
+   "year": 2021,
+   "first_author_citation": "Nicolas-Boluda A et al.",
+   "citation": "Nicolas-Boluda A et al. Tumor stiffening reversion through collagen crosslinking inhibition improves T cell migration and anti-PD-1 treatment. eLife (2021). doi:10.7554/elife.58688",
+   "pmcid": "PMC8203293",
+   "citations": 327,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "elife-58688-fig7-figsupp1-data1.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8203293.1/elife-58688-fig7-figsupp1-data1.xlsx",
+     "sha256": "1161f18aa96e3f1d31d7ee620d077bf10574ee13d10f7ed5165db8dae347c72f"
+    }
+   },
+   "panels": "Figure 7, figure supplement 1A",
+   "shows": [
+    "Tumour stiffness relative to day 0 is listed for four groups of mice, on days 4, 7, 10, 13 and 17. The matches are on days 4 to 13. There, 13 of the 16 readings of the anti-PD-1 mice equal those of four of the ten control mice. The other three are lower by exactly 2, 3 and 4 (for example 5.995312 against 2.995312). The six columns for BAPN plus anti-PD-1 share 24 of 24 readings with six of the ten BAPN columns, four of which are zeros. On day 17 one of four readings is equal in the first pair (J7 and X7) and none of six in the second. Five control readings on day 17 are a day 13 reading of a neighbouring column (B7 and D7 = C6, E7 = F6, J7 = I6, K7 = J6)."
+   ],
+   "checks": [
+    {
+     "label": "Control against anti-PD-1, equal readings",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "H3:K6"
+     ],
+     "b": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "V3:Y6"
+     ],
+     "expect": [
+      13,
+      16
+     ]
+    },
+    {
+     "label": "Control minus anti-PD-1: 3, 4 and 2",
+     "rel": "diff",
+     "relation": "stated difference",
+     "a": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "K5,K6,I6"
+     ],
+     "b": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "Y5,Y6,W6"
+     ],
+     "d": [
+      3,
+      4,
+      2
+     ],
+     "tol": 1e-05,
+     "expect": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Second pair of groups",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "O3:T6"
+     ],
+     "b": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "Z3:AE6"
+     ],
+     "expect": [
+      24,
+      24
+     ]
+    },
+    {
+     "label": "Control, day 17 against day 13 of a neighbouring column",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "B7,D7,E7,J7,K7"
+     ],
+     "b": [
+      "f1",
+      "Fig 7-fig sup 1A",
+      "C6,C6,F6,I6,J6"
+     ],
+     "expect": [
+      5,
+      5
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Fig 7-fig sup 1A\" enter =SUMPRODUCT(--(H3:K6=V3:Y6)). It gives 13. =K5-Y5, =K6-Y6 and =I6-W6 give 3, 4 and 2. =SUMPRODUCT(--(O3:T6=Z3:AE6)) gives 24.",
+   "use_in_article": "The plotted means match the sheet.",
+   "p_values": null,
+   "bearing": "Supports a stated result: anti-PD-1 does not change stiffness. This is a side point for the article as a whole.",
+   "ordinary_explanations": "Readings taken before treatment could be shared, but the axis of the chart is days post-treatment, and the legend gives separate groups. Neither that nor division by day 0 would be expected to give whole-number differences in ratios with six decimals.",
+   "still_possible": "A mix-up while the table was assembled. The file does not show how it arose.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0041.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0015",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "One tumour growth curve is listed in two treatment groups",
+   "doi": "10.1038/s41586-022-05374-w",
+   "title": "Nociceptor neurons affect cancer immunosurveillance",
+   "journal": "Nature",
+   "year": 2022,
+   "first_author_citation": "Balood M et al.",
+   "citation": "Balood M et al. Nociceptor neurons affect cancer immunosurveillance. Nature (2022). doi:10.1038/s41586-022-05374-w",
+   "pmcid": "PMC9646485",
+   "citations": 372,
+   "citations_note": "Europe PMC, 30 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2022_5374_MOESM14_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9646485.1/41586_2022_5374_MOESM14_ESM.xlsx",
+     "sha256": "5b6670735e5d5d16ef257e67de51d1a40667d5159b528baa9e0957d99628818c"
+    },
+    "f2": {
+     "name": "41586_2022_5374_MOESM6_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9646485.1/41586_2022_5374_MOESM6_ESM.xlsx",
+     "sha256": "73e71c363974561517c536789c6e0b3d95b15dbf8662a651d081df186659fd9f"
+    }
+   },
+   "panels": "Extended Data Fig. 6i and 6j and Fig. 3c",
+   "shows": [
+    "Among mice without nociceptor neurons, one column in the vehicle group and one in the anti-PD-L1 group have the same tumour volume in all 18 rows, 15 of them above zero. In Fig. 3c, groups of mice also share early-day readings (8 of 8 in controls; 11 of 12 between mice two days apart) and then differ."
+   ],
+   "checks": [
+    {
+     "label": "One curve, vehicle against anti-PD-L1",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "SF6I ",
+      "S3:S20"
+     ],
+     "b": [
+      "f1",
+      "SF6J",
+      "W3:W20"
+     ],
+     "expect": [
+      18,
+      18
+     ]
+    },
+    {
+     "label": "Fig. 3c, controls, two early days",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f2",
+      "Fig 3C",
+      "B8:E9"
+     ],
+     "b": [
+      "f2",
+      "Fig 3C",
+      "N8:Q9"
+     ],
+     "expect": [
+      8,
+      8
+     ]
+    },
+    {
+     "label": "Fig. 3c, ablated mice, two days apart",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f2",
+      "Fig 3C",
+      "AG9:AL10"
+     ],
+     "b": [
+      "f2",
+      "Fig 3C",
+      "AM7:AR8"
+     ],
+     "expect": [
+      11,
+      12
+     ]
+    }
+   ],
+   "two_minute_check": "In MOESM14 enter =SUMPRODUCT(--('SF6I '!S3:S20='SF6J'!W3:W20)); the first sheet name ends with a space. It gives 18. In MOESM6, sheet \"Fig 3C\", =SUMPRODUCT(--(B8:E9=N8:Q9)) gives 8.",
+   "use_in_article": "The end points of both published curves (about 940 and 765) fit the means with this curve included (940.6 and 768.6).",
+   "p_values": null,
+   "bearing": "Supports a secondary claim on combined therapy. This vehicle group has only four mice. Without this curve its mean is 844.9, and the direction does not change.",
+   "ordinary_explanations": "Mice were assigned to one treatment or the other. Rounded calliper readings often tie on early days, so the Fig. 3c matches are weaker evidence; a curve of 18 readings, 15 above zero, would not be expected to tie by chance.",
+   "still_possible": "One column pasted into the wrong table.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "same",
+    "meaning": "the same repeat is listed elsewhere",
+    "text": "Also listed by audit.science for the same curve in the same two groups.",
+    "links": [
+     {
+      "site": "audit.science",
+      "url": "https://audit.science/finding/3368"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0015.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0110",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "All DNA-damage readings listed for one drug are readings listed for another",
+   "doi": "10.1038/s41467-020-17503-y",
+   "title": "BRD4 prevents the accumulation of R-loops and protects against transcription-replication collision events and DNA damage",
+   "journal": "Nature Communications",
+   "year": 2020,
+   "first_author_citation": "Lam FC et al.",
+   "citation": "Lam FC et al. BRD4 prevents the accumulation of R-loops and protects against transcription-replication collision events and DNA damage. Nature Communications (2020). doi:10.1038/s41467-020-17503-y",
+   "pmcid": "PMC7428008",
+   "citations": 154,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2020_17503_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7428008.1/41467_2020_17503_MOESM4_ESM.xlsx",
+     "sha256": "f7c094667cdc31ddb7984f85c9d490117049e22fd0b83ca66e86f439a2838c64"
+    }
+   },
+   "panels": "Supplementary Figs. 1b and 1g",
+   "shows": [
+    "DNA damage was scored cell by cell. All 41 readings listed for JQ1 at 12 hours are among the 44 readings listed for ARV-825 at 6 hours, in the same order and to ten digits. The sheet title and the legend say 12 hours for JQ1; the column heading says 24 hrs. A line of text beside the ARV-825 table also names JQ1 for 12 hours, while that table's title names ARV-825 for 6 hours.",
+    "The untreated groups of the two panels share 21 readings, which a shared control could explain."
+   ],
+   "checks": [
+    {
+     "label": "JQ1 readings found among the ARV-825 readings, any order",
+     "rel": "in",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Suppl Fig 1B",
+      "C5:C45"
+     ],
+     "b": [
+      "f1",
+      "Suppl Fig 1G",
+      "C5:C48"
+     ],
+     "expect": [
+      41,
+      41
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Suppl Fig 1B\" enter =SUMPRODUCT(--(COUNTIF('Suppl Fig 1G'!C5:C48,C5:C45)>0)). It gives 41.",
+   "use_in_article": "Both are plotted, and the quartiles printed in both legends follow from these lists.",
+   "p_values": null,
+   "bearing": "A supporting point: a second cell line, in the supplement. The main text has separate readings for JQ1.",
+   "ordinary_explanations": "The drugs and times differ, and each panel states three independent experiments. A shared control does not apply to drug-treated cells.",
+   "still_possible": "The wrong column pasted into one table.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0110.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0119",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Six readings of one graft at week 4 are those of another graft at week 8",
+   "doi": "10.1038/s41467-020-14930-9",
+   "title": "Neural cell integration into 3D bioprinted skeletal muscle constructs accelerates restoration of muscle function",
+   "journal": "Nature Communications",
+   "year": 2020,
+   "first_author_citation": "Kim JH et al.",
+   "citation": "Kim JH et al. Neural cell integration into 3D bioprinted skeletal muscle constructs accelerates restoration of muscle function. Nature Communications (2020). doi:10.1038/s41467-020-14930-9",
+   "pmcid": "PMC7039897",
+   "citations": 165,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2020_14930_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7039897.1/41467_2020_14930_MOESM4_ESM.xlsx",
+     "sha256": "33b62f3da5655adff8622fda8bf8fc2e25f71c12f51896f90b8f49c866ab6a24"
+    }
+   },
+   "panels": "Fig. 6c",
+   "shows": [
+    "Muscle grafts with and without nerve cells were compared. Six of nine readings for the graft with nerve cells at week 4 are readings of the graft without them at week 8, in the same order, to 14 digits."
+   ],
+   "checks": [
+    {
+     "label": "With nerve cells, week 4, against without, week 8",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Fig 6",
+      "H16:H21"
+     ],
+     "b": [
+      "f1",
+      "Fig 6",
+      "I7:I12"
+     ],
+     "expect": [
+      6,
+      6
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Fig 6\" enter =SUMPRODUCT(--(H16:H21=I7:I12)). It gives 6.",
+   "use_in_article": "Both bars are plotted with these readings (means 48.6 and 50.0).",
+   "p_values": {
+    "printed": "0.001 at both times",
+    "recomputed_from_sheet": "2 x 10^-7 (week 4); 5 x 10^-10 (week 8)",
+    "without_repeats": "",
+    "test": "Unpaired t tests on nine fields per group (three per sample). The legend names a two-way ANOVA with Tukey's test.",
+    "note": "Which group the six readings belong to is not known."
+   },
+   "bearing": "Supports a stated result, as one of several readouts.",
+   "ordinary_explanations": "The readings are percentages of small counts, so one tie is normal, but six in a row would not be expected. Animals were killed at 4 or 8 weeks, so they are different animals.",
+   "still_possible": "A partial paste between columns.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0119.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0120",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Two cell populations have the same reading in four of ten mice",
+   "doi": "10.1038/s41590-024-01999-3",
+   "title": "Dysfunction of exhausted T cells is enforced by MCT11-mediated lactate metabolism",
+   "journal": "Nature Immunology",
+   "year": 2024,
+   "first_author_citation": "Peralta RM et al.",
+   "citation": "Peralta RM et al. Dysfunction of exhausted T cells is enforced by MCT11-mediated lactate metabolism. Nature Immunology (2024). doi:10.1038/s41590-024-01999-3",
+   "pmcid": "PMC11588660",
+   "citations": 202,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41590_2024_1999_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11588660.1/41590_2024_1999_MOESM4_ESM.xlsx",
+     "sha256": "f03c209f86a2890360542882f7a36c875b4fd513a8cdb546e57f2ec5a07c0af1"
+    }
+   },
+   "panels": "Fig. 3j",
+   "shows": [
+    "Hypoxia was measured in two cell populations of each mouse. In four of ten knock-out mice the two populations have the same reading to nine decimals. In the other 17 mice the exhausted population is always higher."
+   ],
+   "checks": [
+    {
+     "label": "Two populations of the last four knock-out mice",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Panel J",
+      "T3:W3"
+     ],
+     "b": [
+      "f1",
+      "Panel J",
+      "T4:W4"
+     ],
+     "expect": [
+      4,
+      4
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Panel J\" enter =SUMPRODUCT(--(T3:W3=T4:W4)). It gives 4.",
+   "use_in_article": "The published dots include them.",
+   "p_values": {
+    "printed": "0.9985 and 0.0007",
+    "recomputed_from_sheet": "0.9985 and 0.0007",
+    "without_repeats": "0.6938 and 0.0022",
+    "test": "Two-way ANOVA with Tukey test; Tpex cells first, exhausted cells second, knock-out against control",
+    "note": "The second pair leaves out the four mice. The second comparison stays below 0.05."
+   },
+   "bearing": "A secondary conclusion: less hypoxia without the transporter.",
+   "ordinary_explanations": "The values are fold changes; the control readings of Tpex cells average 1 separately in columns C to G, H to I and J to M, so each run seems to have its own control mean. That does not make two populations of one mouse equal.",
+   "still_possible": "One cell gate used for both populations in these mice, or a column pasted twice.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0120.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0108",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "The \"aspect ratio\" readings of mitochondria are the \"size\" readings in 851 of 928 rows",
+   "doi": "10.1038/s41586-023-05793-3",
+   "title": "Spatial mapping of mitochondrial networks and bioenergetics in lung cancer",
+   "journal": "Nature",
+   "year": 2023,
+   "first_author_citation": "Han M et al.",
+   "citation": "Han M et al. Spatial mapping of mitochondrial networks and bioenergetics in lung cancer. Nature (2023). doi:10.1038/s41586-023-05793-3",
+   "pmcid": "PMC10033418",
+   "citations": 159,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2023_5793_MOESM22_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10033418.1/41586_2023_5793_MOESM22_ESM.xlsx",
+     "sha256": "4d7aa8721129b829f956109e9219c560e120a2d295f8915e4a456b6b71f1562a"
+    }
+   },
+   "panels": "Extended Data Fig. 7f and 7g",
+   "shows": [
+    "Two properties of mitochondria are listed for four human tumour lines: size and aspect ratio. In 851 of 928 rows the two are the same number. Counted in any row, 925 of the 928 sizes are in the aspect-ratio list of the same cell line. Of 971 listed aspect ratios, 251 are below 1, which is not possible if the ratio is long side over short side, as usual."
+   ],
+   "checks": [
+    {
+     "label": "Column A, aspect ratio against size",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "ED Fig 7f",
+      "A5:A300"
+     ],
+     "b": [
+      "f1",
+      "ED fig 7g",
+      "A5:A300"
+     ],
+     "expect": [
+      225,
+      239
+     ]
+    },
+    {
+     "label": "Column B, aspect ratio against size",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "ED Fig 7f",
+      "B5:B300"
+     ],
+     "b": [
+      "f1",
+      "ED fig 7g",
+      "B5:B300"
+     ],
+     "expect": [
+      221,
+      236
+     ]
+    },
+    {
+     "label": "Column C, aspect ratio against size",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "ED Fig 7f",
+      "C5:C300"
+     ],
+     "b": [
+      "f1",
+      "ED fig 7g",
+      "C5:C300"
+     ],
+     "expect": [
+      211,
+      233
+     ]
+    },
+    {
+     "label": "Column D, aspect ratio against size",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "ED Fig 7f",
+      "D5:D300"
+     ],
+     "b": [
+      "f1",
+      "ED fig 7g",
+      "D5:D300"
+     ],
+     "expect": [
+      194,
+      220
+     ]
+    },
+    {
+     "label": "Aspect ratios below 1",
+     "rel": "below",
+     "relation": "below a limit",
+     "a": [
+      "f1",
+      "ED Fig 7f",
+      "A5:D300"
+     ],
+     "x": 1,
+     "expect": [
+      251,
+      971
+     ]
+    },
+    {
+     "label": "Column A, sizes found in the aspect-ratio list, any row",
+     "rel": "in",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "ED fig 7g",
+      "A5:A300"
+     ],
+     "b": [
+      "f1",
+      "ED Fig 7f",
+      "A5:A300"
+     ],
+     "expect": [
+      239,
+      239
+     ]
+    },
+    {
+     "label": "Column B, sizes found in the aspect-ratio list, any row",
+     "rel": "in",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "ED fig 7g",
+      "B5:B300"
+     ],
+     "b": [
+      "f1",
+      "ED Fig 7f",
+      "B5:B300"
+     ],
+     "expect": [
+      235,
+      236
+     ]
+    },
+    {
+     "label": "Column C, sizes found in the aspect-ratio list, any row",
+     "rel": "in",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "ED fig 7g",
+      "C5:C300"
+     ],
+     "b": [
+      "f1",
+      "ED Fig 7f",
+      "C5:C300"
+     ],
+     "expect": [
+      231,
+      233
+     ]
+    },
+    {
+     "label": "Column D, sizes found in the aspect-ratio list, any row",
+     "rel": "in",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "ED fig 7g",
+      "D5:D300"
+     ],
+     "b": [
+      "f1",
+      "ED Fig 7f",
+      "D5:D300"
+     ],
+     "expect": [
+      220,
+      220
+     ]
+    }
+   ],
+   "two_minute_check": "Enter =SUMPRODUCT(--('ED Fig 7f'!A5:A243='ED fig 7g'!A5:A243)). It gives 225. In \"ED Fig 7f\", =COUNTIF(A5:D254,\"<1\") gives 251.",
+   "use_in_article": "The two charts have the same shapes in all four lines.",
+   "p_values": null,
+   "bearing": "A side to supporting point: the claim rests mainly on imaging of tumours.",
+   "ordinary_explanations": "One object measured for two properties does not give equal numbers.",
+   "still_possible": "The size column pasted into the aspect-ratio table. If that happened, the published chart would not show aspect ratios.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0108.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0017",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "The same 55 cell speeds are listed both outside and inside the tumour",
+   "doi": "10.1038/s41586-023-06199-x",
+   "title": "CD4+ T cell-induced inflammatory cell death controls immune-evasive tumours",
+   "journal": "Nature",
+   "year": 2023,
+   "first_author_citation": "Kruse B et al.",
+   "citation": "Kruse B et al. CD4+ T cell-induced inflammatory cell death controls immune-evasive tumours. Nature (2023). doi:10.1038/s41586-023-06199-x",
+   "pmcid": "PMC10307640",
+   "citations": 323,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2023_6199_MOESM11_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10307640.1/41586_2023_6199_MOESM11_ESM.xlsx",
+     "sha256": "516b53db7d57f1f2a266cd22ff795239e3f24b65341bda3639bfe27866dc653e"
+    }
+   },
+   "panels": "Fig. 2e",
+   "shows": [
+    "The mean speeds of 55 CD8 T cells in a row, listed as outside the tumour, appear again in the same order in the column for cells inside it. The columns hold 145 and 217 speeds. The panel draws 145 and 196: the inside column also repeats 21 cells within itself, and the two CD4 columns repeat 28 and 33. Those repeats are not in the published panel."
+   ],
+   "checks": [
+    {
+     "label": "Outside against inside",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Fig.2e",
+      "F42:F96"
+     ],
+     "b": [
+      "f1",
+      "Fig.2e",
+      "G21:G75"
+     ],
+     "expect": [
+      55,
+      55
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Fig.2e\" enter =SUMPRODUCT(--(F42:F96=G21:G75)). It gives 55.",
+   "use_in_article": "The dots of the published panel were read from the vector drawing. The 55 are drawn in both groups.",
+   "p_values": {
+    "printed": "0.0007",
+    "recomputed_from_sheet": "0.0007 with the cells as drawn (not with every row of the sheet)",
+    "without_repeats": "0.02",
+    "test": "Kruskal-Wallis with Dunn's test, as in the legend; CD8 cells inside against CD4 cells outside",
+    "note": "0.02 leaves out the 55 cells from the inside group. Leaving them out of the outside group instead gives 0.0007 again. A computation only."
+   },
+   "bearing": "A side point: cell movement in one tumour type.",
+   "ordinary_explanations": "Cells crossing the border would not give 55 rows in the same order. The neighbouring panel (arrest coefficient) lists 141 cells inside, without the extra 55; 180 more values further down that column are marked with an asterisk and are not counted here.",
+   "still_possible": "A paste that ran too far and then reached the figure.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0017.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0121",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "All five knock-out readings at one dose also stand in one of two other groups",
+   "doi": "10.1038/s41467-022-28172-4",
+   "title": "Neutrophil extracellular traps and their histones promote Th17 cell differentiation directly via TLR2",
+   "journal": "Nature Communications",
+   "year": 2022,
+   "first_author_citation": "Wilson AS et al.",
+   "citation": "Wilson AS et al. Neutrophil extracellular traps and their histones promote Th17 cell differentiation directly via TLR2. Nature Communications (2022). doi:10.1038/s41467-022-28172-4",
+   "pmcid": "PMC8792063",
+   "citations": 212,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2022_28172_MOESM3_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8792063.1/41467_2022_28172_MOESM3_ESM.xlsx",
+     "sha256": "b56497882716e633bdd554afc4110427371a8397b7f3efa5ffc12990b349cba4"
+    }
+   },
+   "panels": "Fig. 5b",
+   "shows": [
+    "Relative IL-17 production is listed for T cells lacking MyD88 and for wild-type cells. Three of the five readings without histone are also three of the five at 5 ug. The other two readings at 5 ug are the first two readings of wild-type cells at that dose."
+   ],
+   "checks": [
+    {
+     "label": "Knock-out, no histone against 5 ug",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Figure 5b",
+      "C5:E5"
+     ],
+     "b": [
+      "f1",
+      "Figure 5b",
+      "I5:K5"
+     ],
+     "expect": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "5 ug, wild type against knock-out",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Figure 5b",
+      "I4:J4"
+     ],
+     "b": [
+      "f1",
+      "Figure 5b",
+      "L5:M5"
+     ],
+     "expect": [
+      2,
+      2
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Figure 5b\" enter =SUMPRODUCT(--(C5:E5=I5:K5)), which gives 3, and =SUMPRODUCT(--(I4:J4=L5:M5)), which gives 2.",
+   "use_in_article": "Both bars are plotted with these dots.",
+   "p_values": null,
+   "bearing": "A side to supporting point: one of two gene deletions behind the claim. The higher dose is separate, and the other deletion shows the same.",
+   "ordinary_explanations": "A paired design would be equal only if histone did nothing to seven digits. The untreated wild-type readings average 1.00 and the untreated readings without MyD88 average 1.07, so the untreated block may be the misplaced one.",
+   "still_possible": "A paste into the neighbouring group.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "other",
+    "meaning": "the article is listed elsewhere for something different",
+    "text": "audit.science lists this article for a repeated replicate column and for P values in other panels.",
+    "links": [
+     {
+      "site": "audit.science",
+      "url": "https://audit.science/finding/12580"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0121.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0013",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "19 neurons are listed in both the group without and the group with cyclosporin",
+   "doi": "10.1038/s41467-020-16074-2",
+   "title": "Increased mitochondrial calcium levels associated with neuronal death in a mouse model of Alzheimer's disease",
+   "journal": "Nature Communications",
+   "year": 2020,
+   "first_author_citation": "Calvo-Rodriguez M et al.",
+   "citation": "Calvo-Rodriguez M et al. Increased mitochondrial calcium levels associated with neuronal death in a mouse model of Alzheimer's disease. Nature Communications (2020). doi:10.1038/s41467-020-16074-2",
+   "pmcid": "PMC7195480",
+   "citations": 390,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2020_16074_MOESM6_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7195480.1/41467_2020_16074_MOESM6_ESM.xlsx",
+     "sha256": "f9a028c84b4cc5e8f04d6bdd02b5f13c71a6df71f9de0b88b6e73addc0aca709"
+    }
+   },
+   "panels": "Supplementary Fig. 8d",
+   "shows": [
+    "Supplementary Fig. 8d follows mitochondrial membrane potential in neurons given amyloid-containing medium (TgCM), with or without cyclosporin. The last 19 of the 51 neurons with cyclosporin are neurons 76 to 94 of the 111 without it. All five later time points match, 95 of 95 readings."
+   ],
+   "checks": [
+    {
+     "label": "Cells 76 to 94 without cyclosporin against cells 33 to 51 with it",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Supplem Fig 8",
+      "AA133:AE151"
+     ],
+     "b": [
+      "f1",
+      "Supplem Fig 8",
+      "AA201:AE219"
+     ],
+     "expect": [
+      95,
+      95
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Supplem Fig 8\" enter =SUMPRODUCT(--(AA133:AE151=AA201:AE219)). It gives 95.",
+   "use_in_article": "The means, errors and cell numbers in the legend (37.34 +/- 4.65, n = 111; 77.62 +/- 10.26, n = 51) are reproduced only with the 19 cells in both groups.",
+   "p_values": null,
+   "bearing": "A side point: a supplementary rescue experiment. If the cells belong to the group without cyclosporin, the treated mean becomes 111.0 and the effect is larger, not smaller.",
+   "ordinary_explanations": "The legend lists separate exposures. Time zero is set to 100 for every cell, so it is not counted here.",
+   "still_possible": "A paste that ran past the end of one group.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "same",
+    "meaning": "the same repeat is listed elsewhere",
+    "text": "Also listed by anomalies.io and by Science Audit for the same 19 cells.",
+    "links": [
+     {
+      "site": "anomalies.io",
+      "url": "https://anomalies.io/cards/PMC7195480-sheets.html"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0013.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0021",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "In one cell line, 60 of 84 viability readings of one control compound are those of another times one constant",
+   "doi": "10.1038/s41586-021-04246-z",
+   "title": "Targeting SWI/SNF ATPases in enhancer-addicted prostate cancer",
+   "journal": "Nature",
+   "year": 2021,
+   "first_author_citation": "Xiao L et al.",
+   "citation": "Xiao L et al. Targeting SWI/SNF ATPases in enhancer-addicted prostate cancer. Nature (2021). doi:10.1038/s41586-021-04246-z",
+   "pmcid": "PMC8770127",
+   "citations": 333,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2021_4246_MOESM12_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8770127.1/41586_2021_4246_MOESM12_ESM.xlsx",
+     "sha256": "3d3df63f3ec117eea25ad61e91ae0cd501432e57c32bf7e72d0bbe9b598a4e09"
+    }
+   },
+   "panels": "Extended Data Fig. 2d",
+   "shows": [
+    "Cell viability is listed for six cell lines and two control compounds: AU-15139, the bromodomain ligand of the active compound alone, and AU-16235, which the article calls an inactive epimer. In LNCaP cells, 60 of the 84 readings for AU-15139 are readings for AU-16235 times 1.00889. Thirty-six match at the same dose; the other 24 match four dose steps apart. At the top dose AU-15139 leaves about 0.04 in LNCaP cells, close to zero, as AU-16235 does in every line, but 73 to 103 in the other five lines."
+   ],
+   "checks": [
+    {
+     "label": "Same dose, ratio 1.00889",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "Extended Figure 2d",
+      "J3:O8"
+     ],
+     "b": [
+      "f1",
+      "Extended Figure 2d",
+      "P3:U8"
+     ],
+     "k": 1.0088872,
+     "rtol": 0.0001,
+     "expect": [
+      36,
+      36
+     ]
+    },
+    {
+     "label": "Four dose steps apart, ratio 1.00889",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "Extended Figure 2d",
+      "J13:O16"
+     ],
+     "b": [
+      "f1",
+      "Extended Figure 2d",
+      "P9:U12"
+     ],
+     "k": 1.0088872,
+     "rtol": 0.0001,
+     "expect": [
+      24,
+      24
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Extended Figure 2d\" enter =J3/P3 and fill six across and six down: 1.0089. Then =J13/P9, six across and four down: 1.0089 again.",
+   "use_in_article": "In the figure the two curves lie on top of each other from 123 nM upward.",
+   "p_values": null,
+   "bearing": "A side point: that the two control compounds have no effect on cell growth. The main compound is not involved. For AU-15139 the other five lines support the point. In every line the top dose of AU-16235 leaves almost no viable cells, so the sheet does not show it as inactive at that dose.",
+   "ordinary_explanations": "Normalising one plate twice explains the constant, but then the same wells stand for two compounds and partly for different doses. The legend does not say so.",
+   "still_possible": "One plate entered under both names.",
+   "corrections": {
+    "status": "corrected, not for this",
+    "text": "A correction (2024) covers a unit in Supplementary Table 1 and a duplicated image in Extended Data Fig. 10h. It does not mention Extended Data Fig. 2d.",
+    "dois": [
+     "10.1038/s41586-024-07393-1"
+    ]
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0021.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0061",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "All day-4 readings of three groups are also day-0 readings",
+   "doi": "10.1038/s41467-020-20723-x",
+   "title": "Boosting anti-PD-1 therapy with metformin-loaded macrophage-derived microparticles",
+   "journal": "Nature Communications",
+   "year": 2021,
+   "first_author_citation": "Wei Z et al.",
+   "citation": "Wei Z et al. Boosting anti-PD-1 therapy with metformin-loaded macrophage-derived microparticles. Nature Communications (2021). doi:10.1038/s41467-020-20723-x",
+   "pmcid": "PMC7815730",
+   "citations": 276,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2020_20723_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7815730.1/41467_2020_20723_MOESM4_ESM.xlsx",
+     "sha256": "98aba2b2a82ed56aa7ec47a8ce62a058eebc24889a696b76586df26eafc79599"
+    }
+   },
+   "panels": "Fig. 5c",
+   "shows": [
+    "Collagen was measured in 10 image fields per group and day, for seven groups. On day 0, 50 of 70 readings also occur in another group. On day 4, all 30 readings of three groups (PBS, metformin, high-dose metformin) are readings from day 0. The other four groups have none (0 of 40)."
+   ],
+   "checks": [
+    {
+     "label": "Two groups on day 0",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Figure 5",
+      "D31:J31"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B45:H45"
+     ],
+     "expect": [
+      7,
+      7
+     ]
+    },
+    {
+     "label": "Day-4 readings of row 18 found among all day-0 readings",
+     "rel": "pool",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Figure 5",
+      "B18:K18"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+     ],
+     "expect": [
+      10,
+      10
+     ]
+    },
+    {
+     "label": "Day-4 readings of row 25 found among all day-0 readings",
+     "rel": "pool",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Figure 5",
+      "B25:K25"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+     ],
+     "expect": [
+      0,
+      10
+     ]
+    },
+    {
+     "label": "Day-4 readings of row 32 found among all day-0 readings",
+     "rel": "pool",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Figure 5",
+      "B32:K32"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+     ],
+     "expect": [
+      0,
+      10
+     ]
+    },
+    {
+     "label": "Day-4 readings of row 39 found among all day-0 readings",
+     "rel": "pool",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Figure 5",
+      "B39:K39"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+     ],
+     "expect": [
+      10,
+      10
+     ]
+    },
+    {
+     "label": "Day-4 readings of row 46 found among all day-0 readings",
+     "rel": "pool",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Figure 5",
+      "B46:K46"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+     ],
+     "expect": [
+      0,
+      10
+     ]
+    },
+    {
+     "label": "Day-4 readings of row 53 found among all day-0 readings",
+     "rel": "pool",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Figure 5",
+      "B53:K53"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+     ],
+     "expect": [
+      0,
+      10
+     ]
+    },
+    {
+     "label": "Day-4 readings of row 60 found among all day-0 readings",
+     "rel": "pool",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "Figure 5",
+      "B60:K60"
+     ],
+     "b": [
+      "f1",
+      "Figure 5",
+      "B17:K17,B24:K24,B31:K31,B38:K38,B45:K45,B52:K52,B59:K59"
+     ],
+     "expect": [
+      10,
+      10
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Figure 5\", table (c), enter =SUMPRODUCT(--(D31:J31=B45:H45)): 7 of 7 between two different groups on day 0. Then use Find on any value in B18:K18 (PBS, day 4): each is also in a day-0 row. For example E18, 90.01332, is also E38.",
+   "use_in_article": "The plotted means match the sheet.",
+   "p_values": null,
+   "bearing": "A side point: collagen loss caused by the particles. Three other panels support it, and days 8 and 12 have far fewer repeats and point the same way.",
+   "ordinary_explanations": "One pool of untreated fields could explain the day-0 repeats, though the legend does not say so. It does not explain day-4 fields, because tumours were removed and cut to be imaged.",
+   "still_possible": "Day-0 values placed in day-4 rows while the table was assembled.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0061.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0009",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "After ATP, a third of the knock-out readings are also wild-type readings",
+   "doi": "10.1038/s41467-020-16043-9",
+   "title": "N-GSDMD trafficking to neutrophil organelles facilitates IL-1β release independently of plasma membrane pores and pyroptosis",
+   "journal": "Nature Communications",
+   "year": 2020,
+   "first_author_citation": "Karmakar M et al.",
+   "citation": "Karmakar M et al. N-GSDMD trafficking to neutrophil organelles facilitates IL-1β release independently of plasma membrane pores and pyroptosis. Nature Communications (2020). doi:10.1038/s41467-020-16043-9",
+   "pmcid": "PMC7200749",
+   "citations": 433,
+   "citations_note": "Europe PMC, 30 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2020_16043_MOESM2_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7200749.1/41467_2020_16043_MOESM2_ESM.xlsx",
+     "sha256": "a5a4e0f73ee5cd7c8248a9cbfa35521260d06a985d2e77d8f75a38a829ec6b7e"
+    }
+   },
+   "panels": "Fig. 4c",
+   "shows": [
+    "IL-1beta release is listed for wild-type macrophages and macrophages lacking ATG7. In the table for ATP, at each of three time points, five readings in a row are the same in both: 15 of the 45 readings of the knock-out cells. The table for nigericin has no such run."
+   ],
+   "checks": [
+    {
+     "label": "Row 20, wild type against knock-out",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Sheet14",
+      "K20:O20"
+     ],
+     "b": [
+      "f1",
+      "Sheet14",
+      "AB20:AF20"
+     ],
+     "expect": [
+      5,
+      5
+     ]
+    },
+    {
+     "label": "Row 21, wild type against knock-out",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Sheet14",
+      "K21:O21"
+     ],
+     "b": [
+      "f1",
+      "Sheet14",
+      "AB21:AF21"
+     ],
+     "expect": [
+      5,
+      5
+     ]
+    },
+    {
+     "label": "Row 22, wild type against knock-out",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Sheet14",
+      "G22:K22"
+     ],
+     "b": [
+      "f1",
+      "Sheet14",
+      "W22:AA22"
+     ],
+     "expect": [
+      5,
+      5
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Sheet14\" enter =SUMPRODUCT(--(K20:O20=AB20:AF20)), then the same with K21:O21 and AB21:AF21, and with G22:K22 and W22:AA22. Each gives 5.",
+   "use_in_article": "The published means and error bars fit the sheet with the shared readings, not without them.",
+   "p_values": null,
+   "bearing": "A side point: a comparison cell type. The article says that there was no difference between the two. Without the shared readings the knock-out cells are further above wild type (mean at 45 minutes 4,665 against 2,618; 3,745 with them). So release is still not reduced, but \"no difference\" rests partly on the shared readings.",
+   "ordinary_explanations": "The unstimulated row also shares three readings (B18:D18 and R18:T18), which shared blank wells could explain; the 15 readings above are from stimulated wells. Single ties occur on this scale, but runs of five in the same order at three times would not be expected.",
+   "still_possible": "A block pasted across from one cell type to the other.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0009.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0042",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "One gene in two human cell lines is one set of readings times one constant",
+   "doi": "10.1038/s41467-021-27452-9",
+   "title": "A targetable LIFR-NF-κB-LCN2 axis controls liver tumorigenesis and vulnerability to ferroptosis",
+   "journal": "Nature Communications",
+   "year": 2021,
+   "first_author_citation": "Yao F et al.",
+   "citation": "Yao F et al. A targetable LIFR-NF-κB-LCN2 axis controls liver tumorigenesis and vulnerability to ferroptosis. Nature Communications (2021). doi:10.1038/s41467-021-27452-9",
+   "pmcid": "PMC8683481",
+   "citations": 300,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2021_27452_MOESM5_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8683481.1/41467_2021_27452_MOESM5_ESM.xlsx",
+     "sha256": "a1633b83f08e6d290aa08e899f419dab87b6705e89e7a2f1e7fec9507ee753a8"
+    }
+   },
+   "panels": "Fig. 4f and 4g",
+   "shows": [
+    "All 12 readings of LIFR in PLC/PRF/5 cells are the 12 readings in HEK293T cells times 0.926588. The three control readings of LCN2 are also one set times a constant (0.99792); the other nine LCN2 readings are not."
+   ],
+   "checks": [
+    {
+     "label": "Fig. 4g divided by Fig. 4f = 0.926588",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "Fig 4g",
+      "B3:M3"
+     ],
+     "b": [
+      "f1",
+      "Fig 4f",
+      "B4:M4"
+     ],
+     "k": 0.926588,
+     "rtol": 1e-06,
+     "expect": [
+      12,
+      12
+     ]
+    },
+    {
+     "label": "LCN2, control readings, Fig. 4g divided by Fig. 4f = 0.99792",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "Fig 4g",
+      "B2:D2"
+     ],
+     "b": [
+      "f1",
+      "Fig 4f",
+      "B3:D3"
+     ],
+     "k": 0.99792,
+     "rtol": 1e-05,
+     "expect": [
+      3,
+      3
+     ]
+    }
+   ],
+   "two_minute_check": "In a spare cell enter ='Fig 4g'!B3/'Fig 4f'!B4 and fill 12 cells to the right: every cell gives 0.926588.",
+   "use_in_article": "Both panels are plotted.",
+   "p_values": null,
+   "bearing": "A side point: this gene is the check that the knock-down worked. The main result in the same panels, LCN2 after knock-down, has separate readings in the two lines.",
+   "ordinary_explanations": "The legend says that the three readings per group are technical replicates. Dividing by a common reference explains the constant only if the raw machine readings are the same. Chance ties are possible for pairs, but 12 of 12 would not be expected.",
+   "still_possible": "One plate entered under two cell-line names.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0042.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0273",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Two genes are one set of readings times one constant",
+   "doi": "10.1038/s42255-024-00997-x",
+   "title": "Trigonelline is an NAD+ precursor that improves muscle function during ageing and is reduced in human sarcopenia",
+   "journal": "Nature Metabolism",
+   "year": 2024,
+   "first_author_citation": "Membrez M et al.",
+   "citation": "Membrez M et al. Trigonelline is an NAD+ precursor that improves muscle function during ageing and is reduced in human sarcopenia. Nature Metabolism (2024). doi:10.1038/s42255-024-00997-x",
+   "pmcid": "PMC10963276",
+   "citations": 138,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "42255_2024_997_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963276.1/42255_2024_997_MOESM4_ESM.xlsx",
+     "sha256": "437cafe5b8eb597e34b8465b17a51b3fa3c51843297cd84bc6afd0fa04051b8c"
+    },
+    "f2": {
+     "name": "42255_2024_997_MOESM8_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963276.1/42255_2024_997_MOESM8_ESM.xlsx",
+     "sha256": "3772982925c0223deaaec395383a0cdb18fa2f79696f4378737f0aa954ddb5df"
+    }
+   },
+   "panels": "Fig. 3e and Extended Data Fig. 3c",
+   "shows": [
+    "Gene expression was measured in worms. In all 18 samples (control, trigonelline and NR, six each), pdr-1 is dct-1 times 1.1654. The other 14 gene pairs show nothing like it."
+   ],
+   "checks": [
+    {
+     "label": "Fig. 3e, control and trigonelline, ratio 1.1654 to four decimals",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f1",
+      "Figure 3",
+      "D59:E64"
+     ],
+     "b": [
+      "f1",
+      "Figure 3",
+      "B59:C64"
+     ],
+     "k": 1.165405,
+     "rtol": 5e-05,
+     "expect": [
+      12,
+      12
+     ]
+    },
+    {
+     "label": "Extended Data Fig. 3c, NR, ratio 1.1654",
+     "rel": "ratio",
+     "relation": "constant ratio",
+     "a": [
+      "f2",
+      "Extended data Figure 3",
+      "E50:E55"
+     ],
+     "b": [
+      "f2",
+      "Extended data Figure 3",
+      "C50:C55"
+     ],
+     "k": 1.165405,
+     "rtol": 5e-06,
+     "expect": [
+      6,
+      6
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Figure 3\" (MOESM4) enter =D59/B59 and fill down six rows: always 1.1654. Then =E59/C59: the same.",
+   "use_in_article": "Both genes are plotted with one star each in Fig. 3e.",
+   "p_values": {
+    "printed": "one star for each gene (Fig. 3e)",
+    "recomputed_from_sheet": "0.0101 and 0.010 (Fig. 3e); 0.0011 for both (Extended Data Fig. 3c)",
+    "without_repeats": "",
+    "test": "The sheet's own values. We did not recompute them.",
+    "note": "No value without the repeats can be given, because every reading is involved.",
+    "sheet_label": "Given in the sheet (the sheet's own values, not recomputed by us)"
+   },
+   "bearing": "A side point: two of six genes in one panel and an extended panel.",
+   "ordinary_explanations": "The constant itself is explained by normalisation: one gene is set to 1 in the first sample, the other to a geometric mean of 1. That still needs one set of raw readings behind two gene names.",
+   "still_possible": "One gene's raw data entered twice.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0273.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0112",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Two genes share their control and first-treatment readings",
+   "doi": "10.1038/s41467-023-44412-7",
+   "title": "Cell cycle arrest induces lipid droplet formation and confers ferroptosis resistance",
+   "journal": "Nature Communications",
+   "year": 2024,
+   "first_author_citation": "Lee H et al.",
+   "citation": "Lee H et al. Cell cycle arrest induces lipid droplet formation and confers ferroptosis resistance. Nature Communications (2024). doi:10.1038/s41467-023-44412-7",
+   "pmcid": "PMC10761718",
+   "citations": 180,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2023_44412_MOESM5_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10761718.1/41467_2023_44412_MOESM5_ESM.xlsx",
+     "sha256": "36f6f0bc55063313ca30ab5796fd99e36005748d3b260ceacc7802d0dc924e70"
+    }
+   },
+   "panels": "Supplementary Fig. 5c",
+   "shows": [
+    "DGAT1 and DGAT2 were measured without a drug and with two drugs, in two kinds of serum. For the control and for hydroxyurea the readings of the two genes are the same, 12 of 12. For thymidine they differ."
+   ],
+   "checks": [
+    {
+     "label": "DGAT1 against DGAT2, first serum",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Supplementary Fig. 5",
+      "B14:C16"
+     ],
+     "b": [
+      "f1",
+      "Supplementary Fig. 5",
+      "J14:K16"
+     ],
+     "expect": [
+      6,
+      6
+     ]
+    },
+    {
+     "label": "DGAT1 against DGAT2, second serum",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Supplementary Fig. 5",
+      "E14:F16"
+     ],
+     "b": [
+      "f1",
+      "Supplementary Fig. 5",
+      "M14:N16"
+     ],
+     "expect": [
+      6,
+      6
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Supplementary Fig. 5\" enter =SUMPRODUCT(--(B14:C16=J14:K16)), which gives 6, and =SUMPRODUCT(--(E14:F16=M14:N16)), which gives 6.",
+   "use_in_article": "Both genes show the same bars and dots.",
+   "p_values": {
+    "printed": "0.0011 for both genes (control against hydroxyurea in regular serum)",
+    "recomputed_from_sheet": "0.0011",
+    "without_repeats": "",
+    "test": "t test",
+    "note": "No value without the repeats can be given, because both compared groups repeat."
+   },
+   "bearing": "A side point: one cell line, in regular and in lipoprotein-free serum. The rise of DGAT1 (as protein) and of DGAT2 (as mRNA) after hydroxyurea is shown elsewhere with other readings.",
+   "ordinary_explanations": "The samples are the same, but two genes would not be expected to agree in 12 of 12 readings, given to between five and ten digits.",
+   "still_possible": "One gene exported twice.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0112.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0115",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "In double knock-out cells, two markers have the same readings except for four steps of exactly 0.01",
+   "doi": "10.1038/s41586-023-06726-w",
+   "title": "Stress granules plug and stabilize damaged endolysosomal membranes",
+   "journal": "Nature",
+   "year": 2023,
+   "first_author_citation": "Bussi C et al.",
+   "citation": "Bussi C et al. Stress granules plug and stabilize damaged endolysosomal membranes. Nature (2023). doi:10.1038/s41586-023-06726-w",
+   "pmcid": "PMC10686833",
+   "citations": 190,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2023_6726_MOESM31_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10686833.1/41586_2023_6726_MOESM31_ESM.xlsx",
+     "sha256": "97c12bb65e15358dc0c13deee8eb2e42d4f92339da1d1713ebbb9b8a3ee62697"
+    }
+   },
+   "panels": "Extended Data Fig. 8e",
+   "shows": [
+    "Two markers, p62 and p-TBK1, were measured in double knock-out cells at four times, three repeats each. Eight of 12 readings are equal. The other four differ by exactly 0.01, two up and two down, so the means stay the same. In wild-type cells the two markers differ."
+   ],
+   "checks": [
+    {
+     "label": "Equal readings",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Extended_Data_8e",
+      "O5:Q8"
+     ],
+     "b": [
+      "f1",
+      "Extended_Data_8e",
+      "X5:Z8"
+     ],
+     "expect": [
+      8,
+      12
+     ]
+    },
+    {
+     "label": "Higher by exactly 0.01",
+     "rel": "diff",
+     "relation": "stated difference",
+     "a": [
+      "f1",
+      "Extended_Data_8e",
+      "O5:Q8"
+     ],
+     "b": [
+      "f1",
+      "Extended_Data_8e",
+      "X5:Z8"
+     ],
+     "d": 0.01,
+     "tol": 1e-07,
+     "expect": [
+      2,
+      12
+     ]
+    },
+    {
+     "label": "Lower by exactly 0.01",
+     "rel": "diff",
+     "relation": "stated difference",
+     "a": [
+      "f1",
+      "Extended_Data_8e",
+      "O5:Q8"
+     ],
+     "b": [
+      "f1",
+      "Extended_Data_8e",
+      "X5:Z8"
+     ],
+     "d": -0.01,
+     "tol": 1e-07,
+     "expect": [
+      2,
+      12
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Extended_Data_8e\" enter =ROUND(O5-X5,5) and fill three across and four down: eight zeros, two of 0.01 and two of -0.01.",
+   "use_in_article": "Both are plotted and tested.",
+   "p_values": null,
+   "bearing": "A side point: two of the three markers in an extended panel.",
+   "ordinary_explanations": "Staining the same cells for two proteins gives the same cells, not the same areas. A paste explains the eight equal readings, but would not by itself explain four steps of exactly 0.01.",
+   "still_possible": "A mix-up that the file does not describe.",
+   "corrections": {
+    "status": "corrected, not for this",
+    "text": "A publisher correction (2023) covers labels in Fig. 1c and 4h only.",
+    "dois": [
+     "10.1038/s41586-023-06882-z"
+    ]
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0115.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0117",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Half of an irradiated group has the control readings of the same rows",
+   "doi": "10.1038/s41467-021-23086-z",
+   "title": "Role of neutrophil extracellular traps in radiation resistance of invasive bladder cancer",
+   "journal": "Nature Communications",
+   "year": 2021,
+   "first_author_citation": "Shinde-Jadhav S et al.",
+   "citation": "Shinde-Jadhav S et al. Role of neutrophil extracellular traps in radiation resistance of invasive bladder cancer. Nature Communications (2021). doi:10.1038/s41467-021-23086-z",
+   "pmcid": "PMC8119713",
+   "citations": 196,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2021_23086_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8119713.1/41467_2021_23086_MOESM4_ESM.xlsx",
+     "sha256": "5d73517e76163981ce1bcbd82175cec93fc1554d65048e75fb18bdc25c24f003"
+    }
+   },
+   "panels": "Fig. 1d and the text",
+   "shows": [
+    "The share of neutrophils (% of cells positive for NE) was measured in ten control tumours and ten tumours irradiated with 2 Gy, one week after treatment. In five rows the two groups have the same reading, to nine digits. A second marker in the same sheet does not repeat."
+   ],
+   "checks": [
+    {
+     "label": "Control against 2 Gy, five rows",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Fig 1, S1",
+      "G4:G8"
+     ],
+     "b": [
+      "f1",
+      "Fig 1, S1",
+      "H4:H8"
+     ],
+     "expect": [
+      5,
+      5
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Fig 1, S1\" enter =SUMPRODUCT(--(G4:G8=H4:H8)). It gives 5.",
+   "use_in_article": "The published bars show the means of the sheet.",
+   "p_values": {
+    "printed": "0.11",
+    "recomputed_from_sheet": "0.114",
+    "without_repeats": "0.038 (equal variances), 0.10 (unequal variances) or 0.075 (Mann-Whitney)",
+    "test": "Unpaired two-sided t test with equal variances, except where another test is named",
+    "note": "Whether this crosses 0.05 depends on the test. The value leaves out the five repeated readings in the irradiated group. A computation only."
+   },
+   "bearing": "A side point: no change at the low dose. The article's effect is at higher doses and in the second marker.",
+   "ordinary_explanations": "The tumours are in separate mice.",
+   "still_possible": "Control numbers entered in five rows of the wrong group. The file does not show how it arose.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "other",
+    "meaning": "the article is listed elsewhere for something different",
+    "text": "audit.science lists this article for an image.",
+    "links": [
+     {
+      "site": "audit.science",
+      "url": "https://audit.science/finding/9599"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0117.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0126",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Knock-out cells have the three wild-type IL-1beta readings in one of two infection experiments",
+   "doi": "10.1038/s41586-023-05991-z",
+   "title": "Structural basis of NINJ1-mediated plasma membrane rupture in cell death",
+   "journal": "Nature",
+   "year": 2023,
+   "first_author_citation": "Degen M et al.",
+   "citation": "Degen M et al. Structural basis of NINJ1-mediated plasma membrane rupture in cell death. Nature (2023). doi:10.1038/s41586-023-05991-z",
+   "pmcid": "PMC10307626",
+   "citations": 262,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2023_5991_MOESM10_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10307626.1/41586_2023_5991_MOESM10_ESM.xlsx",
+     "sha256": "9a2f26a0c3f7b676821e0d00c313ebb3b4a10f0452b65e26592433c466a575e9"
+    }
+   },
+   "panels": "Extended Data Fig. 1d",
+   "shows": [
+    "IL-1beta was measured after infection with Salmonella, in two experiments with three wells each. In the second experiment, the three Ninj1 knock-out readings are the three wild-type readings. In the first they are about a quarter of wild type."
+   ],
+   "checks": [
+    {
+     "label": "Second experiment, wild type against knock-out",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "ED Fig 1d",
+      "Q11:S11"
+     ],
+     "b": [
+      "f1",
+      "ED Fig 1d",
+      "Q12:S12"
+     ],
+     "expect": [
+      3,
+      3
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"ED Fig 1d\" enter =SUMPRODUCT(--(Q11:S11=Q12:S12)). It gives 3.",
+   "use_in_article": "All three are drawn as dots.",
+   "p_values": {
+    "printed": "not significant",
+    "recomputed_from_sheet": "0.34",
+    "without_repeats": "0.006 (Dunnett's test, all three cell types), 0.017 (t test, equal variances), 0.044 (unequal variances) or 0.10 (Mann-Whitney), first experiment alone",
+    "test": "Dunnett's test, as in the article, for the full sheet; for the first experiment alone, the tests as named (two-sided)",
+    "note": "The first experiment alone has only three wells per group, and whether it crosses 0.05 depends on the test. A computation only."
+   },
+   "bearing": "A side point: one of four stimuli, and cell lysis is the main readout of the panel.",
+   "ordinary_explanations": "The readings are not at the ceiling of the assay. A second readout from the same wells differs between the two cell types.",
+   "still_possible": "The row above pasted one row too low.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0126.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0125",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Two genes share the readings of one whole experiment, with two columns exchanged",
+   "doi": "10.1038/s41586-023-06990-w",
+   "title": "Bile salt hydrolase catalyses formation of amine-conjugated bile acids",
+   "journal": "Nature",
+   "year": 2024,
+   "first_author_citation": "Rimal B et al.",
+   "citation": "Rimal B et al. Bile salt hydrolase catalyses formation of amine-conjugated bile acids. Nature (2024). doi:10.1038/s41586-023-06990-w",
+   "pmcid": "PMC10881385",
+   "citations": 218,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2023_6990_MOESM7_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10881385.1/41586_2023_6990_MOESM7_ESM.xlsx",
+     "sha256": "1f643e12c813b4de61af14b3b9d1057161f2aad70cbf62553d66cee2b38b2369"
+    }
+   },
+   "panels": "Extended Data Figs. 8b and 9b",
+   "shows": [
+    "Two genes, FGF19 and FXR, were measured in human organoids in two experiments. In the first experiment all 18 readings are the same for both genes, with two treatment columns exchanged. The second experiment differs throughout."
+   ],
+   "checks": [
+    {
+     "label": "Vehicle",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Extended Data Figure 8b",
+      "A3:A8"
+     ],
+     "b": [
+      "f1",
+      "Extended Data Figure 9b",
+      "A3:A8"
+     ],
+     "expect": [
+      6,
+      6
+     ]
+    },
+    {
+     "label": "Four treated groups, two of them exchanged",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Extended Data Figure 8b",
+      "B3:B5,C3:C5,D3:D5,E3:E5"
+     ],
+     "b": [
+      "f1",
+      "Extended Data Figure 9b",
+      "B3:B5,D3:D5,C3:C5,E3:E5"
+     ],
+     "expect": [
+      12,
+      12
+     ]
+    }
+   ],
+   "two_minute_check": "Enter =SUMPRODUCT(--('Extended Data Figure 8b'!A3:A8='Extended Data Figure 9b'!A3:A8)). It gives 6. The same with C3:C5 of the first and D3:D5 of the second gives 3.",
+   "use_in_article": "Both panels plot them.",
+   "p_values": null,
+   "bearing": "A side point: no significant change is claimed for either gene.",
+   "ordinary_explanations": "The samples are the same, but two genes would not be expected to agree in 18 of 18 readings.",
+   "still_possible": "A gene-name mix-up, or one block entered twice with the columns in a different order. One gene then has only half its data.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0125.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0277",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "One growth curve follows a curve of another treatment group, with two exact steps",
+   "doi": "10.1038/s41467-020-18626-y",
+   "title": "Hybrid cellular membrane nanovesicles amplify macrophage immune responses against cancer recurrence and metastasis",
+   "journal": "Nature Communications",
+   "year": 2020,
+   "first_author_citation": "Rao L et al.",
+   "citation": "Rao L et al. Hybrid cellular membrane nanovesicles amplify macrophage immune responses against cancer recurrence and metastasis. Nature Communications (2020). doi:10.1038/s41467-020-18626-y",
+   "pmcid": "PMC7527506",
+   "citations": 308,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2020_18626_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7527506.1/41467_2020_18626_MOESM4_ESM.xlsx",
+     "sha256": "b4bd2edbf5c39a75e7fe8e2624782b8e6ef921bb85e2c88835403ecd0c386d50"
+    }
+   },
+   "panels": "Fig. 6c and 6d",
+   "shows": [
+    "Tumour size was followed in five groups of mice before and after incomplete surgery on day 12. The last of the five mice given hNVs follows the last of the five mice given cGAMP. From day 12 to 40 the sheet has nine rows (day 12 is listed twice; the second entry is zero for every mouse). The two are equal in eight of them, two of which are zero in both; in the ninth, day 28, the first is exactly 100 higher. On day 44 it is exactly 50 higher."
+   ],
+   "checks": [
+    {
+     "label": "Differences 0, 0, 0, 0, 0, 100, 0, 0, 0, 50",
+     "rel": "diff",
+     "relation": "stated difference",
+     "a": [
+      "f1",
+      "Fig. 6c",
+      "O9:O18"
+     ],
+     "b": [
+      "f1",
+      "Fig. 6c",
+      "G28:G37"
+     ],
+     "d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      100,
+      0,
+      0,
+      0,
+      50
+     ],
+     "tol": 1e-06,
+     "expect": [
+      10,
+      10
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Fig. 6c\" enter =ROUND(O9-G28,2) and fill down ten rows: 0, 0, 0, 0, 0, 100, 0, 0, 0, 50.",
+   "use_in_article": "Both curves and both group means are plotted.",
+   "p_values": null,
+   "bearing": "A side point: two comparison groups. The claim is about the combined treatment.",
+   "ordinary_explanations": "The groups got different treatments, so it is not one mouse. One digit slip would explain one step; two would not be expected.",
+   "still_possible": "A column entered in the wrong group. This would not explain the two steps.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "other",
+    "meaning": "the article is listed elsewhere for something different",
+    "text": "anomalies.io lists an image of this article.",
+    "links": [
+     {
+      "site": "anomalies.io",
+      "url": "https://anomalies.io/cards/PMC7527506-images.html"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0277.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0130",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Left and right tumours have the same volume in six of seven control mice on their last day",
+   "doi": "10.1038/s43018-022-00456-0",
+   "title": "Radiotherapy in combination with CD47 blockade elicits a macrophage-mediated abscopal effect",
+   "journal": "Nature Cancer",
+   "year": 2022,
+   "first_author_citation": "Nishiga Y et al.",
+   "citation": "Nishiga Y et al. Radiotherapy in combination with CD47 blockade elicits a macrophage-mediated abscopal effect. Nature Cancer (2022). doi:10.1038/s43018-022-00456-0",
+   "pmcid": "PMC9701141",
+   "citations": 169,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "43018_2022_456_MOESM14_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9701141.1/43018_2022_456_MOESM14_ESM.xlsx",
+     "sha256": "723d398974859eb324dd14c6e7a8f522d03a8c3b515593ef0c800145f2ab53bb"
+    }
+   },
+   "panels": "Extended Data Fig. 4d and 4e",
+   "shows": [
+    "Each mouse had a tumour on both sides. On day 24, six of seven control mice have the same volume left and right. On days 14 to 22 the same mice never do (0 of 35 readings on five days; on day 0 every reading is zero)."
+   ],
+   "checks": [
+    {
+     "label": "Left against right, day 24",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Extended Fig 4e",
+      "B3:B9"
+     ],
+     "b": [
+      "f1",
+      "Extended Fig 4e",
+      "C3:C9"
+     ],
+     "expect": [
+      6,
+      7
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Extended Fig 4e\" enter =SUMPRODUCT(--(B3:B9=C3:C9)). It gives 6.",
+   "use_in_article": "The readings are in the bars and in the last point of the curves.",
+   "p_values": null,
+   "bearing": "A side point: the control group of one cell line. The printed tests compare the treated groups.",
+   "ordinary_explanations": "Calliper sizes tie now and then (about 1% of pairs in this file), but six out of seven would not be expected.",
+   "still_possible": "One column pasted under both headings.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "other",
+    "meaning": "the article is listed elsewhere for something different",
+    "text": "anomalies.io lists this article for two cell-type blocks.",
+    "links": [
+     {
+      "site": "anomalies.io",
+      "url": "https://anomalies.io/cards/PMC9701141-sheets.html"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0130.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0132",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "One group's five day-9 readings are two readings of one group and three of another",
+   "doi": "10.1038/s41467-022-34676-w",
+   "title": "Elective nodal irradiation mitigates local and systemic immunity generated by combination radiation and immunotherapy in head and neck tumors",
+   "journal": "Nature Communications",
+   "year": 2022,
+   "first_author_citation": "Darragh LB et al.",
+   "citation": "Darragh LB et al. Elective nodal irradiation mitigates local and systemic immunity generated by combination radiation and immunotherapy in head and neck tumors. Nature Communications (2022). doi:10.1038/s41467-022-34676-w",
+   "pmcid": "PMC9668826",
+   "citations": 233,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2022_34676_MOESM4_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9668826.1/41467_2022_34676_MOESM4_ESM.xlsx",
+     "sha256": "81a1584416e79aabcea5b834b167640dc30cf8067427a477bc2ccfcca07af679"
+    }
+   },
+   "panels": "Fig. 3m",
+   "shows": [
+    "Tumour size was measured in three groups. All five day-9 readings of the anti-CD4 group are two control readings followed by three readings of the anti-CD8 group, in one unbroken run. On day 13 all readings differ."
+   ],
+   "checks": [
+    {
+     "label": "Day 9, anti-CD4 against control and anti-CD8",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Fig 3M",
+      "L3:P3"
+     ],
+     "b": [
+      "f1",
+      "Fig 3M",
+      "E3:I3"
+     ],
+     "expect": [
+      5,
+      5
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Fig 3M\" enter =SUMPRODUCT(--(L3:P3=E3:I3)). It gives 5.",
+   "use_in_article": "The published day-9 means use them. No P value is printed.",
+   "p_values": null,
+   "bearing": "A side point: the difference is seen on day 13.",
+   "ordinary_explanations": "The groups are separate mice, and the groups keep separate day-13 readings.",
+   "still_possible": "Five neighbouring cells pasted one block too far to the right.",
+   "corrections": {
+    "status": "corrected, not for this",
+    "text": "An author correction (2024) covers Supplementary Fig. 8c: its label, the sentence describing it and the source-data file. It does not mention Fig. 3m. The file now on the publisher's site is the one we used.",
+    "dois": [
+     "10.1038/s41467-024-52861-x"
+    ]
+   },
+   "listed_elsewhere": {
+    "status": "other",
+    "meaning": "the article is listed elsewhere for something different",
+    "text": "audit.science lists this article for a repeated block in another panel.",
+    "links": [
+     {
+      "site": "audit.science",
+      "url": "https://audit.science/finding/3279"
+     }
+    ],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0132.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0128",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Four readings are the same in two culture conditions",
+   "doi": "10.1038/s41586-020-2712-z",
+   "title": "Adaptable haemodynamic endothelial cells for organogenesis and tumorigenesis",
+   "journal": "Nature",
+   "year": 2020,
+   "first_author_citation": "Palikuqi B et al.",
+   "citation": "Palikuqi B et al. Adaptable haemodynamic endothelial cells for organogenesis and tumorigenesis. Nature (2020). doi:10.1038/s41586-020-2712-z",
+   "pmcid": "PMC7480005",
+   "citations": 226,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2020_2712_MOESM23_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7480005.1/41586_2020_2712_MOESM23_ESM.xlsx",
+     "sha256": "d9a64a15d76d0be60c05de37b5ef19bf667a8348b042d4dd4b599309e57da715"
+    }
+   },
+   "panels": "Extended Data Fig. 8g",
+   "shows": [
+    "Gene expression was measured in organoids grown alone or with control endothelial cells. For Bmi1, one of nine genes, the four readings without endothelial cells are the first four with them. The other eight genes do not repeat."
+   ],
+   "checks": [
+    {
+     "label": "Without against with control endothelial cells",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "Ext. Fig. 8g",
+      "K13:K16"
+     ],
+     "b": [
+      "f1",
+      "Ext. Fig. 8g",
+      "L13:L16"
+     ],
+     "expect": [
+      4,
+      4
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"Ext. Fig. 8g\" enter =SUMPRODUCT(--(K13:K16=L13:L16)). It gives 4.",
+   "use_in_article": "Both columns are drawn as dots.",
+   "p_values": null,
+   "bearing": "A side point: one of nine genes, and no difference is claimed.",
+   "ordinary_explanations": "These are two different culture conditions, so not a shared control.",
+   "still_possible": "A column pasted into its neighbour.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0128.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0063",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "One mouse has the same 19 steps with stimulation on and off",
+   "doi": "10.1038/s41586-022-05385-7",
+   "title": "The neurons that restore walking after paralysis",
+   "journal": "Nature",
+   "year": 2022,
+   "first_author_citation": "Kathe C et al.",
+   "citation": "Kathe C et al. The neurons that restore walking after paralysis. Nature (2022). doi:10.1038/s41586-022-05385-7",
+   "pmcid": "PMC9668750",
+   "citations": 283,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41586_2022_5385_MOESM16_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9668750.1/41586_2022_5385_MOESM16_ESM.xlsx",
+     "sha256": "b4043502fda84960b29f7aaf1c632afa8ce743b224c3292b972215a00ee8ba87"
+    }
+   },
+   "panels": "Extended Data Fig. 15d",
+   "shows": [
+    "Walking was scored step by step in four mice. For one mouse, the 19 steps with stimulation on equal the 19 steps with it off, on both scores. Its summary values are equal too."
+   ],
+   "checks": [
+    {
+     "label": "Stimulation on against off, 19 steps, two scores",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "ExtDataFigure15d",
+      "C91:D109"
+     ],
+     "b": [
+      "f1",
+      "ExtDataFigure15d",
+      "C251:D269"
+     ],
+     "expect": [
+      38,
+      38
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"ExtDataFigure15d\" enter =SUMPRODUCT(--(C91:D109=C251:D269)). It gives 38, that is 19 steps times two scores.",
+   "use_in_article": "The bars include this mouse in both conditions.",
+   "p_values": null,
+   "bearing": "A side point with negligible effect: the article says the mice walked whether stimulation was on or off, and the same mice score far lower without activation of the neurons.",
+   "ordinary_explanations": "It is the same mouse by design, but on and off are separate tests, so the steps would not be expected to be the same.",
+   "still_possible": "One block pasted under both labels.",
+   "corrections": {
+    "status": "none found",
+    "text": "No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).",
+    "dois": []
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0063.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+  },
+  {
+   "code": "SD-0019",
+   "status": "open",
+   "part": 2,
+   "grade": "secondary or side result",
+   "kind": "repeated or arithmetically related readings",
+   "field": "biology and medicine",
+   "headline": "Readings of four control mice are also those of four gemcitabine mice",
+   "doi": "10.1038/s41467-019-12888-x",
+   "title": "Identification and characterization of Cardiac Glycosides as senolytic compounds",
+   "journal": "Nature Communications",
+   "year": 2019,
+   "first_author_citation": "Triana-Martínez F et al.",
+   "citation": "Triana-Martínez F et al. Identification and characterization of Cardiac Glycosides as senolytic compounds. Nature Communications (2019). doi:10.1038/s41467-019-12888-x",
+   "pmcid": "PMC6803708",
+   "citations": 333,
+   "citations_note": "Europe PMC, 27 to 29 December 2026",
+   "files": {
+    "f1": {
+     "name": "41467_2019_12888_MOESM3_ESM.xlsx",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6803708.1/41467_2019_12888_MOESM3_ESM.xlsx",
+     "sha256": "2c9663bfe15e6d94fd398fd9faad0475559db5c694582f8359147bbb126e1d6a"
+    }
+   },
+   "panels": "Fig. 4c",
+   "shows": [
+    "Tumour light signal is listed for four control mice and nine gemcitabine mice. All 12 readings of the controls (three days) are also those of gemcitabine mice 2 to 5. The tumour-volume table for the same groups (four control and twelve gemcitabine mice) does not repeat."
+   ],
+   "checks": [
+    {
+     "label": "Four control mice against four gemcitabine mice, three days",
+     "rel": "eq",
+     "relation": "equal",
+     "a": [
+      "f1",
+      "FIGURE 4",
+      "C27:F29"
+     ],
+     "b": [
+      "f1",
+      "FIGURE 4",
+      "I27:L29"
+     ],
+     "tol": 0.0101,
+     "expect": [
+      12,
+      12
+     ]
+    },
+    {
+     "label": "Combined-treatment readings found among the controls, three days",
+     "rel": "in",
+     "relation": "found in the other block",
+     "a": [
+      "f1",
+      "FIGURE 4",
+      "W27:AD29"
+     ],
+     "b": [
+      "f1",
+      "FIGURE 4",
+      "C27:F29"
+     ],
+     "expect": [
+      0,
+      24
+     ]
+    }
+   ],
+   "two_minute_check": "In sheet \"FIGURE 4\" enter =SUMPRODUCT(--(C27:F29=I27:L29)). It gives 12.",
+   "use_in_article": "The spacing of the published curves, judged in an enlarged image, fits the repeated data.",
+   "p_values": {
+    "printed": "none (no mark between these two groups)",
+    "recomputed_from_sheet": "0.52 (day 11)",
+    "without_repeats": "0.31",
+    "test": "Unpaired two-sided t test. The legend names an ANOVA with Tukey's test, so these values are not comparable with the article.",
+    "note": "The second value leaves out the four shared mice. A computation only."
+   },
+   "bearing": "A side point with a small effect: control against gemcitabine alone. The combined-treatment readings do not repeat those of the controls.",
+   "ordinary_explanations": "The legend lists separate groups. Setting every mouse to 100 on day 1 would not be expected to make four mice equal another four on three later days.",
+   "still_possible": "The control block pasted into the neighbouring group.",
+   "corrections": {
+    "status": "corrected, not for this",
+    "text": "A correction (2020) concerns the acknowledgements only.",
+    "dois": [
+     "10.1038/s41467-020-18714-z"
+    ]
+   },
+   "listed_elsewhere": {
+    "status": "none",
+    "meaning": "no other public listing found",
+    "text": "No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.",
+    "links": [],
+    "checked": "2026-12-29"
+   },
+   "pubpeer": "not checked",
+   "journal_notified": null,
+   "journal_notified_text": "The journal has not been notified yet.",
+   "reviews": {
+    "independent_readings": 2,
+    "note_reviews": 0,
+    "text": "Two separate AI readings, rechecked by script."
+   },
+   "evidence_csv": "evidence/SD-0019.csv",
+   "added": "2027-01-01",
+   "updates": [],
+   "status_date": "2027-01-01",
+   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
   }
  ]
 }

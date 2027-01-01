@@ -1,0 +1,6 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"TNF-alpha against IFN-gamma, fibril group",41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,C6,1.33,41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,K6,1.33,0,1,yes
+"TNF-alpha against IFN-gamma, fibril group",41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,C7,1.486,41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,K7,1.486,0,1,yes
+"TNF-alpha against IFN-gamma, fibril group",41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,C8,1.557,41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,K8,1.557,0,1,yes
+"TNF-alpha against IFN-gamma, fibril group",41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,C9,1.593,41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,K9,1.593,0,1,yes
+"TNF-alpha against IFN-gamma, fibril group",41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,C10,1.408,41467_2021_26066_MOESM4_ESM.xlsx,Figure 7f,K10,1.408,0,1,yes

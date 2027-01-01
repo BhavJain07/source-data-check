@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SD-0017: The same 55 cell speeds are listed both outside and inside the tumour</title><meta name="description" content="CD4+ T cell-induced inflammatory cell death controls immune-evasive tumours. repeated or arithmetically related readings listed for different samples, conditions or measurements"><link rel="icon" href="data:,"><link rel="stylesheet" href="../../style.css"></head>
+<body><header><div><b><a href="../../">Source Data Check</a></b><nav aria-label="Main"><a href="../../cases/">Cases</a><a href="../../check/">Check a case yourself</a><a href="../../corrections/">Corrections and replies</a></nav></div></header>
+<main>
+<p class="small mute"><a href="../../cases/">All cases</a> / SD-0017</p>
+<h1>The same 55 cell speeds are listed both outside and inside the tumour</h1>
+<p>Kruse B et al. CD4+ T cell-induced inflammatory cell death controls immune-evasive tumours. <i>Nature</i> (2023). <a href="https://doi.org/10.1038/s41586-023-06199-x">doi:10.1038/s41586-023-06199-x</a><br><span class="small mute">Cited 323 times (Europe PMC, 27 to 29 December 2026). Panels: Fig. 2e.</span></p>
+<div class="box"><p><b>A slip in preparing the file is possible, and the original records would settle it.</b> The file cannot show which copy is the original or how the repeat arose, and it says nothing about any person.</p><dl class="small"><dt>Journal</dt><dd>The journal has not been notified yet.</dd><dt>Status</dt><dd>1 January 2027: Open. The journal has not been notified. The authors have not been contacted. No reply has been posted.</dd><dt>Evidence</dt><dd>Two separate AI readings, rechecked by script. This case concerns a secondary, supporting or side result.</dd></dl></div>
+<h2>What the file shows</h2><p>The mean speeds of 55 CD8 T cells in a row, listed as outside the tumour, appear again in the same order in the column for cells inside it. The columns hold 145 and 217 speeds. The panel draws 145 and 196: the inside column also repeats 21 cells within itself, and the two CD4 columns repeat 28 and 33. Those repeats are not in the published panel.</p>
+<div class="scroll"><table><thead><tr><th>Comparison</th><th>Cells</th><th class="num">Count</th></tr></thead><tbody>
+<tr><td>Outside against inside</td><td>sheet &ldquo;Fig.2e&rdquo;, <code>F42:F96</code><br>with sheet &ldquo;Fig.2e&rdquo;, <code>G21:G75</code></td><td class="num">55 of 55</td></tr>
+</tbody></table></div>
+<h2>Check it in two minutes</h2><p>In sheet &quot;Fig.2e&quot; enter =SUMPRODUCT(--(F42:F96=G21:G75)). It gives 55.</p>
+<ul><li><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC10307640.1/41586_2023_6199_MOESM11_ESM.xlsx">41586_2023_6199_MOESM11_ESM.xlsx</a><br><span class="small mute">SHA-256 <code>516b53db7d57f1f2a266cd22ff795239e3f24b65341bda3639bfe27866dc653e</code></span></li></ul><p class="small">These are the journal's source-data files as kept by PubMed Central. All compared cells: <a href="../../evidence/SD-0017.csv">SD-0017.csv</a>. Or run <code>python verify.py SD-0017</code> (<a href="../../check/">how</a>).</p>
+<h2>How the article uses these values</h2><p>The dots of the published panel were read from the vector drawing. The 55 are drawn in both groups.</p>
+<div class="scroll"><table><tbody><tr><th scope="row">Printed in the article</th><td>0.0007</td></tr><tr><th scope="row">Computed from the sheet as listed</th><td>0.0007 with the cells as drawn (not with every row of the sheet)</td></tr><tr><th scope="row">Computed with the repeats left out or replaced</th><td>0.02</td></tr><tr><th scope="row">Test</th><td>Kruskal-Wallis with Dunn&#x27;s test, as in the legend; CD8 cells inside against CD4 cells outside</td></tr></tbody></table></div>
+<p class="small">0.02 leaves out the 55 cells from the inside group. Leaving them out of the outside group instead gives 0.0007 again. A computation only.</p>
+<p class="small">A P value without the repeats also changes because fewer or other readings remain. It shows how much the result rests on them. It is not a corrected result.</p>
+<p>A side point: cell movement in one tumour type.</p>
+<h2>Ordinary explanations considered</h2><p>Cells crossing the border would not give 55 rows in the same order. The neighbouring panel (arrest coefficient) lists 141 cells inside, without the extra 55; 180 more values further down that column are marked with an asterisk and are not counted here.</p><p><b>Still possible:</b> A paste that ran too far and then reached the figure.</p>
+<h2>Corrections and other listings</h2><p>No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).</p>
+<p>No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.</p><p class="small">PubPeer was not checked by us.</p>
+<p>If you know the explanation, please write to <a href="mailto:bhavjain7@gmail.com?subject=SD-0017">bhavjain7@gmail.com</a>. With your permission, the reply will be posted here.</p>
+<p class="small"><a href="../SD-0108/">Previous: SD-0108</a>  <a href="../SD-0121/">Next: SD-0121</a></p>
+</main>
+<footer><div>Bhav Jain, independent researcher, <a href="https://orcid.org/0009-0003-1785-642X">ORCID 0009-0003-1785-642X</a>. Contact, corrections and replies: <a href="mailto:bhavjain7@gmail.com">bhavjain7@gmail.com</a>.<br>
+A repeat in a file says nothing about any person. Data as of 2027-01-01.</div></footer></body></html>

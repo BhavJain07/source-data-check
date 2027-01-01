@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SD-0042: One gene in two human cell lines is one set of readings times one constant</title><meta name="description" content="A targetable LIFR-NF-κB-LCN2 axis controls liver tumorigenesis and vulnerability to ferroptosis. repeated or arithmetically related readings listed for different samples, conditions or measurements"><link rel="icon" href="data:,"><link rel="stylesheet" href="../../style.css"></head>
+<body><header><div><b><a href="../../">Source Data Check</a></b><nav aria-label="Main"><a href="../../cases/">Cases</a><a href="../../check/">Check a case yourself</a><a href="../../corrections/">Corrections and replies</a></nav></div></header>
+<main>
+<p class="small mute"><a href="../../cases/">All cases</a> / SD-0042</p>
+<h1>One gene in two human cell lines is one set of readings times one constant</h1>
+<p>Yao F et al. A targetable LIFR-NF-κB-LCN2 axis controls liver tumorigenesis and vulnerability to ferroptosis. <i>Nature Communications</i> (2021). <a href="https://doi.org/10.1038/s41467-021-27452-9">doi:10.1038/s41467-021-27452-9</a><br><span class="small mute">Cited 300 times (Europe PMC, 27 to 29 December 2026). Panels: Fig. 4f and 4g.</span></p>
+<div class="box"><p><b>A slip in preparing the file is possible, and the original records would settle it.</b> The file cannot show which copy is the original or how the repeat arose, and it says nothing about any person.</p><dl class="small"><dt>Journal</dt><dd>The journal has not been notified yet.</dd><dt>Status</dt><dd>1 January 2027: Open. The journal has not been notified. The authors have not been contacted. No reply has been posted.</dd><dt>Evidence</dt><dd>Two separate AI readings, rechecked by script. This case concerns a secondary, supporting or side result.</dd></dl></div>
+<h2>What the file shows</h2><p>All 12 readings of LIFR in PLC/PRF/5 cells are the 12 readings in HEK293T cells times 0.926588. The three control readings of LCN2 are also one set times a constant (0.99792); the other nine LCN2 readings are not.</p>
+<div class="scroll"><table><thead><tr><th>Comparison</th><th>Cells</th><th class="num">Count</th></tr></thead><tbody>
+<tr><td>Fig. 4g divided by Fig. 4f = 0.926588</td><td>sheet &ldquo;Fig 4g&rdquo;, <code>B3:M3</code><br>with sheet &ldquo;Fig 4f&rdquo;, <code>B4:M4</code></td><td class="num">12 of 12</td></tr>
+<tr><td>LCN2, control readings, Fig. 4g divided by Fig. 4f = 0.99792</td><td>sheet &ldquo;Fig 4g&rdquo;, <code>B2:D2</code><br>with sheet &ldquo;Fig 4f&rdquo;, <code>B3:D3</code></td><td class="num">3 of 3</td></tr>
+</tbody></table></div>
+<h2>Check it in two minutes</h2><p>In a spare cell enter =&#x27;Fig 4g&#x27;!B3/&#x27;Fig 4f&#x27;!B4 and fill 12 cells to the right: every cell gives 0.926588.</p>
+<ul><li><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC8683481.1/41467_2021_27452_MOESM5_ESM.xlsx">41467_2021_27452_MOESM5_ESM.xlsx</a><br><span class="small mute">SHA-256 <code>a1633b83f08e6d290aa08e899f419dab87b6705e89e7a2f1e7fec9507ee753a8</code></span></li></ul><p class="small">These are the journal's source-data files as kept by PubMed Central. All compared cells: <a href="../../evidence/SD-0042.csv">SD-0042.csv</a>. Or run <code>python verify.py SD-0042</code> (<a href="../../check/">how</a>).</p>
+<h2>How the article uses these values</h2><p>Both panels are plotted.</p>
+<p class="small">We did not recompute a P value for this case.</p>
+<p>A side point: this gene is the check that the knock-down worked. The main result in the same panels, LCN2 after knock-down, has separate readings in the two lines.</p>
+<h2>Ordinary explanations considered</h2><p>The legend says that the three readings per group are technical replicates. Dividing by a common reference explains the constant only if the raw machine readings are the same. Chance ties are possible for pairs, but 12 of 12 would not be expected.</p><p><b>Still possible:</b> One plate entered under two cell-line names.</p>
+<h2>Corrections and other listings</h2><p>No linked notice was found in Europe PMC or Crossref (27 to 29 December 2026).</p>
+<p>No other public listing was found on 29 December 2026. That is weak evidence: the lists grow daily and web search misses entries.</p><p class="small">PubPeer was not checked by us.</p>
+<p>If you know the explanation, please write to <a href="mailto:bhavjain7@gmail.com?subject=SD-0042">bhavjain7@gmail.com</a>. With your permission, the reply will be posted here.</p>
+<p class="small"><a href="../SD-0009/">Previous: SD-0009</a>  <a href="../SD-0273/">Next: SD-0273</a></p>
+</main>
+<footer><div>Bhav Jain, independent researcher, <a href="https://orcid.org/0009-0003-1785-642X">ORCID 0009-0003-1785-642X</a>. Contact, corrections and replies: <a href="mailto:bhavjain7@gmail.com">bhavjain7@gmail.com</a>.<br>
+A repeat in a file says nothing about any person. Data as of 2027-01-01.</div></footer></body></html>

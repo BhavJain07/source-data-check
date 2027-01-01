@@ -1,0 +1,5 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+Two populations of the last four knock-out mice,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,T3,0.986449864,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,T4,0.986449864,0,1,yes
+Two populations of the last four knock-out mice,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,U3,1.712737127,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,U4,1.712737127,0,1,yes
+Two populations of the last four knock-out mice,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,V3,1.100271003,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,V4,1.100271003,0,1,yes
+Two populations of the last four knock-out mice,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,W3,1.246612466,41590_2024_1999_MOESM4_ESM.xlsx,Panel J,W4,1.246612466,0,1,yes
