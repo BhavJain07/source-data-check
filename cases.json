@@ -18,7 +18,7 @@
     "cases": 49,
     "main_conclusion": 23,
     "secondary_or_side": 26,
-    "journal_notified": 21,
+    "journal_notified": 48,
     "listed_same": 4,
     "listed_part": 3,
     "listed_other": 12,
@@ -5407,8 +5407,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -5418,7 +5418,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0118",
@@ -5494,8 +5494,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -5505,7 +5505,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0041",
@@ -5638,8 +5638,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the journal's editorial office on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -5649,7 +5649,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0015",
@@ -5767,8 +5767,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -5778,7 +5778,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0110",
@@ -5849,8 +5849,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -5860,7 +5860,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0119",
@@ -5936,8 +5936,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -5947,7 +5947,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0120",
@@ -6023,8 +6023,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6034,7 +6034,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0108",
@@ -6252,8 +6252,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6263,7 +6263,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0017",
@@ -6339,8 +6339,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6350,7 +6350,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0121",
@@ -6444,8 +6444,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6455,7 +6455,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0013",
@@ -6530,8 +6530,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6541,7 +6541,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0021",
@@ -6636,8 +6636,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6647,7 +6647,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0061",
@@ -6850,8 +6850,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6861,7 +6861,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0009",
@@ -6969,8 +6969,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -6980,7 +6980,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0042",
@@ -7073,8 +7073,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7084,7 +7084,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0273",
@@ -7189,8 +7189,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7200,7 +7200,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0112",
@@ -7295,8 +7295,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7306,7 +7306,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0115",
@@ -7420,8 +7420,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7431,7 +7431,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0117",
@@ -7512,8 +7512,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7523,7 +7523,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0126",
@@ -7599,8 +7599,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7610,7 +7610,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0125",
@@ -7699,8 +7699,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7710,7 +7710,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0277",
@@ -7798,8 +7798,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7809,7 +7809,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0130",
@@ -7884,8 +7884,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7895,7 +7895,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0132",
@@ -7972,8 +7972,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -7983,7 +7983,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0128",
@@ -8053,8 +8053,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -8064,7 +8064,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0063",
@@ -8134,8 +8134,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -8145,7 +8145,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
   {
    "code": "SD-0019",
@@ -8243,8 +8243,8 @@
     "checked": "2026-12-29"
    },
    "pubpeer": "not checked",
-   "journal_notified": null,
-   "journal_notified_text": "The journal has not been notified yet.",
+   "journal_notified": "2027-01-01",
+   "journal_notified_text": "Note sent to the publisher's research integrity team on 1 January 2027.",
    "reviews": {
     "independent_readings": 2,
     "note_reviews": 0,
@@ -8254,7 +8254,7 @@
    "added": "2027-01-01",
    "updates": [],
    "status_date": "2027-01-01",
-   "status_text": "Open. The journal has not been notified. The authors have not been contacted. No reply has been posted."
+   "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   }
  ]
 }

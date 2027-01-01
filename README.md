@@ -31,7 +31,7 @@ We ranked 12,000 articles from 35 journals in Europe PMC, published from 2018 on
 - The scan found 72% of planted copies, and 64% of those with 3 or 4 digits. It misses cases.
 - Of 300 articles with shuffled real data, 21 (7%) still reached the reading list, so being listed means nothing until an article has been read.
 - About 920 articles on the reading list were never opened.
-- We have not asked the authors of any case. For 28 of the 49 cases the journal has not been notified either; their pages say so. Twelve pages also list further repeats that were found after the journals were notified on 29 December 2026.
+- We have not asked the authors of any case. For one of the 49 cases the journal has not been notified either; its page says so. Twelve pages also list further repeats that were found after the journals were notified on 29 December 2026.
 - Comparisons with the published figures were made partly by looking at the images, not by measuring them.
 - Highly cited articles with spreadsheets are not a random sample. The counts are not a rate for a field or a journal.
 - Other public projects do similar checks on more articles. Each page links to their entry if we found one.
