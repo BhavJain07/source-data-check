@@ -1,0 +1,13 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C2,5.404066061,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C26,5.404066061,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D2,0.274467806,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D26,0.274467806,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C3,6.279498685,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C27,6.279498685,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D3,0.310726341,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D27,0.310726341,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C4,4.068938647,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C28,4.068938647,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D4,0.145895718,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D28,0.145895718,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C5,3.652482721,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C29,3.652482721,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D5,0.128883442,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D29,0.128883442,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C6,7.497389179,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C30,7.497389179,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D6,0.227423526,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D30,0.227423526,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C7,6.888397894,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,C31,6.888397894,0,1,yes
+Control sediment against sediment with PVC,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D7,0.234838364,41467_2020_16235_MOESM6_ESM.xlsx,Denitrification Anammox,D31,0.234838364,0,1,yes

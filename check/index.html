@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a case yourself - Source Data Check</title><meta name="description" content="Check a case yourself - Source Data Check"><link rel="icon" href="data:,"><link rel="stylesheet" href="../style.css"></head>
+<body><header><div><b><a href="../">Source Data Check</a></b><nav aria-label="Main"><a href="../cases/">Cases</a><a href="../check/">Check a case yourself</a><a href="../corrections/">Corrections and replies</a></nav></div></header>
+<main>
+<h1>Check a case yourself</h1>
+<h2>Who did the work</h2><p>A program scanned the files. Both readings of each case were done by AI agents (Claude, made by Anthropic) working under my direction, and a separate script rechecked the cells. No other person has independently reviewed the cases.</p>
+<h2>In a spreadsheet, about two minutes</h2>
+<ol><li>Open the case page and download the file it links to. It is the journal's source-data file as kept by PubMed Central.</li>
+<li>Open the named sheet and go to the named cells. Read the row and column headings around them, so you know what each block is said to be.</li>
+<li>Paste the formula from the page into an empty cell. <code>=SUMPRODUCT(--(A1:A9=B1:B9))</code> counts the rows in which two ranges are equal. It also counts pairs of empty cells, so look at the block as well.</li>
+<li>For a constant ratio, divide the first cell by the second and fill down. For a fixed difference, subtract and fill down.</li>
+<li>If two files are involved, paste both blocks into a blank sheet first.</li></ol>
+<p>A case page describes the repeats that were checked. It may not list every one in the file.</p>
+<h2>With the script</h2>
+<p><a href="../verify.py" download>verify.py</a> downloads the file, compares its SHA-256 fingerprint with ours and prints the matching cells and counts. It needs Python 3 and one package, openpyxl.</p>
+<pre><code>pip install openpyxl
+python verify.py SD-0107
+python verify.py --list
+python verify.py --all</code></pre>
+<p>It ends with REPRODUCED only if the fingerprint and every count agree with the page. It does not recompute P values.</p>
+<h2>All the data</h2><p>Every case with its cells and sources is in <a href="../cases.json" download>cases.json</a>. The compared cells of each case are in <code>evidence/</code>, linked from each page.</p>
+<h2>What to ask before drawing a conclusion</h2>
+<ul><li>Could it be a shared control group? Look at the labels and the legend.</li><li>Could it be the same samples shown twice, and does the legend say so?</li>
+<li>Do the numbers have few digits? Then some ties are normal.</li><li>Could a common reference or a unit change produce the ratio or the difference?</li>
+<li>Does the published figure use these cells, or is the repeat only in the file?</li></ul>
+<p>If you find an ordinary explanation that we missed, or an error of ours, please write to <a href="mailto:bhavjain7@gmail.com">bhavjain7@gmail.com</a>.</p>
+</main>
+<footer><div>Bhav Jain, independent researcher, <a href="https://orcid.org/0009-0003-1785-642X">ORCID 0009-0003-1785-642X</a>. Contact, corrections and replies: <a href="mailto:bhavjain7@gmail.com">bhavjain7@gmail.com</a>.<br>
+A repeat in a file says nothing about any person. Data as of 2027-01-01.</div></footer></body></html>

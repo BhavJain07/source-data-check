@@ -1,0 +1,16 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"IL-1beta, liver 15 mg/kg against lung 25 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,O14,121.66,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,U14,121.66,0,1,yes
+"IL-1beta, liver 15 mg/kg against lung 25 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,O15,241.08,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,U15,241.08,0,1,yes
+"IL-1beta, liver 15 mg/kg against lung 25 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,O16,148.98,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,U16,148.98,0,1,yes
+"IL-1beta, liver 15 mg/kg against lung 25 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,O17,128.35,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,U17,128.35,0,1,yes
+"IL-1beta, liver 15 mg/kg against lung 25 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,O18,131.02,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,U18,131.02,0,1,yes
+"TNF, peritoneal fluid 5 mg/kg against lung 5 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,H24,148.1,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,S24,148.1,0,1,yes
+"TNF, peritoneal fluid 5 mg/kg against lung 5 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,H25,181.29,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,S25,181.29,0,1,yes
+"TNF, peritoneal fluid 5 mg/kg against lung 5 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,H26,155.45,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,S26,155.45,0,1,yes
+"TNF, peritoneal fluid 5 mg/kg against lung 5 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,H27,117.95,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,S27,117.95,0,1,yes
+"TNF, peritoneal fluid 5 mg/kg against lung 5 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,H28,73.88,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,S28,73.88,0,1,yes
+"IL-6, liver 5 mg/kg against lung 15 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,N34,147.87,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,T34,147.87,0,1,yes
+"IL-6, liver 5 mg/kg against lung 15 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,N35,121.86,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,T35,121.86,0,1,yes
+"IL-6, liver 5 mg/kg against lung 15 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,N36,151.15,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,T36,151.15,0,1,yes
+"IL-6, liver 5 mg/kg against lung 15 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,N37,134.96,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,T37,134.96,0,1,yes
+"IL-6, liver 5 mg/kg against lung 15 mg/kg",41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,N38,166.78,41467_2021_23201_MOESM4_ESM.xlsx,Sup Fig 1,T38,166.78,0,1,yes

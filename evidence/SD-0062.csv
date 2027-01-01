@@ -1,0 +1,509 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E3,1.138037,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I3,1.038037,0.1,1.09633568,no
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E4,0.978207,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I4,0.978207,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E5,0.940364,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I5,0.940364,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E6,0.790472,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I6,0.790472,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E7,1.093004,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I7,1.093004,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E8,0.887088,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I8,0.887088,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E9,0.945649,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I9,0.945649,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E10,0.885397,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I10,0.885397,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E11,0.984972,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I11,0.984972,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E12,0.971425,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I12,1.009011,-0.037586,0.9627496628,no
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E13,0.984393,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I13,0.999336,-0.014943,0.9850470713,no
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E14,0.966261,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I14,0.997787,-0.031526,0.9684040782,no
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E15,1.009456,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I15,1.002291,0.007165,1.007148623,no
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E16,1.07252,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I16,1.019084,0.053436,1.052435324,no
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E17,1.002291,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I17,1.002291,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E18,1.00678,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I18,1.019084,-0.012304,0.9879264123,no
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E19,1.038037,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I19,1.038037,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E20,2.1104,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I20,2.1104,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E21,2.016,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I21,2.016,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E22,2.0628,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I22,2.0628,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E23,2.1539,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I23,2.1539,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E24,2.0625,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I24,2.0625,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E25,2.1223,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I25,2.1223,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E26,2.0763,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I26,2.0763,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E27,2.0865,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I27,2.0865,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E28,2.0005,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I28,2.0005,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E29,2.0377,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I29,2.0377,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E30,2.086,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I30,2.086,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E31,2.0578,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I31,2.0578,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E32,2.0621,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I32,2.0621,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E33,2.047,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I33,2.047,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E34,1.9043,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I34,1.9043,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E35,2.0725,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I35,2.0725,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E36,1.9597,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I36,1.9597,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E37,1.9911,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I37,1.9911,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E38,1.9176,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I38,1.9176,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E39,1.8508,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I39,1.8508,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E40,1.747,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I40,1.747,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E41,1.7615,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I41,1.7615,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E42,1.8728,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I42,1.8728,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E43,1.8779,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I43,1.8779,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E44,1.8524,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I44,1.8524,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E45,1.758,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I45,1.758,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E46,1.8794,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I46,1.8794,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E47,1.6978,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I47,1.6978,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E48,1.8086,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I48,1.8086,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E49,1.723,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I49,1.723,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E50,1.9571,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I50,1.9571,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E51,1.672,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I51,1.672,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E52,1.6444,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I52,1.6444,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E53,1.7612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I53,1.7612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E54,1.768,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I54,1.768,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E55,1.7543,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I55,1.7543,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E56,1.695,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I56,1.695,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E57,1.7689,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I57,1.7689,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E58,1.6429,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I58,1.6429,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E59,1.5077,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I59,1.5077,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E60,1.5492,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I60,1.5492,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E61,1.5894,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I61,1.5894,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E62,1.497,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I62,1.497,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E63,1.4309,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I63,1.4309,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E64,1.5694,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I64,1.5694,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E65,1.4909,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I65,1.4909,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E66,1.3645,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I66,1.3645,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E67,1.3784,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I67,1.3784,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E68,1.3169,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I68,1.3169,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E69,1.3026,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I69,1.3026,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E70,1.3606,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I70,1.3606,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E71,1.3252,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I71,1.3252,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E72,1.3391,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I72,1.3391,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E73,1.3559,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I73,1.3559,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E74,1.2847,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I74,1.2847,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E75,1.3173,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I75,1.3173,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E76,1.3033,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I76,1.3033,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E77,1.2979,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I77,1.2979,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E78,1.2855,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I78,1.2855,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E79,1.2826,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I79,1.2826,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E80,1.2381,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I80,1.2381,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E81,1.1566,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I81,1.1566,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E82,1.156,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I82,1.156,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E83,1.1349,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I83,1.1349,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E84,1.1539,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I84,1.1539,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E85,1.1477,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I85,1.1477,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E86,1.1799,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I86,1.1799,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E87,1.1314,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I87,1.1314,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E88,1.0752,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I88,1.0752,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E89,1.1566,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I89,1.1566,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E90,1.156,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I90,1.156,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E91,1.1349,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I91,1.1349,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E92,1.1539,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I92,1.1539,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E93,1.1477,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I93,1.1477,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E94,1.1799,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I94,1.1799,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E95,1.1314,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I95,1.1314,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E96,1.0752,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I96,1.0752,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E97,1.14,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I97,1.14,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E98,1.051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I98,1.051,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E99,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I99,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E100,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I100,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E101,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I101,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E102,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I102,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E103,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I103,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E104,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I104,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E105,1.14,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I105,1.14,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E106,1.051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I106,1.051,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E107,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I107,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E108,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I108,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E109,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I109,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E110,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I110,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E111,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I111,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E112,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I112,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E113,1.14,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I113,1.14,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E114,1.051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I114,1.051,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E115,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I115,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E116,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I116,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E117,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I117,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E118,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I118,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E119,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I119,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E120,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I120,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E121,1.14,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I121,1.14,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E122,1.051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I122,1.051,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E123,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I123,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E124,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I124,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E125,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I125,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E126,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I126,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E127,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I127,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E128,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I128,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E129,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I129,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E130,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I130,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E131,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I131,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E132,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I132,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E133,1.14,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I133,1.14,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E134,1.051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I134,1.051,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E135,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I135,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E136,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I136,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E137,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I137,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E138,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I138,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E139,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I139,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E140,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I140,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E141,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I141,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E142,1.14,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I142,1.14,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E143,1.051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I143,1.051,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E144,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I144,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E145,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I145,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E146,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I146,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E147,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I147,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E148,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I148,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E149,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I149,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E150,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I150,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E151,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I151,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E152,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I152,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E153,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I153,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E154,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I154,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E155,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I155,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E156,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I156,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E157,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I157,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E158,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I158,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E159,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I159,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E160,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I160,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E161,1.14,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I161,1.14,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E162,1.051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I162,1.051,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E163,1.1629,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I163,1.1629,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E164,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I164,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E165,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I165,1.1455,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E166,1.0273,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I166,1.0273,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E167,1.0549,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I167,1.0549,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E168,1.0612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I168,1.0612,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E169,1.1046,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I169,1.1046,0,1,yes
+"Fig. 1i, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,E170,1.1455,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,I170,1.1455,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG3,1.002869,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO3,1.002869,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG4,0.993,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO4,0.993,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG5,0.971425,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO5,0.971425,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG6,1.000298,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO6,1.000298,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG7,1.000298,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO7,1.000298,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG8,1.000298,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO8,1.000298,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG9,1.01168,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO9,1.01168,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG10,1.000298,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO10,1.000298,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG11,1.045146,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO11,1.045146,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG12,1.01085,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO12,0.913564,0.097286,1.106490624,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG13,1.08976,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO13,0.9738728,0.1158872,1.118996239,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG14,1.000115,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO14,1.007403,-0.007288,0.9927655566,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG15,1.051057,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO15,1.014369,0.036688,1.036168298,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG16,0.964632,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO16,1.038037,-0.073405,0.9292847943,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG17,0.978565,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO17,0.988565,-0.01,0.9898843273,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG18,0.998565,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO18,0.979412,0.019153,1.019555611,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG19,1.009856,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO19,1.0,0.009856,1.009856,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG20,3.4893,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO20,2.7893,0.7,1.250959022,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG21,3.5212,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO21,2.8212,0.7,1.248121367,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG22,3.4286,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO22,2.9286,0.5,1.170730042,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG23,3.316,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO23,3.316,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG24,3.318,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO24,3.318,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG25,3.3304,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO25,3.3304,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG26,3.2299,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO26,3.2299,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG27,3.0378,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO27,3.0378,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG28,2.9791,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO28,3.318,-0.3389,0.8978601567,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG29,3.0865,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO29,3.3304,-0.2439,0.9267655537,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG30,3.135,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO30,3.2299,-0.0949,0.9706182854,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG31,3.0717,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO31,3.0378,0.0339,1.011159392,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG32,2.9525,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO32,2.9525,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG33,3.0286,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO33,3.0286,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG34,2.958,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO34,3.318,-0.36,0.8915009042,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG35,2.9708,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO35,3.3304,-0.3596,0.892024982,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG36,2.9974,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO36,3.2299,-0.2325,0.9280163473,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG37,2.9457,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO37,3.0378,-0.0921,0.9696820067,no
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG38,2.9612,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO38,2.9612,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG39,2.9501,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO39,2.9501,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG40,2.8783,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO40,2.8783,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG41,2.733,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO41,2.733,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG42,2.7426,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO42,2.7426,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG43,2.6125,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO43,2.6125,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG44,2.5074,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO44,2.5074,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG45,2.5916,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO45,2.5916,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG46,2.6625,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO46,2.6625,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG47,2.6139,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO47,2.6139,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG48,2.6125,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO48,2.6125,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG49,2.5074,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO49,2.5074,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG50,2.5916,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO50,2.5916,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG51,2.6625,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO51,2.6625,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG52,2.6139,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO52,2.6139,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG53,2.3615,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO53,2.3615,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG54,2.5908,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO54,2.5908,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG55,2.4495,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO55,2.4495,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG56,2.3372,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO56,2.3372,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG57,2.3908,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO57,2.3908,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG58,2.3605,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO58,2.3605,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG59,2.3859,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO59,2.3859,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG60,2.3736,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO60,2.3736,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG61,2.1033,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO61,2.1033,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG62,2.137,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO62,2.137,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG63,2.1507,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO63,2.1507,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG64,2.203,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO64,2.203,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG65,2.1721,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO65,2.1721,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG66,2.0651,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO66,2.0651,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG67,2.0576,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO67,2.0576,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG68,2.1033,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO68,2.1033,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG69,2.137,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO69,2.137,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG70,2.1507,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO70,2.1507,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG71,2.203,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO71,2.203,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG72,2.1721,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO72,2.1721,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG73,2.0651,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO73,2.0651,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG74,2.1722,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO74,2.1722,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG75,2.1747,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO75,2.1747,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG76,2.166,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO76,2.166,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG77,2.0182,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO77,2.0182,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG78,2.1092,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO78,2.1092,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG79,2.036,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO79,2.036,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG80,1.7151,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO80,1.7151,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG81,1.6724,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO81,1.6724,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG82,1.6574,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO82,1.6574,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG83,1.6355,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO83,1.6355,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG84,1.5151,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO84,1.5151,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG85,1.5724,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO85,1.5724,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG86,1.5574,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO86,1.5574,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG87,1.5355,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO87,1.5355,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG88,1.4151,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO88,1.4151,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG89,1.4724,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO89,1.4724,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG90,1.5574,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO90,1.5574,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG91,1.4355,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO91,1.4355,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG92,1.332,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO92,1.332,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG93,1.3325,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO93,1.3325,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG94,1.371,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO94,1.371,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG95,1.2758,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO95,1.2758,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG96,1.3436,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO96,1.3436,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG97,1.28,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO97,1.28,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG98,1.3269,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO98,1.3269,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG99,1.2847,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO99,1.2847,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG100,1.3173,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO100,1.3173,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG101,1.3033,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO101,1.3033,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG102,1.2979,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO102,1.2979,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG103,1.3144,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO103,1.3144,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG104,1.3156,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO104,1.3156,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG105,1.3045,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO105,1.3045,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG106,1.3068,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO106,1.3068,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG107,1.2776,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO107,1.2776,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG108,1.2979,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO108,1.2979,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG109,1.2625,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO109,1.2625,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG110,1.2988,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO110,1.2988,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG111,1.2607,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO111,1.2607,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG112,1.3075,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO112,1.3075,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG113,1.2855,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO113,1.2855,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG114,1.2826,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO114,1.2826,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG115,1.31,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO115,1.31,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG116,1.3353,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO116,1.3353,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG117,1.3011,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO117,1.3011,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG118,1.2603,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO118,1.2603,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG119,1.2391,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO119,1.2391,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG120,1.2663,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO120,1.2663,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG121,1.2658,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO121,1.2658,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG122,1.2261,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO122,1.2261,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG123,1.2471,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO123,1.2471,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG124,1.2675,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO124,1.2675,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG125,1.2651,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO125,1.2651,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG126,1.2481,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO126,1.2481,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG127,1.2381,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO127,1.2381,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG128,1.2729,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO128,1.2729,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG129,1.2339,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO129,1.2339,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG130,1.234,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO130,1.234,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG131,1.2365,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO131,1.2365,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG132,1.2536,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO132,1.2536,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG133,1.2482,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO133,1.2482,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG134,1.2652,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO134,1.2652,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG135,1.2191,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO135,1.2191,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG136,1.2473,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO136,1.2473,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG137,1.1785,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO137,1.1785,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG138,1.2812,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO138,1.2812,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG139,1.2282,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO139,1.2282,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG140,1.2342,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO140,1.2342,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG141,1.2631,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO141,1.2631,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG142,1.2381,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO142,1.2381,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG143,1.2401,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO143,1.2401,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG144,1.1788,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO144,1.1788,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG145,1.179,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO145,1.179,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG146,1.2508,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO146,1.2508,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG147,1.1782,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO147,1.1782,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG148,1.2196,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO148,1.2196,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG149,1.2041,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO149,1.2041,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG150,1.1539,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO150,1.1539,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG151,1.2332,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO151,1.2332,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG152,1.2309,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO152,1.2309,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG153,1.209,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO153,1.209,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG154,1.2056,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO154,1.2056,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG155,1.2266,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO155,1.2266,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG156,1.2005,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO156,1.2005,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG157,1.1755,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO157,1.1755,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG158,1.1513,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO158,1.1513,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG159,1.2082,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO159,1.2082,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG160,1.2174,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO160,1.2174,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG161,1.1834,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO161,1.1834,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG162,1.2014,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO162,1.2014,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG163,1.2123,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO163,1.2123,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG164,1.1705,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO164,1.1705,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG165,1.1638,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO165,1.1638,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG166,1.169,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO166,1.169,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG167,1.1457,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO167,1.1457,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG168,1.198,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO168,1.198,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG169,1.1566,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO169,1.1566,0,1,yes
+"Fig. 1i, APPswe against APPswe + Ad-NCLX",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AG170,1.156,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_I,AO170,1.156,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E3,0.975144,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G3,0.923467,0.051677,1.055959769,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E4,0.986581,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G4,0.95405,0.032531,1.034097794,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E5,1.001068,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G5,0.965239,0.035829,1.037119304,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E6,1.071211,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G6,0.979412,0.091799,1.093728686,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E7,1.001068,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G7,1.048038,-0.04697,0.9551829228,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E8,1.001068,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G8,1.054006,-0.052938,0.9497744795,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E9,1.001068,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G9,1.000298,0.00077,1.000769771,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E10,0.975144,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G10,0.976336,-0.001192,0.9987791088,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E11,0.986581,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G11,0.987787,-0.001206,0.998779089,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E12,1.01678,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G12,0.982788,0.033992,1.034587317,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E13,1.009876,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G13,0.976336,0.03354,1.034352928,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E14,1.07252,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G14,0.987787,0.084733,1.085780639,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E15,1.002291,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G15,1.002291,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E16,1.019084,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G16,1.019084,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E17,1.00345,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G17,1.002291,0.001159,1.001156351,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E18,1.023491,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G18,1.019084,0.004407,1.004324472,no
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E19,1.8488,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G19,1.8488,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E20,1.95,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G20,1.95,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E21,1.9556,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G21,1.9556,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E22,1.8619,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G22,1.8619,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E23,1.9172,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G23,1.9172,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E24,1.9227,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G24,1.9227,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E25,2.3933,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G25,2.3933,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E26,2.4071,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G26,2.4071,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E27,2.4883,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G27,2.4883,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E28,2.4992,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G28,2.4992,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E29,2.5081,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G29,2.5081,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E30,2.5505,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G30,2.5505,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E31,2.5511,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G31,2.5511,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E32,2.5415,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G32,2.5415,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E33,2.5341,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G33,2.5341,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E34,2.5031,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G34,2.5031,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E35,2.5635,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G35,2.5635,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E36,2.5697,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G36,2.5697,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E37,2.5736,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G37,2.5736,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E38,2.5278,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G38,2.5278,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E39,2.558,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G39,2.558,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E40,2.4995,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G40,2.4995,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E41,2.5846,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G41,2.5846,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E42,2.5618,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G42,2.5618,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E43,2.4588,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G43,2.4588,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E44,2.4901,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G44,2.4901,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E45,2.5071,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G45,2.5071,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E46,2.4713,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G46,2.4713,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E47,2.4022,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G47,2.4022,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E48,2.4672,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G48,2.4672,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E49,2.3535,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G49,2.3535,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E50,2.393,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G50,2.393,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E51,2.364,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G51,2.364,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E52,2.3754,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G52,2.3754,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E53,2.3701,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G53,2.3701,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E54,2.2669,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G54,2.2669,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E55,2.2615,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G55,2.2615,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E56,2.2795,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G56,2.2795,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E57,2.3027,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G57,2.3027,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E58,2.2805,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G58,2.2805,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E59,2.2202,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G59,2.2202,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E60,2.2202,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G60,2.2202,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E61,2.1916,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G61,2.1916,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E62,2.1799,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G62,2.1799,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E63,2.1331,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G63,2.1331,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E64,2.0923,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G64,2.0923,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E65,2.0641,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G65,2.0641,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E66,2.0625,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G66,2.0625,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E67,2.0143,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G67,2.0143,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E68,1.9905,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G68,1.9905,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E69,1.9683,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G69,1.9683,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E70,1.9823,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G70,1.9823,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E71,1.9626,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G71,1.9626,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E72,1.9125,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G72,1.9125,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E73,1.9088,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G73,1.9088,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E74,1.9327,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G74,1.9327,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E75,1.9257,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G75,1.9257,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E76,1.9448,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G76,1.9448,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E77,1.8713,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G77,1.8713,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E78,1.8982,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G78,1.8982,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E79,1.9576,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G79,1.9576,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E80,1.8773,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G80,1.8773,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E81,1.8129,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G81,1.8129,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E82,1.808,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G82,1.808,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E83,1.8105,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G83,1.8105,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E84,1.798,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G84,1.798,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E85,1.812,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G85,1.812,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E86,1.8355,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G86,1.8355,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E87,1.7973,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G87,1.7973,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E88,1.8072,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G88,1.8072,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E89,1.7655,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G89,1.7655,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E90,1.7476,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G90,1.7476,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E91,1.7604,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G91,1.7604,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E92,1.749,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G92,1.749,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E93,1.713,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G93,1.713,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E94,1.6632,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G94,1.6632,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E95,1.7205,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G95,1.7205,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E96,1.6502,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G96,1.6502,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E97,1.6167,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G97,1.6167,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E98,1.5839,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G98,1.5839,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E99,1.5876,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G99,1.5876,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E100,1.5935,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G100,1.5935,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E101,1.5782,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G101,1.5782,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E102,1.5727,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G102,1.5727,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E103,1.5817,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G103,1.5817,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E104,1.6226,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G104,1.6226,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E105,1.5633,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G105,1.5633,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E106,1.4751,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G106,1.4751,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E107,1.4683,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G107,1.4683,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E108,1.4465,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G108,1.4465,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E109,1.4721,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G109,1.4721,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E110,1.4983,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G110,1.4983,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E111,1.4804,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G111,1.4804,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E112,1.5002,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G112,1.5002,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E113,1.4776,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G113,1.4776,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E114,1.4723,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G114,1.4723,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E115,1.4924,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G115,1.4924,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E116,1.4685,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G116,1.4685,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E117,1.4114,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G117,1.4114,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E118,1.4337,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G118,1.4337,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E119,1.4639,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G119,1.4639,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E120,1.5058,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G120,1.5058,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E121,1.4831,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G121,1.4831,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E122,1.4268,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G122,1.4268,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E123,1.4709,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G123,1.4709,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E124,1.4325,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G124,1.4325,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E125,1.4248,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G125,1.4248,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E126,1.4051,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G126,1.4051,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E127,1.3898,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G127,1.3898,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E128,1.3854,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G128,1.3854,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E129,1.3255,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G129,1.3255,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E130,1.3166,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G130,1.3166,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E131,1.366,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G131,1.366,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E132,1.3027,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G132,1.3027,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E133,1.351,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G133,1.351,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E134,1.3396,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G134,1.3396,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E135,1.3436,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G135,1.3436,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E136,1.359,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G136,1.359,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E137,1.3911,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G137,1.3911,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E138,1.3861,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G138,1.3861,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E139,1.3122,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G139,1.3122,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E140,1.3365,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G140,1.3365,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E141,1.3199,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G141,1.3199,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E142,1.3344,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G142,1.3344,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E143,1.3403,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G143,1.3403,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E144,1.2717,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G144,1.2717,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E145,1.3318,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G145,1.3318,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E146,1.299,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G146,1.299,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E147,1.2237,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G147,1.2237,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E148,1.2802,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G148,1.2802,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E149,1.3358,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G149,1.3358,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E150,1.3213,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G150,1.3213,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E151,1.2794,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G151,1.2794,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E152,1.2722,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G152,1.2722,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E153,1.289,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G153,1.289,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E154,1.2833,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G154,1.2833,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E155,1.3187,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G155,1.3187,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E156,1.2908,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G156,1.2908,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E157,1.3028,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G157,1.3028,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E158,1.3437,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G158,1.3437,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E159,1.3232,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G159,1.3232,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E160,1.3312,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G160,1.3312,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E161,1.298,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G161,1.298,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E162,1.3583,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G162,1.3583,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E163,1.3526,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G163,1.3526,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E164,1.331,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G164,1.331,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E165,1.3698,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G165,1.3698,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E166,1.3283,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G166,1.3283,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E167,1.3669,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G167,1.3669,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E168,1.3384,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G168,1.3384,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E169,1.3276,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G169,1.3276,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E170,1.3256,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G170,1.3256,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E171,1.3686,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G171,1.3686,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E172,1.2901,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G172,1.2901,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E173,1.3461,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G173,1.3461,0,1,yes
+"Fig. 1f, two control recordings",41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,E174,1.3378,41467_2019_11813_MOESM4_ESM.xlsx,Figure 1_F,G174,1.3378,0,1,yes

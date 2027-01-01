@@ -1,0 +1,9 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Fig. 2c, fresh 0.6 mM against supernatant 2 mM",41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,B5,5.76527,41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,F6,5.76527,0,1,yes
+"Fig. 2c, fresh 0.6 mM against supernatant 2 mM",41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,C5,4.76072,41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,G6,4.76072,0,1,yes
+"Fig. 2c, fresh 0.6 mM against supernatant 2 mM",41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,D5,5.15973,41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,H6,5.15973,0,1,yes
+"Fig. 2c, fresh 0.6 mM against supernatant 2 mM",41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,E5,5.47463,41586_2023_6299_MOESM6_ESM.xlsx,Figure 2c,I6,5.47463,0,1,yes
+"Extended Data Fig. 3m, the same comparison",41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,B6,1.05455,41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,F7,1.05455,0,1,yes
+"Extended Data Fig. 3m, the same comparison",41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,C6,1.42904,41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,G7,1.42904,0,1,yes
+"Extended Data Fig. 3m, the same comparison",41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,D6,1.29097,41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,H7,1.29097,0,1,yes
+"Extended Data Fig. 3m, the same comparison",41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,E6,1.75924,41586_2023_6299_MOESM11_ESM.xlsx,Extended Data Figure 3m,I7,1.75924,0,1,yes

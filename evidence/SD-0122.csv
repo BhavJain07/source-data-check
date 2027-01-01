@@ -1,0 +1,65 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,S5,18.18182,elife-50333-fig2-data1.xlsx,Sheet1,L14,18.18182,0,1,yes
+"WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,S6,38.29787,elife-50333-fig2-data1.xlsx,Sheet1,L15,38.29787,0,1,yes
+"WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,S7,41.66667,elife-50333-fig2-data1.xlsx,Sheet1,L16,41.66667,0,1,yes
+"WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,S8,21.42857,elife-50333-fig2-data1.xlsx,Sheet1,L17,21.42857,0,1,yes
+"WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,S9,17.85714,elife-50333-fig2-data1.xlsx,Sheet1,L18,17.85714,0,1,yes
+"WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,S10,13.33333,elife-50333-fig2-data1.xlsx,Sheet1,L19,13.33333,0,1,yes
+"WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,S11,13.23529,elife-50333-fig2-data1.xlsx,Sheet1,L20,13.23529,0,1,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T5,38.29787,elife-50333-fig2-data1.xlsx,Sheet1,M14,38.29787,0,1,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T6,66.66667,elife-50333-fig2-data1.xlsx,Sheet1,M15,66.66667,0,1,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T7,50.0,elife-50333-fig2-data1.xlsx,Sheet1,M16,50.0,0,1,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T8,81.81818,elife-50333-fig2-data1.xlsx,Sheet1,M17,51.81818,30,1.578947389,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T9,35.115,elife-50333-fig2-data1.xlsx,Sheet1,M18,25.115,10,1.398168425,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T10,50.45556,elife-50333-fig2-data1.xlsx,Sheet1,M19,50.45556,0,1,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T11,121.2121,elife-50333-fig2-data1.xlsx,Sheet1,M20,121.2121,0,1,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T12,44.48276,elife-50333-fig2-data1.xlsx,Sheet1,M21,44.48276,0,1,yes
+"M146V/WT, 6 weeks minus 5 weeks: 0, 0, 0, 30, 10, 0, 0, 0, 0",elife-50333-fig3-data1.xlsx,Sheet1,T13,91.81818,elife-50333-fig2-data1.xlsx,Sheet1,M22,91.81818,0,1,yes
+"APPswe/WT, 6 weeks minus 5 weeks: 30, -1, 50, 0, 0, -10, -10",elife-50333-fig3-data1.xlsx,Sheet1,U5,56.66667,elife-50333-fig2-data1.xlsx,Sheet1,N14,26.66667,30,2.124999859,yes
+"APPswe/WT, 6 weeks minus 5 weeks: 30, -1, 50, 0, 0, -10, -10",elife-50333-fig3-data1.xlsx,Sheet1,U6,34.0,elife-50333-fig2-data1.xlsx,Sheet1,N15,35.0,-1,0.9714285714,yes
+"APPswe/WT, 6 weeks minus 5 weeks: 30, -1, 50, 0, 0, -10, -10",elife-50333-fig3-data1.xlsx,Sheet1,U7,78.77778,elife-50333-fig2-data1.xlsx,Sheet1,N16,28.77778,50,2.737451603,yes
+"APPswe/WT, 6 weeks minus 5 weeks: 30, -1, 50, 0, 0, -10, -10",elife-50333-fig3-data1.xlsx,Sheet1,U8,41.66667,elife-50333-fig2-data1.xlsx,Sheet1,N17,41.66667,0,1,yes
+"APPswe/WT, 6 weeks minus 5 weeks: 30, -1, 50, 0, 0, -10, -10",elife-50333-fig3-data1.xlsx,Sheet1,U9,38.6,elife-50333-fig2-data1.xlsx,Sheet1,N18,38.6,0,1,yes
+"APPswe/WT, 6 weeks minus 5 weeks: 30, -1, 50, 0, 0, -10, -10",elife-50333-fig3-data1.xlsx,Sheet1,U10,42.0,elife-50333-fig2-data1.xlsx,Sheet1,N19,52.0,-10,0.8076923077,yes
+"APPswe/WT, 6 weeks minus 5 weeks: 30, -1, 50, 0, 0, -10, -10",elife-50333-fig3-data1.xlsx,Sheet1,U11,92.0,elife-50333-fig2-data1.xlsx,Sheet1,N20,102.0,-10,0.9019607843,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M5,75.92174,elife-50333-fig2-data1.xlsx,Sheet1,N5,75.92174,0,1,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M6,73.0,elife-50333-fig2-data1.xlsx,Sheet1,N6,83.0,-10,0.8795180723,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M7,22.40714,elife-50333-fig2-data1.xlsx,Sheet1,N7,32.40714,-10,0.6914260253,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M8,36.14286,elife-50333-fig2-data1.xlsx,Sheet1,N8,36.14286,0,1,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M9,41.375,elife-50333-fig2-data1.xlsx,Sheet1,N9,61.375,-20,0.6741344196,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M10,63.91667,elife-50333-fig2-data1.xlsx,Sheet1,N10,73.91667,-10,0.8647125202,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M11,44.33333,elife-50333-fig2-data1.xlsx,Sheet1,N11,44.33333,0,1,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M12,49.6,elife-50333-fig2-data1.xlsx,Sheet1,N12,59.6,-10,0.8322147651,yes
+"APPswe/WT, 4 weeks minus 5 weeks: 0, -10, -10, 0, -20, -10, 0, -10, 0",elife-50333-fig3-data1.xlsx,Sheet1,M13,60.85714,elife-50333-fig2-data1.xlsx,Sheet1,N13,60.85714,0,1,yes
+"Potassium, WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,P5,93.90909,elife-50333-fig2-data1.xlsx,Sheet1,I13,93.90909,0,1,yes
+"Potassium, WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,P6,103.2277,elife-50333-fig2-data1.xlsx,Sheet1,I14,103.2277,0,1,yes
+"Potassium, WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,P7,152.0833,elife-50333-fig2-data1.xlsx,Sheet1,I15,152.133,-0.0497,0.9996733122,no
+"Potassium, WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,P8,136.0714,elife-50333-fig2-data1.xlsx,Sheet1,I16,136.1,-0.0286,0.9997898604,no
+"Potassium, WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,P9,125.7143,elife-50333-fig2-data1.xlsx,Sheet1,I17,125.7143,0,1,yes
+"Potassium, WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,P10,22.33333,elife-50333-fig2-data1.xlsx,Sheet1,I18,22.33333,0,1,yes
+"Potassium, WT/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,P11,121.5882,elife-50333-fig2-data1.xlsx,Sheet1,I19,121.5882,0,1,yes
+"The same, to within 0.05",elife-50333-fig3-data1.xlsx,Sheet1,P5,93.90909,elife-50333-fig2-data1.xlsx,Sheet1,I13,93.90909,0,1,yes
+"The same, to within 0.05",elife-50333-fig3-data1.xlsx,Sheet1,P6,103.2277,elife-50333-fig2-data1.xlsx,Sheet1,I14,103.2277,0,1,yes
+"The same, to within 0.05",elife-50333-fig3-data1.xlsx,Sheet1,P7,152.0833,elife-50333-fig2-data1.xlsx,Sheet1,I15,152.133,-0.0497,0.9996733122,yes
+"The same, to within 0.05",elife-50333-fig3-data1.xlsx,Sheet1,P8,136.0714,elife-50333-fig2-data1.xlsx,Sheet1,I16,136.1,-0.0286,0.9997898604,yes
+"The same, to within 0.05",elife-50333-fig3-data1.xlsx,Sheet1,P9,125.7143,elife-50333-fig2-data1.xlsx,Sheet1,I17,125.7143,0,1,yes
+"The same, to within 0.05",elife-50333-fig3-data1.xlsx,Sheet1,P10,22.33333,elife-50333-fig2-data1.xlsx,Sheet1,I18,22.33333,0,1,yes
+"The same, to within 0.05",elife-50333-fig3-data1.xlsx,Sheet1,P11,121.5882,elife-50333-fig2-data1.xlsx,Sheet1,I19,121.5882,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q5,102.1277,elife-50333-fig2-data1.xlsx,Sheet1,J13,102.1277,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q6,120.0,elife-50333-fig2-data1.xlsx,Sheet1,J14,120.0,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q7,96.66667,elife-50333-fig2-data1.xlsx,Sheet1,J15,96.66667,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q8,54.54545,elife-50333-fig2-data1.xlsx,Sheet1,J16,54.54545,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q9,55.0,elife-50333-fig2-data1.xlsx,Sheet1,J17,55.0,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q10,216.6667,elife-50333-fig2-data1.xlsx,Sheet1,J18,196.6667,20,1.101694898,no
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q11,151.5152,elife-50333-fig2-data1.xlsx,Sheet1,J19,151.5152,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q12,51.72414,elife-50333-fig2-data1.xlsx,Sheet1,J20,51.72414,0,1,yes
+"Potassium, M146V/WT, 6 weeks against 5 weeks",elife-50333-fig3-data1.xlsx,Sheet1,Q13,109.0909,elife-50333-fig2-data1.xlsx,Sheet1,J21,109.1,-0.0091,0.9999165903,no
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q5,102.1277,elife-50333-fig2-data1.xlsx,Sheet1,J13,102.1277,0,1,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q6,120.0,elife-50333-fig2-data1.xlsx,Sheet1,J14,120.0,0,1,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q7,96.66667,elife-50333-fig2-data1.xlsx,Sheet1,J15,96.66667,0,1,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q8,54.54545,elife-50333-fig2-data1.xlsx,Sheet1,J16,54.54545,0,1,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q9,55.0,elife-50333-fig2-data1.xlsx,Sheet1,J17,55.0,0,1,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q10,216.6667,elife-50333-fig2-data1.xlsx,Sheet1,J18,196.6667,20,1.101694898,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q11,151.5152,elife-50333-fig2-data1.xlsx,Sheet1,J19,151.5152,0,1,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q12,51.72414,elife-50333-fig2-data1.xlsx,Sheet1,J20,51.72414,0,1,yes
+"The same, 6 weeks minus 5 weeks: 20 for the sixth cell, otherwise 0 to within 0.01",elife-50333-fig3-data1.xlsx,Sheet1,Q13,109.0909,elife-50333-fig2-data1.xlsx,Sheet1,J21,109.1,-0.0091,0.9999165903,yes

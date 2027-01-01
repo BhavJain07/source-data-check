@@ -1,0 +1,21 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Crypts, 3.5 months + rapamycin against 12 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,C76,70.21,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,C20,70.21,0,1,yes
+"Crypts, 3.5 months + rapamycin against 12 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,D76,67.4,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,D20,67.4,0,1,yes
+"Crypts, 3.5 months + rapamycin against 12 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,E76,65.47,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,E20,65.47,0,1,yes
+"Crypts, 3.5 months + rapamycin against 12 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,F76,84.19,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,F20,84.19,0,1,yes
+"Crypts, 3.5 months + rapamycin against 12 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,G76,50.14,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,G20,50.14,0,1,yes
+"Crypts, 17.5 months minus 7 months: -10, -30, -30, -20",41467_2019_13911_MOESM4_ESM.xlsx,Fig 6,D42,48.42833333,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,D26,58.4283333,-9.99999997,0.8288501587,yes
+"Crypts, 17.5 months minus 7 months: -10, -30, -30, -20",41467_2019_13911_MOESM4_ESM.xlsx,Fig 6,E42,49.97166667,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,E26,79.9716667,-30.00000003,0.6248671402,yes
+"Crypts, 17.5 months minus 7 months: -10, -30, -30, -20",41467_2019_13911_MOESM4_ESM.xlsx,Fig 6,F42,41.0075,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,F26,71.0075,-30,0.577509418,yes
+"Crypts, 17.5 months minus 7 months: -10, -30, -30, -20",41467_2019_13911_MOESM4_ESM.xlsx,Fig 6,G42,44.98,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,G26,64.98,-20,0.6922129886,yes
+"Villi, 17.5 months against 16 months, to four decimals",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,C4,338.4587,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,E7,338.4586957,4.300000001e-06,1.000000013,yes
+"Villi, 17.5 months against 16 months, to four decimals",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,D4,322.8079,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,F7,322.8079167,-1.67e-05,0.9999999483,yes
+"Villi, 17.5 months against 16 months, to four decimals",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,E4,329.1918,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,G7,329.1918182,-1.82e-05,0.9999999447,yes
+"Villi, 3.5 months against 2 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,C3,427.772,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,C4,427.772,0,1,yes
+"Villi, 3.5 months against 2 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,D3,451.8566667,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,D4,451.8566667,0,1,yes
+"Villi, 3.5 months against 2 months",41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,E3,428.355,41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 1,E4,428.355,0,1,yes
+"Crypts, 5 months Tsc1f/f minus 17.5 months + rapamycin: 30, 10, (no), 10, 30",41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,C24,85.41789,41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,C77,55.41789,30,1.541341433,yes
+"Crypts, 5 months Tsc1f/f minus 17.5 months + rapamycin: 30, 10, (no), 10, 30",41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,D24,62.6905,41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,D77,52.6905,10,1.189787533,yes
+"Crypts, 5 months Tsc1f/f minus 17.5 months + rapamycin: 30, 10, (no), 10, 30",41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,E24,53.68625,41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,E77,59.84444,-6.15819,0.8970967061,no
+"Crypts, 5 months Tsc1f/f minus 17.5 months + rapamycin: 30, 10, (no), 10, 30",41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,F24,71.28714,41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,F77,61.28714,10,1.163166367,yes
+"Crypts, 5 months Tsc1f/f minus 17.5 months + rapamycin: 30, 10, (no), 10, 30",41467_2019_13911_MOESM4_ESM.xlsx,Supplement Fig 3,G24,88.11421,41467_2019_13911_MOESM4_ESM.xlsx,Fig 1,G77,58.11421,30,1.516224861,yes

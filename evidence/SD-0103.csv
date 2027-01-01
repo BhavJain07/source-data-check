@@ -1,0 +1,41 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J5,0.57,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE5,0.57,0,1,yes
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J6,0.81,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE6,0.663,0.147,1.221719457,no
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J7,0.588,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE7,0.588,0,1,yes
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J8,0.78,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE8,0.78,0,1,yes
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J9,0.755,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE9,0.755,0,1,yes
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J10,0.76,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE10,0.76,0,1,yes
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J11,0.812,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE11,0.517,0.295,1.570599613,no
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J12,0.55,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE12,0.55,0,1,yes
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J13,0.652,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE13,0.378,0.274,1.724867725,no
+"Ablation alone against ablation + anti-PD-1, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J14,0.48,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE14,0.48,0,1,yes
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD5,0.48,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE14,0.48,0,1,yes
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD6,0.57,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE5,0.57,0,1,yes
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD7,0.622,,,,,,,no
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD8,0.588,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE7,0.588,0,1,yes
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD9,0.78,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE8,0.78,0,1,yes
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD10,0.563,,,,,,,no
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD11,0.589,,,,,,,no
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD12,0.773,,,,,,,no
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD13,0.55,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AE12,0.55,0,1,yes
+"Ablation + isotype against ablation + anti-PD-1, any order",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD14,0.652,,,,,,,no
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I32,8.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB32,8.0,0,1,yes
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I33,0.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB33,0.0,0,,yes
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I34,15.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB34,15.0,0,1,yes
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I35,21.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB35,25.0,-4,0.84,no
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I36,14.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB36,14.0,0,1,yes
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I37,9.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB37,9.0,0,1,yes
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I38,0.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB38,6.0,-6,0,no
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I39,5.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB39,5.0,0,1,yes
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I40,29.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB40,29.0,0,1,yes
+"CT26 nodules, untreated against isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,I41,31.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AB41,18.0,13,1.722222222,no
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J32,45.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD32,45.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J33,36.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD33,36.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J34,63.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD34,63.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J35,52.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD35,52.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J36,23.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD36,23.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J37,68.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD37,45.0,23,1.511111111,no
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J38,44.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD38,44.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J39,38.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD39,38.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J40,59.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD40,59.0,0,1,yes
+"CT26 nodules, ablation alone against ablation + isotype, same rows",41467_2019_13204_MOESM4_ESM.xlsx,Figure2,J41,61.0,41467_2019_13204_MOESM4_ESM.xlsx,Figure2,AD41,38.0,23,1.605263158,no

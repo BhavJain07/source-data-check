@@ -1,0 +1,72 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,J5,78.82353,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,B6,78.82353,0,1,yes
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,K5,125.6154,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,C6,125.6154,0,1,yes
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,L5,142.0,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,D6,142.0,0,1,yes
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,M5,92.90909,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,E6,92.90909,0,1,yes
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,N5,93.7,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,F6,93.7,0,1,yes
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,O5,97.24,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,G6,97.24,0,1,yes
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,P5,64.11111,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,H6,64.11111,0,1,yes
+"dsRNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,Q5,84.8,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,I6,84.8,0,1,yes
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,I7,78.82353,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,B6,78.82353,0,1,yes
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,J7,125.6154,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,C6,125.6154,0,1,yes
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,K7,142.0,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,D6,142.0,0,1,yes
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,L7,92.90909,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,E6,92.90909,0,1,yes
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,M7,192.7,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,F6,93.7,99,2.056563501,no
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,N7,97.24,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,G6,97.24,0,1,yes
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,O7,64.11111,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,H6,64.11111,0,1,yes
+"Murine, dsDNA against dsRNA",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,P7,74.11111,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,I6,84.8,-10.68889,0.8739517689,no
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,R5,44.8,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,B7,44.8,0,1,yes
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,S5,39.0,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,C7,39.0,0,1,yes
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,T5,85.625,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,D7,45.625,40,1.876712329,no
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,U5,86.57143,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,E7,86.57143,0,1,yes
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,V5,146.525,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,F7,46.525,100,3.149382053,no
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,W5,145.111,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,G7,45.111,100,3.216754228,no
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,X5,48.625,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,H7,48.625,0,1,yes
+"dsDNA, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,Y5,78.82353,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,I7,78.82353,0,1,yes
+"Untreated, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,B5,11.64516,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,C5,11.64516,0,1,yes
+"Untreated, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,C5,21.51613,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,D5,21.51613,0,1,yes
+"Untreated, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,D5,15.75,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,E5,15.75,0,1,yes
+"Untreated, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,E5,23.66667,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,F5,23.66667,0,1,yes
+"Untreated, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,F5,22.0,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,G5,22.0,0,1,yes
+"Untreated, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,G5,21.69697,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,H5,21.69697,0,1,yes
+"Untreated, human against murine",41467_2021_24632_MOESM4_ESM.xlsx,Supp 3,H5,21.77273,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,I5,21.77273,0,1,yes
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,B5,21.77273,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,I5,21.77273,0,1,yes
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,C5,11.64516,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,J5,11.64516,0,1,yes
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,D5,21.51613,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,K5,21.51613,0,1,yes
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,E5,15.75,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,L5,15.75,0,1,yes
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,F5,23.66667,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,M5,23.66667,0,1,yes
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,G5,22.0,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,N5,20.2,1.8,1.089108911,no
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,H5,21.69697,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,O5,21.69697,0,1,yes
+"Untreated murine, first eight against eighth to fifteenth",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,I5,21.77273,41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,P5,22.76471,-0.99198,0.956424659,no
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,AX6,57.71429,,,,,,,no
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,AY6,56.8333,,,,,,,no
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,AZ6,35.46154,,,,,,,no
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BA6,51.42857,,,,,,,no
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BB6,44.71429,,,,,,,no
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BC6,57.71429,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BD6,56.8333,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BE6,35.46154,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BF6,51.42857,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BG6,44.71429,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BH6,57.71429,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BI6,56.8333,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BJ6,35.46154,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BK6,51.42857,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BL6,44.71429,,,,,,,yes
+"THP-1 monocytes, dsRNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BM6,44.71429,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,AX7,65.27273,,,,,,,no
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,AY7,50.44444,,,,,,,no
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,AZ7,64.9,,,,,,,no
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BA7,68.09091,,,,,,,no
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BB7,55.15,,,,,,,no
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BC7,65.27273,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BD7,50.44444,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BE7,64.9,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BF7,68.09091,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BG7,55.15,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BH7,65.27273,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BI7,50.44444,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BJ7,64.9,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BK7,68.09091,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BL7,55.15,,,,,,,yes
+"THP-1 monocytes, dsDNA: readings that repeat an earlier one",41467_2021_24632_MOESM4_ESM.xlsx,Figure 2,BM7,55.15,,,,,,,yes

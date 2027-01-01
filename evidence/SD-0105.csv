@@ -1,0 +1,21 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G102,2.0541,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D109,0.9545,1.0996,2.152016763,no
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G103,1.664,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D110,1.664,0,1,yes
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G104,1.8986,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D111,0.8986,1,2.112842199,no
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G105,1.6566,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D112,1.6566,0,1,yes
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G106,1.4542,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D113,1.4542,0,1,yes
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G107,1.8996,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D114,0.8996,1,2.111605158,no
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G108,1.4246,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D115,1.4246,0,1,yes
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G109,2.2281,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D116,1.5086,0.7195,1.476932255,no
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G110,1.8245,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D117,1.8245,0,1,yes
+Identical readings,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G111,1.9246,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D118,0.9246,1,2.081548778,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G102,2.0541,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D109,0.9545,1.0996,2.152016763,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G103,1.664,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D110,1.664,0,1,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G104,1.8986,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D111,0.8986,1,2.112842199,yes
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G105,1.6566,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D112,1.6566,0,1,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G106,1.4542,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D113,1.4542,0,1,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G107,1.8996,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D114,0.8996,1,2.111605158,yes
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G108,1.4246,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D115,1.4246,0,1,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G109,2.2281,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D116,1.5086,0.7195,1.476932255,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G110,1.8245,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D117,1.8245,0,1,no
+Readings lower by exactly 1,42255_2023_912_MOESM23_ESM.xlsx,Statistical source data,G111,1.9246,42255_2023_912_MOESM8_ESM.xlsx,Statistical source data,D118,0.9246,1,2.081548778,yes

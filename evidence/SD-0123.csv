@@ -1,0 +1,97 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J21,108.65,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F254,49.5,59.15,2.194949495,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K21,123.07,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G254,63.92,59.15,1.925375469,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L21,117.45,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H254,58.3,59.15,2.01457976,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M21,139.82,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I254,80.67,59.15,1.733234164,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J22,102.33,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F255,43.18,59.15,2.369847151,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K22,119.64,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G255,60.49,59.15,1.977847578,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L22,104.58,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H255,45.43,59.15,2.302003082,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M22,132.89,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I255,73.74,59.15,1.802142663,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J23,98.29,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F256,39.14,59.15,2.511241696,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K23,111.89,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G256,52.74,59.15,2.121539628,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L23,118.65,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H256,59.5,59.15,1.994117647,yes
+Phase 1: difference 59.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M23,127.56,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I256,68.41,59.15,1.864639673,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J24,61.66,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F257,17.66,44,3.491506229,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K24,57.18,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G257,13.18,44,4.338391502,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L24,73.65,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H257,29.65,44,2.483979764,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M24,67.34,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I257,23.34,44,2.885175664,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J25,78.93,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F258,34.93,44,2.259662182,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K25,68.96,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G258,24.96,44,2.762820513,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L25,73.89,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H258,29.89,44,2.472064236,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M25,69.79,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I258,25.79,44,2.706087631,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J26,69.24,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F259,25.24,44,2.743264659,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K26,76.55,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G259,32.55,44,2.351766513,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L26,79.23,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H259,35.23,44,2.248935566,yes
+Phase 2: difference 44.00,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M26,78.32,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I259,34.32,44,2.282051282,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J27,169.9,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F260,81.11,88.79,2.094686229,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K27,227.26,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G260,138.47,88.79,1.641221925,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L27,189.65,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H260,100.86,88.79,1.880329169,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M27,187.53,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I260,98.74,88.79,1.899230302,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J28,163.36,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F261,74.57,88.79,2.190693308,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K28,201.57,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G261,112.78,88.79,1.78728498,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L28,179.37,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H261,90.58,88.79,1.980238463,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M28,167.59,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I261,78.8,88.79,2.12677665,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J29,145.48,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F262,56.69,88.79,2.566237432,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K29,189.56,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G262,100.77,88.79,1.881115411,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L29,165.76,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H262,76.97,88.79,2.153566325,yes
+Phase 3: difference 88.79,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M29,179.89,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I262,91.1,88.79,1.974643249,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J30,45.9,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F263,15.75,30.15,2.914285714,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K30,50.3,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G263,20.15,30.15,2.496277916,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L30,53.92,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H263,23.77,30.15,2.268405553,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M30,40.2,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I263,10.05,30.15,4,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J31,47.3,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F264,17.15,30.15,2.758017493,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K31,45.33,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G264,15.18,30.15,2.986166008,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L31,48.49,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H264,18.34,30.15,2.643947655,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M31,42.3,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I264,12.15,30.15,3.481481481,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,J32,46.9,41467_2022_32505_MOESM4_ESM.xlsx,figure5,F265,16.75,30.15,2.8,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,K32,45.3,41467_2022_32505_MOESM4_ESM.xlsx,figure5,G265,15.15,30.15,2.99009901,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,L32,46.22,41467_2022_32505_MOESM4_ESM.xlsx,figure5,H265,16.07,30.15,2.87616677,yes
+Phase 4: difference 30.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,M32,42.8,41467_2022_32505_MOESM4_ESM.xlsx,figure5,I265,12.65,30.15,3.383399209,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,B263,19.36,41467_2022_32505_MOESM4_ESM.xlsx,figure5,B67,19.36,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,C263,23.75,41467_2022_32505_MOESM4_ESM.xlsx,figure5,C67,23.75,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,D263,22.36,41467_2022_32505_MOESM4_ESM.xlsx,figure5,D67,22.36,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,E263,21.62,41467_2022_32505_MOESM4_ESM.xlsx,figure5,E67,21.62,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,B264,19.92,41467_2022_32505_MOESM4_ESM.xlsx,figure5,B68,19.92,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,C264,18.75,41467_2022_32505_MOESM4_ESM.xlsx,figure5,C68,18.75,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,D264,21.91,41467_2022_32505_MOESM4_ESM.xlsx,figure5,D68,21.91,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,E264,21.72,41467_2022_32505_MOESM4_ESM.xlsx,figure5,E68,21.72,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,B265,19.32,41467_2022_32505_MOESM4_ESM.xlsx,figure5,B69,19.32,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,C265,21.96,41467_2022_32505_MOESM4_ESM.xlsx,figure5,C69,21.96,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,D265,19.66,41467_2022_32505_MOESM4_ESM.xlsx,figure5,D69,19.66,0,1,yes
+"Last 12 readings of the DSS arm, Fig. 5l against Fig. 5b",41467_2022_32505_MOESM4_ESM.xlsx,figure5,E265,18.27,41467_2022_32505_MOESM4_ESM.xlsx,figure5,E69,18.27,0,1,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F24,145.88,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B24,125.3,20.58,1.16424581,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G24,124.31,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C24,103.73,20.58,1.198399692,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H24,147.72,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D24,127.14,20.58,1.161868806,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I24,141.94,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E24,121.36,20.58,1.169578115,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F25,144.84,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B25,124.26,20.58,1.165620473,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G25,160.53,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C25,139.95,20.58,1.147052519,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H25,133.89,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D25,113.31,20.58,1.181625629,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I25,144.33,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E25,123.75,20.58,1.16630303,yes
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F26,175.1,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B26,144.52,30.58,1.211597011,no
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G26,166.98,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C26,126.4,40.58,1.321044304,no
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H26,153.89,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D26,153.31,0.58,1.003783184,no
+"Fig. 4b, mannose minus untreated, phase 2: 20.58",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I26,162.7,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E26,122.12,40.58,1.332296102,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F27,428.37,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B27,369.58,58.79,1.159072461,yes
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G27,407.32,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C27,348.53,58.79,1.168679884,yes
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H27,421.53,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D27,362.74,58.79,1.162072007,yes
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I27,460.92,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E27,402.13,58.79,1.146196504,yes
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F28,425.77,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B28,356.98,68.79,1.192699871,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G28,428.18,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C28,369.32,58.86,1.159373985,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H28,433.78,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D28,384.92,48.86,1.126935467,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I28,403.43,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E28,334.26,69.17,1.206934721,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F29,412.44,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B29,343.45,68.99,1.20087349,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G29,393.25,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C29,324.66,68.59,1.211267172,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H29,400.2,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D29,361.41,38.79,1.107329626,no
+"Fig. 4b, mannose minus untreated, phase 3: 58.79",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I29,390.45,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E29,321.65,68.8,1.213897093,no
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F30,83.64,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B30,80.3,3.34,1.041594022,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G30,71.99,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C30,68.65,3.34,1.048652586,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H30,80.21,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D30,76.87,3.34,1.04344998,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I30,70.55,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E30,67.21,3.34,1.049694986,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F31,81.65,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B31,78.31,3.34,1.042651002,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G31,73.04,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C31,69.7,3.34,1.047919656,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H31,76.13,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D31,72.79,3.34,1.045885424,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I31,76.54,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E31,73.2,3.34,1.045628415,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,F32,80.24,41467_2022_32505_MOESM4_ESM.xlsx,figure4,B32,76.9,3.34,1.04343303,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,G32,76.15,41467_2022_32505_MOESM4_ESM.xlsx,figure4,C32,72.81,3.34,1.04587282,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,H32,81.66,41467_2022_32505_MOESM4_ESM.xlsx,figure4,D32,78.32,3.34,1.042645557,yes
+"Fig. 4b, mannose minus untreated, phase 4: 3.34",41467_2022_32505_MOESM4_ESM.xlsx,figure4,I32,75.24,41467_2022_32505_MOESM4_ESM.xlsx,figure4,E32,71.9,3.34,1.046453408,yes

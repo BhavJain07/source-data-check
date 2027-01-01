@@ -1,0 +1,49 @@
+check,file A,sheet A,cell A,value A,file B,sheet B,cell B,value B,A minus B,A divided by B,match
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,R9,1.332145,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AH14,1.332145,0,1,yes
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,S9,1.21503,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AI14,1.21503,0,1,yes
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,T9,0.440032,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AJ14,0.440032,0,1,yes
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,U9,0.172164,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AK14,0.172164,0,1,yes
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,V9,0.200821,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AL14,0.200821,0,1,yes
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,W9,0.349988,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AM14,0.349988,0,1,yes
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,X9,0.115052,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AN14,0.115052,0,1,yes
+"TCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,Y9,0.286494,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AO14,0.286494,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,J9,0.036539,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,J14,0.036539,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,K9,0.240225,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,K14,0.240225,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,L9,2.934176,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,L14,2.934176,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,M9,0.661048,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,M14,0.661048,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,N9,1.043804,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,N14,1.043804,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,O9,5.096749,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,O14,5.096749,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,P9,0.263361,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,P14,0.263361,0,1,yes
+"TCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,Q9,0.315499,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,Q14,0.315499,0,1,yes
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,R10,0.202241,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AH16,0.202241,0,1,yes
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,S10,0.628867,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AI16,0.628867,0,1,yes
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,T10,0.105415,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AJ16,0.105415,0,1,yes
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,U10,0.466127,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AK16,0.028674,0.437453,16.25608565,no
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,V10,0.098939,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AL16,0.098939,0,1,yes
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,W10,0.303869,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AM16,0.303869,0,1,yes
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,X10,0.136656,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AN16,0.136656,0,1,yes
+"TCDCA, theabrownin (5c) against TUDCA group (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,Y10,0.129087,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AO16,0.129087,0,1,yes
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,J10,0.036992,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,J16,0.025037,0.011955,1.47749331,no
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,K10,0.013292,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,K16,0.013292,0,1,yes
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,L10,0.180489,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,L16,0.180489,0,1,yes
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,M10,0.03254,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,M16,0.03254,0,1,yes
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,N10,0.030483,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,N16,0.030483,0,1,yes
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,O10,0.146874,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,O16,0.146874,0,1,yes
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,P10,0.008351,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,P16,0.051296,-0.042945,0.1628002183,no
+"TCDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,Q10,0.036409,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,Q16,0.096003,-0.059594,0.3792485651,no
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,R15,0.616835,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,Z18,0.616835,0,1,yes
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,S15,0.045258,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AA18,0.045258,0,1,yes
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,T15,0.020858,,,,,,,no
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,U15,0.218771,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AC18,0.218771,0,1,yes
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,V15,0.416812,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AE18,0.416812,0,1,yes
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,W15,2.178416,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AF18,2.178416,0,1,yes
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,X15,1.588728,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,AG18,1.588728,0,1,yes
+"TUDCA, theabrownin (5c) against TCDCA group (7a), any order",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,Y15,0.757186,,,,,,,no
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,J15,0.019236,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,J18,0.085144,-0.065908,0.225923142,no
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,K15,0.006789,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,K18,0.172883,-0.166094,0.03926933244,no
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,L15,0.107511,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,L18,0.107511,0,1,yes
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,M15,0.052666,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,M18,0.020858,0.031808,2.524978426,no
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,N15,0.022085,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,N18,0.022085,0,1,yes
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,O15,0.164517,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,O18,0.164517,0,1,yes
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,P15,0.02851,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,P18,0.18823,-0.15972,0.1514636349,no
+"TUDCA, Pu-erh tea (5c) against theabrownin (7a)",41467_2019_12896_MOESM3_ESM.zip,Figure 5c,Q15,0.011203,41467_2019_12896_MOESM3_ESM.zip,Figure 7a,Q18,0.198236,-0.187033,0.05651344862,no

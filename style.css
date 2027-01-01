@@ -1,0 +1,20 @@
+:root{color-scheme:light dark;--bg:#fcfcfa;--fg:#1d2126;--mute:#565e68;--line:#d8dad6;--box:#f1f2ee;--link:#0b5394;--mark:#fff3cf}
+@media(prefers-color-scheme:dark){:root{--bg:#15181b;--fg:#e4e6e8;--mute:#a3abb4;--line:#363c42;--box:#1e2327;--link:#8fc0f2;--mark:#3b3419}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header>div,footer>div{max-width:52rem;margin:0 auto;padding:0 1.1rem}main.wide{max-width:76rem}
+header{border-bottom:1px solid var(--line)}header>div{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;padding-top:.8rem;padding-bottom:.8rem;align-items:baseline}
+header b a{color:var(--fg);text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;color:var(--mute);font-size:.9rem}footer>div{padding-top:1rem;padding-bottom:2rem}
+a{color:var(--link)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.75rem;line-height:1.25;margin:1.8rem 0 .6rem;text-wrap:balance}h2{font-size:1.2rem;margin:2rem 0 .4rem}
+p,ul,ol,dl{margin:.5rem 0 1rem}.mute{color:var(--mute)}.small{font-size:.9rem}
+.box{background:var(--box);border:1px solid var(--line);border-radius:6px;padding:.8rem 1.1rem;margin:1.2rem 0}.box h2{margin-top:.2rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto}.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font:.88em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}pre{background:var(--box);border:1px solid var(--line);border-radius:6px;padding:.7rem .9rem;overflow-x:auto}
+th button{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+th button::after{content:" \2195";color:var(--mute)}th[aria-sort=ascending] button::after{content:" \2191"}th[aria-sort=descending] button::after{content:" \2193"}
+.filters{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0}.filters label{display:flex;flex-direction:column;font-size:.85rem;color:var(--mute)}
+.filters input,.filters select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:.35rem .5rem;min-width:11rem}
+tr[hidden]{display:none}dt{font-weight:600}dd{margin:0 0 .6rem}
+@media print{header nav,.filters{display:none}}
