@@ -194,7 +194,7 @@
     "test": "Unpaired two-sided t tests: m.uPAR-m.28z against untransduced (0.032, then 0.53) and against h.19-m.28z (0.033, then 0.22)",
     "note": "The second pair of values leaves out the 18 curves. Leaving out only the 17 matching curves gives 0.68 and 0.41. Part of the rise comes from having fewer mice."
    },
-   "bearing": "Part of a main conclusion: the treatment improves glucose tolerance in old mice but not in young mice. Insulin and exercise data are separate. Fasting glucose in Fig. 5a is not: it is the time-0 row of the same table, and 14 of the 18 mice discussed here have the same time-0 reading in the young table.",
+   "bearing": "Part of a main conclusion: the treatment improves glucose tolerance in old mice but not in young mice. Insulin and exercise data are separate. Fasting glucose in Fig. 5a is not: it is the time-0 row of the same table. This is expected, because the mice were fasted before the glucose test. Of the 18 mice discussed here, 14 have the same time-0 reading in the young table.",
    "ordinary_explanations": "The two groups were treated at different ages, and the legends mention no shared animals.",
    "still_possible": "One repeat experiment entered under the wrong age. That would explain the equal curves, but not the readings that are 10 to 30 apart.",
    "corrections": {
@@ -219,7 +219,12 @@
    },
    "evidence_csv": "evidence/SD-0107.csv",
    "added": "2026-12-29",
-   "updates": [],
+   "updates": [
+    {
+     "date": "2027-01-01",
+     "text": "The page did not say that the match between Fig. 5a and the time-0 row of Fig. 5b is expected. It is, because the mice were fasted before the glucose test, and the page now says so."
+    }
+   ],
    "status_date": "2026-12-29",
    "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
@@ -2004,9 +2009,9 @@
    "use_in_article": "The published bars fit these rows.",
    "p_values": {
     "printed": "two stars (villus height, 3.5 against 17.5 months)",
-    "recomputed_from_sheet": "0.0002",
+    "recomputed_from_sheet": "0.0004 (two-sided), 0.0002 (one-sided)",
     "without_repeats": "",
-    "test": "One-sided t test with equal variances (0.0004 if two-sided). The legend names Student's t test without saying which.",
+    "test": "Student's t test with equal variances. The legend names only Student's t test; the Methods say that it was unpaired and two-tailed, so 0.0004 is the value to compare.",
     "note": "Both groups include readings that also stand under another age. A value without them was not computed."
    },
    "bearing": "A main conclusion: villi and crypts shrink with age and a drug helps. Absorption, blots and counts are separate.",
@@ -2047,7 +2052,12 @@
    },
    "evidence_csv": "evidence/SD-0104.csv",
    "added": "2026-12-29",
-   "updates": [],
+   "updates": [
+    {
+     "date": "2027-01-01",
+     "text": "The P value was described as one-sided, and the page said that the article does not say which t test was used. The Methods name an unpaired two-tailed t test. The page now gives the two-sided value, 0.0004, first."
+    }
+   ],
    "status_date": "2026-12-29",
    "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
@@ -2077,7 +2087,7 @@
    },
    "panels": "Figs. 4b, 5b and 5l",
    "shows": [
-    "Oxygen consumption is listed for four wells at 12 time points. All 48 readings for DSS plus bafilomycin A1 in Fig. 5l equal the readings for DSS alone in Fig. 4b minus one amount per phase of three time points: 59.15, 44.00, 88.79 and 30.15. The DSS arm of Fig. 5l itself is a different set; its last 12 readings equal those of the DSS arm in Fig. 5b. Constant steps also occur between two arms of Fig. 4b: the readings with mannose are the untreated readings plus 3.34 in phase 4 (12 of 12), and in part of phase 2 (plus 20.58, 8 of 12) and phase 3 (plus 58.79, 4 of 12)."
+    "Oxygen consumption is listed for four wells at 12 time points. All 48 readings for DSS plus bafilomycin A1 in Fig. 5l equal the readings for DSS alone in Fig. 4b minus one amount per phase of three time points: 59.15, 44.00, 88.79 and 30.15. The DSS arm of Fig. 5l itself is a different set; its last 12 readings equal those of the DSS arm in Fig. 5b. Constant steps also occur between two arms of Fig. 4b: the readings with mannose alone (without DSS) are the untreated readings plus 3.34 in phase 4 (12 of 12), and in part of phase 2 (plus 20.58, 8 of 12) and phase 3 (plus 58.79, 4 of 12)."
    ],
    "checks": [
     {
@@ -2184,7 +2194,7 @@
      ]
     },
     {
-     "label": "Fig. 4b, mannose minus untreated, phase 2: 20.58",
+     "label": "Fig. 4b, mannose alone (without DSS) minus untreated, phase 2: 20.58",
      "rel": "diff",
      "relation": "stated difference",
      "a": [
@@ -2205,7 +2215,7 @@
      ]
     },
     {
-     "label": "Fig. 4b, mannose minus untreated, phase 3: 58.79",
+     "label": "Fig. 4b, mannose alone (without DSS) minus untreated, phase 3: 58.79",
      "rel": "diff",
      "relation": "stated difference",
      "a": [
@@ -2226,7 +2236,7 @@
      ]
     },
     {
-     "label": "Fig. 4b, mannose minus untreated, phase 4: 3.34",
+     "label": "Fig. 4b, mannose alone (without DSS) minus untreated, phase 4: 3.34",
      "rel": "diff",
      "relation": "stated difference",
      "a": [
@@ -2286,7 +2296,12 @@
    },
    "evidence_csv": "evidence/SD-0123.csv",
    "added": "2026-12-29",
-   "updates": [],
+   "updates": [
+    {
+     "date": "2027-01-01",
+     "text": "In Fig. 4b, \"with mannose\" could be read as DSS with mannose. The sheet heading shows that these cells had mannose alone, without DSS. The wording was changed; the counts are the same."
+    }
+   ],
    "status_date": "2026-12-29",
    "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },
@@ -2448,7 +2463,7 @@
    "shows": [
     "One sheet lists comet-assay scores of 60 cells per condition. In NBS1-K388R cells without irradiation, two different siRNA conditions agree in 55 of 60 rows. In parental cells they agree in 50 of 60. One of these columns also equals a column of Fig. 3b, 60 of 60.",
     "In six other columns (two cell lines, two siRNAs, two times) the change from each cell to the one six rows below is the same number in all six columns, for all 48 steps from row 6 to row 59. The same steps are found in column H of Fig. 3b (K388R cells, 7 hours after irradiation), 48 of 48, and in 44 of 48 rows of column K of this sheet.",
-    "In Extended Data Fig. 9g two drug groups share all 12 tumour volumes at weeks 0.5 and 1. They are the same six volumes in both weeks, and the same six are also listed for stiripentol at week 1.5 and for the combination at week 0.5. In Extended Data Fig. 9h a control mouse and a drug-treated mouse share all 14 body weights after day 0. In five more pairs of mice in that model, 9 or 10 of 14 weights agree. For the combination group, 45 of 54 weights on days 3 to 27 are also those listed for a second tumour model, where the combination is irradiation and stiripentol. In that second model, 41 of 54 weights of the control group of one experiment are those of the stiripentol group of the other."
+    "In Extended Data Fig. 9g two drug groups share all 12 tumour volumes at weeks 0.5 and 1. They are the same six volumes in both weeks, and the same six are also listed for stiripentol at week 1.5 and for the combination at week 0.5. Extended Data Fig. 9h lists body weights relative to day 0 (1.0 for every mouse on that day), not in grams. There, a control mouse and a drug-treated mouse share all 14 relative weights after day 0. In five more pairs of mice in that model, 9 or 10 of 14 weights agree. For the combination group, 45 of 54 weights on days 3 to 27 are also those listed for a second tumour model, where the combination is irradiation and stiripentol. In that second model, 41 of 54 weights of the control group of one experiment are those of the stiripentol group of the other."
    ],
    "checks": [
     {
@@ -2628,7 +2643,7 @@
      ]
     },
     {
-     "label": "Body weights, a control mouse against a stiripentol mouse",
+     "label": "Relative body weights, a control mouse against a stiripentol mouse",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2706,7 +2721,7 @@
      ]
     },
     {
-     "label": "Body weights, mouse in column C against column I",
+     "label": "Relative body weights, mouse in column C against column I",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2725,7 +2740,7 @@
      ]
     },
     {
-     "label": "Body weights, mouse in column E against column K",
+     "label": "Relative body weights, mouse in column E against column K",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2744,7 +2759,7 @@
      ]
     },
     {
-     "label": "Body weights, mouse in column G against column Y",
+     "label": "Relative body weights, mouse in column G against column Y",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2763,7 +2778,7 @@
      ]
     },
     {
-     "label": "Body weights, mouse in column J against column V",
+     "label": "Relative body weights, mouse in column J against column V",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2782,7 +2797,7 @@
      ]
     },
     {
-     "label": "Body weights, mouse in column M against column Y",
+     "label": "Relative body weights, mouse in column M against column Y",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2801,7 +2816,7 @@
      ]
     },
     {
-     "label": "Body weights, combination groups of two tumour models, days 3 to 27",
+     "label": "Relative body weights, combination groups of two tumour models, days 3 to 27",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2820,7 +2835,7 @@
      ]
     },
     {
-     "label": "Body weights, second model, control of one experiment against stiripentol of the other",
+     "label": "Relative body weights, second model, control of one experiment against stiripentol of the other",
      "rel": "eq",
      "relation": "equal",
      "a": [
@@ -2873,7 +2888,12 @@
    },
    "evidence_csv": "evidence/SD-0004.csv",
    "added": "2026-12-29",
-   "updates": [],
+   "updates": [
+    {
+     "date": "2027-01-01",
+     "text": "The values of Extended Data Fig. 9h were called body weights. They are relative to day 0 (1.0 for every mouse), not grams. The wording was changed; the counts are the same."
+    }
+   ],
    "status_date": "2026-12-29",
    "status_text": "Open. A note was sent to the journal that day. The authors have not been contacted. No reply has been posted."
   },

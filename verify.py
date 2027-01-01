@@ -1641,7 +1641,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Fig. 4b, mannose minus untreated, phase 2: 20.58",
+"label": "Fig. 4b, mannose alone (without DSS) minus untreated, phase 2: 20.58",
 "rel": "diff",
 "a": [
 "f1",
@@ -1661,7 +1661,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Fig. 4b, mannose minus untreated, phase 3: 58.79",
+"label": "Fig. 4b, mannose alone (without DSS) minus untreated, phase 3: 58.79",
 "rel": "diff",
 "a": [
 "f1",
@@ -1681,7 +1681,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Fig. 4b, mannose minus untreated, phase 4: 3.34",
+"label": "Fig. 4b, mannose alone (without DSS) minus untreated, phase 4: 3.34",
 "rel": "diff",
 "a": [
 "f1",
@@ -1951,7 +1951,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, a control mouse against a stiripentol mouse",
+"label": "Relative body weights, a control mouse against a stiripentol mouse",
 "rel": "eq",
 "a": [
 "f1",
@@ -2025,7 +2025,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, mouse in column C against column I",
+"label": "Relative body weights, mouse in column C against column I",
 "rel": "eq",
 "a": [
 "f1",
@@ -2043,7 +2043,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, mouse in column E against column K",
+"label": "Relative body weights, mouse in column E against column K",
 "rel": "eq",
 "a": [
 "f1",
@@ -2061,7 +2061,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, mouse in column G against column Y",
+"label": "Relative body weights, mouse in column G against column Y",
 "rel": "eq",
 "a": [
 "f1",
@@ -2079,7 +2079,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, mouse in column J against column V",
+"label": "Relative body weights, mouse in column J against column V",
 "rel": "eq",
 "a": [
 "f1",
@@ -2097,7 +2097,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, mouse in column M against column Y",
+"label": "Relative body weights, mouse in column M against column Y",
 "rel": "eq",
 "a": [
 "f1",
@@ -2115,7 +2115,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, combination groups of two tumour models, days 3 to 27",
+"label": "Relative body weights, combination groups of two tumour models, days 3 to 27",
 "rel": "eq",
 "a": [
 "f1",
@@ -2133,7 +2133,7 @@ CASES = json.loads(r'''{
 ]
 },
 {
-"label": "Body weights, second model, control of one experiment against stiripentol of the other",
+"label": "Relative body weights, second model, control of one experiment against stiripentol of the other",
 "rel": "eq",
 "a": [
 "f1",
